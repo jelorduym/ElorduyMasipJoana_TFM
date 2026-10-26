@@ -1,0 +1,30 @@
+
+# ======================================
+# TFM - Gentrificació a Barcelona
+# Configuració de Git
+# ======================================
+
+# Fitxers temporals de R i RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# Dades originals i generades
+/dades/originals/*
+/dades/intermedies/*
+/dades/processades/*
+
+# Dependències locals de renv
+/renv/library/
+/renv/staging/
+
+# Fitxers temporals del sistema
+.DS_Store
+Thumbs.db
+
+# Conservar l'estructura de les carpetes de dades
+!/dades/originals/.gitkeep
+!/dades/intermedies/.gitkeep
+!/dades/processades/.gitkeep
+

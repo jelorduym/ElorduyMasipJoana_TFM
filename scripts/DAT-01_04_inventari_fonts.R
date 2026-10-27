@@ -237,3 +237,143 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Fonts F003: Renda i vulnerabilitat
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+fonts_renda <- data.frame(
+  id_font = c("F003", "F003-ALT"),
+
+  organisme = c(
+    "Ajuntament de Barcelona. OMD",
+    "Institut Nacional d'Estadística (INE)"
+  ),
+
+  nom_conjunt = c(
+    "Renda disponible de les llars per càpita",
+    "Atles de Distribució de Renda de les Llars"
+  ),
+
+  url_origen = c(
+    paste0(
+      "https://opendata-ajuntament.barcelona.cat/",
+      "data/ca/dataset/renda-disponible-llars-bcn"
+    ),
+    paste0(
+      "https://www.ine.es/dyngs/INEbase/es/",
+      "operacion.htm?c=Estadistica_C&",
+      "cid=1254736177088&",
+      "idp=1254735976608&menu=resultados"
+    )
+  ),
+
+  dimensions_relacionades = rep(
+    "Context - renda i vulnerabilitat",
+    2
+  ),
+
+  variables_candidates = c(
+    "Any; Import_Euros",
+    paste(
+      "Renda neta mitjana per persona;",
+      "indicadors de desigualtat i vulnerabilitat",
+      "(disponibilitat pendent de verificar)"
+    )
+  ),
+
+  cobertura_temporal = c(
+    "Recursos publicats 2015-2023",
+    "Sèrie publicada 2015-2024"
+  ),
+
+  periodicitat = c(
+    "Anual (actualització irregular)",
+    "Anual"
+  ),
+
+  escala_territorial = c(
+    "Secció censal; barri i districte identificats",
+    "Secció censal; districte; municipi"
+  ),
+
+  desagregacio_sexe = c(
+    "No",
+    "Parcial; depèn de l'indicador i escala"
+  ),
+
+  canvis_metodologics = rep(
+    "Pendent de verificar per al TFM",
+    2
+  ),
+
+  llicencia = rep(
+    "Pendent de verificar",
+    2
+  ),
+
+  estat_verificacio = c(
+    "Contextual - metadades revisades",
+    "Alternativa prioritària - metadades revisades"
+  ),
+
+  observacions = c(
+    paste(
+      "Estimació municipal de renda disponible",
+      "per persona; sèrie fins a 2023;",
+      "sense desagregació per sexe;",
+      "comparabilitat territorial i temporal pendent"
+    ),
+    paste(
+      "Renda neta segons metodologia INE;",
+      "sèrie fins a 2024;",
+      "no equivalent directament a la renda",
+      "disponible municipal;",
+      "revisar indicadors, llindars de publicació",
+      "i harmonització territorial"
+    )
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Comprovar l'estructura
+stopifnot(identical(
+  names(inventari),
+  names(fonts_renda)
+))
+
+# Incorporar o actualitzar sense duplicats
+for (i in seq_len(nrow(fonts_renda))) {
+  posicio <- match(
+    fonts_renda$id_font[i],
+    inventari$id_font
+  )
+
+  if (is.na(posicio)) {
+    inventari <- rbind(
+      inventari,
+      fonts_renda[i, ]
+    )
+  } else {
+    inventari[posicio, ] <- fonts_renda[i, ]
+  }
+}
+
+# Desar l'inventari
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

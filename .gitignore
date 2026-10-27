@@ -22,9 +22,11 @@
 # Fitxers temporals del sistema
 .DS_Store
 Thumbs.db
+desktop.ini
 
 # Conservar l'estructura de les carpetes de dades
 !/dades/originals/.gitkeep
 !/dades/intermedies/.gitkeep
 !/dades/processades/.gitkeep
+
 

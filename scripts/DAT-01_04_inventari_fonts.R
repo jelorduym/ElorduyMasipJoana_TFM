@@ -766,3 +766,161 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Fonts D5: Mobilitat interna
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+fonts_d5_interna <- data.frame(
+  id_font = c("F008", "F009", "F010"),
+
+  organisme = rep(
+    "Ajuntament de Barcelona. OMD",
+    3
+  ),
+
+  nom_conjunt = c(
+    paste(
+      "Canvis de domicili per titulació acadèmica",
+      "i districte de baixa i districte d'alta"
+    ),
+    paste(
+      "Canvis de domicili per sexe",
+      "i districte de baixa i districte d'alta"
+    ),
+    "Canvis de domicili per barri de baixa i barri d'alta"
+  ),
+
+  url_origen = c(
+    paste0(
+      "https://portaldades.ajuntament.barcelona.cat/",
+      "ca/estadistiques/r0xu98ughy"
+    ),
+    paste0(
+      "https://portaldades.ajuntament.barcelona.cat/",
+      "ca/estadistiques/6i4tcqgth5"
+    ),
+    paste0(
+      "https://opendata-ajuntament.barcelona.cat/",
+      "data/ca/dataset/pad_cdo_b_barri-des"
+    )
+  ),
+
+  dimensions_relacionades = rep("D5", 3),
+
+  variables_candidates = c(
+    paste(
+      "Any; titulacio academica;",
+      "districte de baixa; districte d'alta;",
+      "nombre de moviments"
+    ),
+    paste(
+      "Any; sexe;",
+      "districte de baixa; districte d'alta;",
+      "nombre de moviments"
+    ),
+    "Any; Codi_Barri; CODI_BARRI_DEST; Valor"
+  ),
+
+  cobertura_temporal = rep(
+    "Serie anual; cobertura 2015-2025 pendent de validar",
+    3
+  ),
+
+  periodicitat = rep("Anual", 3),
+
+  escala_territorial = c(
+    "Districte de baixa i districte d'alta",
+    "Districte de baixa i districte d'alta",
+    "Barri de baixa i barri d'alta"
+  ),
+
+  desagregacio_sexe = c(
+    "No",
+    "Sí",
+    "No"
+  ),
+
+  canvis_metodologics = rep(
+    "Fluxos padronals subjectes a rectificacions; verificar comparabilitat",
+    3
+  ),
+
+  llicencia = rep(
+    "Pendent de verificar",
+    3
+  ),
+
+  estat_verificacio = c(
+    "Complementària - educació - metadades revisades",
+    "Complementària - sexe - metadades revisades",
+    "Complementària prioritària - barris - metadades revisades"
+  ),
+
+  observacions = c(
+    paste(
+      "Mobilitat interna segons nivell educatiu;",
+      "origen i destinacio per districte;",
+      "valors inferiors a 5 protegits amb ..;",
+      "no implica desplacament involuntari"
+    ),
+    paste(
+      "Mobilitat interna segons sexe;",
+      "origen i destinacio per districte;",
+      "valors inferiors a 5 protegits amb ..;",
+      "no inclou nivell educatiu"
+    ),
+    paste(
+      "Mobilitat interna entre barris;",
+      "Codi_Barri identifica origen;",
+      "CODI_BARRI_DEST identifica destinacio;",
+      "valors inferiors a 5 protegits amb ..;",
+      "verificar delimitacions territorials"
+    )
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Verificar les columnes
+stopifnot(identical(
+  names(inventari),
+  names(fonts_d5_interna)
+))
+
+# Afegir o actualitzar sense duplicats
+for (i in seq_len(nrow(fonts_d5_interna))) {
+
+  posicio <- match(
+    fonts_d5_interna$id_font[i],
+    inventari$id_font
+  )
+
+  if (is.na(posicio)) {
+    inventari <- rbind(
+      inventari,
+      fonts_d5_interna[i, ]
+    )
+  } else {
+    inventari[posicio, ] <- fonts_d5_interna[i, ]
+  }
+}
+
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

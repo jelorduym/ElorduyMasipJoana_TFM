@@ -924,3 +924,111 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Font D6: Mercat de lloguer
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+font_f011 <- data.frame(
+  id_font = "F011",
+
+  organisme = paste(
+    "Generalitat de Catalunya.",
+    "Estadistica d'habitatge / INCASOL"
+  ),
+
+  nom_conjunt = paste(
+    "Evolució anual del mercat de lloguer",
+    "a Barcelona"
+  ),
+
+  url_origen = paste0(
+    "https://habitatge.gencat.cat/ca/dades/",
+    "indicadors_estadistiques/",
+    "estadistiques_de_construccio_i_mercat_immobiliari/",
+    "mercat_de_lloguer/",
+    "lloguers-barcelona-per-districtes-i-barris/"
+  ),
+
+  dimensions_relacionades = "D6",
+
+  variables_candidates = paste(
+    "Lloguer contractual EUR/m2/mes;",
+    "renda mensual EUR/mes;",
+    "superficie mitjana m2;",
+    "nombre de contractes"
+  ),
+
+  cobertura_temporal = paste(
+    "2000-2025;",
+    "periode 2015-2025 present als quatre fitxers"
+  ),
+
+  periodicitat = "Anual",
+
+  escala_territorial = "Ciutat; districte; barri",
+
+  desagregacio_sexe = "No",
+
+  canvis_metodologics = paste(
+    "Verificar comparabilitat temporal;",
+    "disponibilitat condicionada per contractes",
+    "i geolocalitzacio"
+  ),
+
+  llicencia = "Pendent de verificar",
+
+  estat_verificacio = paste(
+    "Principal - metadades i fitxers revisats"
+  ),
+
+  observacions = paste(
+    "Quatre fitxers XLSX anuals;",
+    "preu EUR/m2 com a indicador principal;",
+    "renda mensual, superficie i contractes complementaris;",
+    "valors nd i n.d. en algunes anualitats;",
+    "no es publica preu en ambits amb menys de 6 contractes;",
+    "suma de barris no sempre coincideix amb total ciutat;",
+    "pendent ajust per inflacio i validacio territorial"
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Comprovar les columnes
+stopifnot(identical(
+  names(inventari),
+  names(font_f011)
+))
+
+# Afegir o actualitzar F011
+posicio <- match(
+  font_f011$id_font,
+  inventari$id_font
+)
+
+if (is.na(posicio)) {
+  inventari <- rbind(inventari, font_f011)
+} else {
+  inventari[posicio, ] <- font_f011
+}
+
+# Comprovar i desar
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

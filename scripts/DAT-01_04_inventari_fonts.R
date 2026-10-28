@@ -377,3 +377,130 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Fonts D3: Origen i transnacionalitzacio
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+fonts_d3 <- data.frame(
+  id_font = c("F004", "F004-ALT"),
+
+  organisme = rep(
+    "Ajuntament de Barcelona. OMD",
+    2
+  ),
+
+  nom_conjunt = c(
+    "Població per lloc de naixement, sexe i edat quinquennal",
+    "Població per continent de naixement, sexe i edat quinquennal"
+  ),
+
+  url_origen = c(
+    paste0(
+      "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/",
+      "pad_mdb_lloc-naix_edat-q_sexe"
+    ),
+    paste0(
+      "https://opendata-ajuntament.barcelona.cat/data/ca/dataset/",
+      "pad_mdb_lloc-naix-continent_edat-q_sexe"
+    )
+  ),
+
+  dimensions_relacionades = rep("D3", 2),
+
+  variables_candidates = c(
+    "LLOC_NAIX; EDAT_Q; SEXE; Valor",
+    "LLOC_NAIX_CONTINENT; EDAT_Q; SEXE; Valor"
+  ),
+
+  cobertura_temporal = rep(
+    "Recursos anuals 2015-2025; validació pendent",
+    2
+  ),
+
+  periodicitat = rep("Anual", 2),
+
+  escala_territorial = rep(
+    "Barri; districte",
+    2
+  ),
+
+  desagregacio_sexe = rep("Sí", 2),
+
+  canvis_metodologics = rep(
+    "Pendent de verificar",
+    2
+  ),
+
+  llicencia = rep(
+    "Pendent de verificar",
+    2
+  ),
+
+  estat_verificacio = c(
+    "Principal - metadades revisades",
+    "Complementària - metadades revisades"
+  ),
+
+  observacions = c(
+    paste(
+      "Permet distingir població nascuda a Espanya",
+      "i a l'estranger;",
+      "revisar No consta i valors inferiors a 5;",
+      "comparabilitat pendent"
+    ),
+    paste(
+      "Composició per continents de naixement;",
+      "Europa inclou Espanya;",
+      "no permet separar directament Europa estrangera;",
+      "valors inferiors a 5 protegits"
+    )
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Comprovar que les columnes coincideixen
+stopifnot(identical(
+  names(inventari),
+  names(fonts_d3)
+))
+
+# Afegir o actualitzar sense duplicats
+for (i in seq_len(nrow(fonts_d3))) {
+
+  posicio <- match(
+    fonts_d3$id_font[i],
+    inventari$id_font
+  )
+
+  if (is.na(posicio)) {
+    inventari <- rbind(
+      inventari,
+      fonts_d3[i, ]
+    )
+  } else {
+    inventari[posicio, ] <- fonts_d3[i, ]
+  }
+}
+
+# Verificar identificadors unics
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+# Desar l'inventari
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

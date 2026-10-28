@@ -635,3 +635,134 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Fonts D5: Mobilitat i substitucio
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+fonts_d5 <- data.frame(
+  id_font = c("F006", "F007"),
+
+  organisme = rep(
+    "Ajuntament de Barcelona. OMD",
+    2
+  ),
+
+  nom_conjunt = c(
+    paste(
+      "Persones immigrants per titulació acadèmica,",
+      "nacionalitat i sexe"
+    ),
+    paste(
+      "Persones emigrants per titulació acadèmica,",
+      "nacionalitat i sexe"
+    )
+  ),
+
+  url_origen = c(
+    paste0(
+      "https://portaldades.ajuntament.barcelona.cat/",
+      "ca/estad%C3%ADstiques/eimxag0tfm"
+    ),
+    paste0(
+      "https://portaldades.ajuntament.barcelona.cat/",
+      "ca/estad%C3%ADstiques/ztp8tiks8r"
+    )
+  ),
+
+  dimensions_relacionades = rep("D5", 2),
+
+  variables_candidates = rep(
+    "Titulacio academica; nacionalitat; sexe; territori; any; persones",
+    2
+  ),
+
+  cobertura_temporal = rep(
+    "1997-2025 segons auditoria M1; validar serie definitiva",
+    2
+  ),
+
+  periodicitat = rep("Anual", 2),
+
+  escala_territorial = rep(
+    "Ciutat; districte",
+    2
+  ),
+
+  desagregacio_sexe = rep("Sí", 2),
+
+  canvis_metodologics = rep(
+    "Pendent de verificar",
+    2
+  ),
+
+  llicencia = rep(
+    "Pendent de verificar a la fitxa",
+    2
+  ),
+
+  estat_verificacio = c(
+    "Principal - entrades - metadades revisades",
+    "Principal - sortides - metadades revisades"
+  ),
+
+  observacions = c(
+    paste(
+      "Fluxos d'entrada per capital educatiu;",
+      "estudis superiors inclouen universitaris i CFGS;",
+      "verificar supressions i denominadors;",
+      "no imputar a barri o seccio censal"
+    ),
+    paste(
+      "Fluxos de sortida per capital educatiu;",
+      "complementaria de F006 per a substitucio;",
+      "verificar supressions i baixes administratives;",
+      "no equival a desplacament involuntari"
+    )
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Verificar estructura
+stopifnot(identical(
+  names(inventari),
+  names(fonts_d5)
+))
+
+# Incorporar o actualitzar sense duplicats
+for (i in seq_len(nrow(fonts_d5))) {
+
+  posicio <- match(
+    fonts_d5$id_font[i],
+    inventari$id_font
+  )
+
+  if (is.na(posicio)) {
+    inventari <- rbind(
+      inventari,
+      fonts_d5[i, ]
+    )
+  } else {
+    inventari[posicio, ] <- fonts_d5[i, ]
+  }
+}
+
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

@@ -1032,3 +1032,113 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Font D6: Compravendes d'habitatges
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+font_f012 <- data.frame(
+  id_font = "F012",
+
+  organisme = paste(
+    "Generalitat de Catalunya.",
+    "Estadistica d'habitatge"
+  ),
+
+  nom_conjunt = paste(
+    "Compravendes d'habitatges registrades",
+    "a Barcelona per districtes i barris"
+  ),
+
+  url_origen = paste0(
+    "https://habitatge.gencat.cat/ca/dades/",
+    "indicadors_estadistiques/",
+    "estadistiques_de_construccio_i_mercat_immobiliari/",
+    "estadistica-de-les-compravendes/",
+    "compravendes-habitatges-Barcelona/"
+  ),
+
+  dimensions_relacionades = "D6",
+
+  variables_candidates = paste(
+    "Nombre de compravendes;",
+    "habitatge nou lliure i protegit;",
+    "habitatge usat;",
+    "superficie mitjana m2;",
+    "preu mitja total;",
+    "preu EUR/m2 construit"
+  ),
+
+  cobertura_temporal = paste(
+    "Fitxers 2015 i 2025 revisats;",
+    "anualitats 2016-2024 pendents de verificar"
+  ),
+
+  periodicitat = "Anual i trimestral",
+
+  escala_territorial = "Ciutat; districte; barri",
+
+  desagregacio_sexe = "No",
+
+  canvis_metodologics = paste(
+    "Verificar metodologia i comparabilitat temporal;",
+    "geolocalitzacio incompleta;",
+    "comprovar delimitacions dels barris"
+  ),
+
+  llicencia = "Pendent de verificar",
+
+  estat_verificacio = paste(
+    "Complementària prioritària -",
+    "fitxers 2015 i 2025 revisats"
+  ),
+
+  observacions = paste(
+    "Preu habitatge usat EUR/m2 com a indicador prioritari;",
+    "preu total, superficie i operacions complementaris;",
+    "valors n.d. i zeros a revisar;",
+    "no agregar preus mitjans per suma;",
+    "totals de ciutat no sempre coincideixen amb barris;",
+    "pendent ajust per inflacio i validacio territorial"
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Verificar estructura
+stopifnot(identical(
+  names(inventari),
+  names(font_f012)
+))
+
+# Afegir o actualitzar F012
+posicio <- match(
+  font_f012$id_font,
+  inventari$id_font
+)
+
+if (is.na(posicio)) {
+  inventari <- rbind(inventari, font_f012)
+} else {
+  inventari[posicio, ] <- font_f012
+}
+
+# Verificar i desar
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

@@ -504,3 +504,134 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Fonts D4: Estructura de les llars
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+fonts_d4 <- data.frame(
+  id_font = c("F005", "F005-ALT"),
+
+  organisme = rep(
+    "Ajuntament de Barcelona. OMD",
+    2
+  ),
+
+  nom_conjunt = c(
+    "Domicilis per estructura del domicili",
+    "Domicilis per nombre de persones"
+  ),
+
+  url_origen = c(
+    paste0(
+      "https://opendata-ajuntament.barcelona.cat/",
+      "data/ca/dataset/pad_dom_mdbas_tipus-domicili"
+    ),
+    paste0(
+      "https://opendata-ajuntament.barcelona.cat/",
+      "data/ca/dataset/pad_dom_mdbas_n-persones"
+    )
+  ),
+
+  dimensions_relacionades = rep("D4", 2),
+
+  variables_candidates = c(
+    "TIPUS_DOMICILI; Valor",
+    "N_PERSONES_AGG; Valor"
+  ),
+
+  cobertura_temporal = rep(
+    "Serie historica anual; 2015 i 2025 revisats a M1",
+    2
+  ),
+
+  periodicitat = rep("Anual", 2),
+
+  escala_territorial = rep(
+    "Seccio censal; AEB; barri; districte",
+    2
+  ),
+
+  desagregacio_sexe = c(
+    "Parcial; categories per sexe",
+    "No"
+  ),
+
+  canvis_metodologics = rep(
+    "Pendent de verificar",
+    2
+  ),
+
+  llicencia = rep(
+    "Pendent de verificar",
+    2
+  ),
+
+  estat_verificacio = c(
+    "Principal - metadades revisades",
+    "Complementària - metadades revisades"
+  ),
+
+  observacions = c(
+    paste(
+      "Domicilis unipersonals de 18-64 anys;",
+      "codis TIPUS_DOMICILI 1 i 2;",
+      "exclou persones sense domicili fix;",
+      "verificar denominadors i comparabilitat"
+    ),
+    paste(
+      "Domicilis segons nombre de persones;",
+      "codi 1 = una persona;",
+      "exclou persones sense domicili fix;",
+      "sense desagregacio per sexe;",
+      "verificar valors absents i comparabilitat"
+    )
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Verificar l'estructura de les columnes
+stopifnot(identical(
+  names(inventari),
+  names(fonts_d4)
+))
+
+# Incorporar o actualitzar sense duplicats
+for (i in seq_len(nrow(fonts_d4))) {
+
+  posicio <- match(
+    fonts_d4$id_font[i],
+    inventari$id_font
+  )
+
+  if (is.na(posicio)) {
+    inventari <- rbind(
+      inventari,
+      fonts_d4[i, ]
+    )
+  } else {
+    inventari[posicio, ] <- fonts_d4[i, ]
+  }
+}
+
+# Comprovar identificadors unics
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+# Desar l'inventari actualitzat
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

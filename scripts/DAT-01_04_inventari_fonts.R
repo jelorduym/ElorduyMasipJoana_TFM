@@ -1276,3 +1276,122 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Context: Turistificacio
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+font_f014 <- data.frame(
+  id_font = "F014",
+
+  organisme = "Ajuntament de Barcelona. Barcelona Dades",
+
+  nom_conjunt = paste(
+    "Habitatges d'ús turístic:",
+    "nombre d'habitatges i places"
+  ),
+
+  url_origen = paste0(
+    "https://portaldades.ajuntament.barcelona.cat/",
+    "ca/estadistiques/z1wuyvykvf"
+  ),
+
+  dimensions_relacionades = "Context - turistificació",
+
+  variables_candidates = paste(
+    "Nombre d'HUT;",
+    "nombre de places en HUT;",
+    "territori; any"
+  ),
+
+  cobertura_temporal = paste(
+    "HUT: 2014-2025;",
+    "places: 2017-2025;",
+    "places per barri: 2020-2025"
+  ),
+
+  periodicitat = "Anual (31 de desembre)",
+
+  escala_territorial = paste(
+    "Ciutat; districte;",
+    "65 dels 73 barris en els CSV"
+  ),
+
+  desagregacio_sexe = "No",
+
+  canvis_metodologics = paste(
+    "Verificar anys amb valors identics;",
+    "barris absents;",
+    "valors no disponibles;",
+    "comparabilitat temporal"
+  ),
+
+  llicencia = "CC BY 4.0",
+
+  estat_verificacio = paste(
+    "Contextual prioritària -",
+    "metadades i fitxers revisats"
+  ),
+
+  observacions = paste(
+    "HUT amb llicencia, no oferta efectiva;",
+    "CSV de HUT disponible 2015-2025;",
+    "places per barri nomes 2020-2025;",
+    "2014=2015 i 2016=2017 als HUT;",
+    "65 barris inclosos de 73;",
+    "els guions no es tractaran com zeros;",
+    "2025: discrepancia de 7 HUT i 34 places",
+    "entre ciutat i suma de barris;",
+    "CSV sense codis territorials;",
+    "font de places:",
+    paste0(
+      "https://portaldades.ajuntament.barcelona.cat/",
+      "ca/estadistiques/ftctbvvqol"
+    ),
+    "pendent denominador d'habitatges"
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Verificar l'estructura
+stopifnot(identical(
+  names(inventari),
+  names(font_f014)
+))
+
+# Afegir o actualitzar F014
+posicio <- match(
+  font_f014$id_font,
+  inventari$id_font
+)
+
+if (is.na(posicio)) {
+  inventari <- rbind(inventari, font_f014)
+} else {
+  inventari[posicio, ] <- font_f014
+}
+
+# Netejar etiquetes internes de fila
+rownames(inventari) <- NULL
+
+# Comprovar identificadors
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+# Desar l'inventari
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

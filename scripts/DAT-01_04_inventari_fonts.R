@@ -1142,3 +1142,137 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Context: Atur registrat
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+fonts_atur <- data.frame(
+  id_font = c("F013", "F013-ALT"),
+
+  organisme = rep(
+    "Ajuntament de Barcelona. OMD / SEPE",
+    2
+  ),
+
+  nom_conjunt = c(
+    "Pes de l'atur",
+    "Nombre de persones registrades a l'atur per sexe"
+  ),
+
+  url_origen = c(
+    paste0(
+      "https://portaldades.ajuntament.barcelona.cat/",
+      "ca/estadistiques/av935yrhx9"
+    ),
+    paste0(
+      "https://portaldades.ajuntament.barcelona.cat/",
+      "ca/estadistiques/f4zfy4mdvl"
+    )
+  ),
+
+  dimensions_relacionades = rep(
+    "Context - mercat laboral i vulnerabilitat",
+    2
+  ),
+
+  variables_candidates = c(
+    "Pes de l'atur; territori; mes; any",
+    "Persones registrades a l'atur; sexe; territori; mes; any"
+  ),
+
+  cobertura_temporal = c(
+    "2012-2026/09; 2015-2025 complet",
+    "2014-2026/09; 2015-2025 complet"
+  ),
+
+  periodicitat = rep("Mensual", 2),
+
+  escala_territorial = rep(
+    "Ciutat; districte; barri",
+    2
+  ),
+
+  desagregacio_sexe = c("No", "Sí"),
+
+  canvis_metodologics = c(
+    "Pendent de verificar definicions i comparabilitat",
+    paste(
+      "Verificar valors decimals i evolucio",
+      "de les categories territorials No consta"
+    )
+  ),
+
+  llicencia = rep("CC BY 4.0", 2),
+
+  estat_verificacio = c(
+    "Contextual principal - metadades i fitxer revisats",
+    "Complementària - sexe - metadades i fitxer revisats"
+  ),
+
+  observacions = c(
+    paste(
+      "Pes de l'atur sobre poblacio de 16-64 anys;",
+      "no equival a taxa EPA;",
+      "132 mesos entre 2015 i 2025;",
+      "sense valors absents en aquest periode;",
+      "verificar criteri d'agregacio anual"
+    ),
+    paste(
+      "Recomptes per dona i home;",
+      "132 mesos entre 2015 i 2025;",
+      "valors decimals que requereixen verificacio;",
+      "valors - a No consta (Districte) fins a 2022;",
+      "evitar duplicitats entre nivells territorials"
+    )
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Verificar l'estructura
+stopifnot(identical(
+  names(inventari),
+  names(fonts_atur)
+))
+
+# Afegir o actualitzar sense duplicats
+for (i in seq_len(nrow(fonts_atur))) {
+
+  posicio <- match(
+    fonts_atur$id_font[i],
+    inventari$id_font
+  )
+
+  if (is.na(posicio)) {
+    inventari <- rbind(
+      inventari,
+      fonts_atur[i, ]
+    )
+  } else {
+    inventari[posicio, ] <- fonts_atur[i, ]
+  }
+}
+
+# Netejar etiquetes internes de fila
+rownames(inventari) <- NULL
+
+# Verificar i desar
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

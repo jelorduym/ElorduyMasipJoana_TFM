@@ -1525,3 +1525,114 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Cadastre residencial (F015)
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+font_f015 <- data.frame(
+  id_font = "F015",
+
+  organisme = paste(
+    "Dirección General del Catastro;",
+    "Ajuntament de Barcelona, Institut Municipal d'Hisenda"
+  ),
+
+  nom_conjunt = paste(
+    "Nombre, superfície i valor dels locals cadastrals",
+    "segons ús i destinació principal"
+  ),
+
+  url_origen = paste0(
+    "https://opendata-ajuntament.barcelona.cat/",
+    "data/ca/dataset/est-cadastre-locals-us-desti"
+  ),
+
+  dimensions_relacionades =
+    "Context - parc residencial i turistificació; suport D6",
+
+  variables_candidates = paste(
+    "Nombre de locals cadastrals d'ús Habitatge;",
+    "territori; any; altres usos cadastrals"
+  ),
+
+  cobertura_temporal = paste(
+    "Sèrie anual amb cobertura 2015-2025;",
+    "revisats els CSV de 2015, 2018, 2020, 2021 i 2025"
+  ),
+
+  periodicitat = "Anual (IBI a 1 de gener)",
+
+  escala_territorial = paste(
+    "Barri (2015); barri i secció censal",
+    "(2018, 2020, 2021 i 2025)"
+  ),
+
+  desagregacio_sexe = "No aplica",
+
+  canvis_metodologics = paste(
+    "Ruptura el 2018 per revisió cadastral",
+    "i canvi de classificació;",
+    "reclassificació d'HUT el 2021;",
+    "sèrie completa no homogènia"
+  ),
+
+  llicencia = "CC BY 4.0",
+
+  estat_verificacio = paste(
+    "Font auxiliar verificada parcialment;",
+    "comparabilitat temporal limitada"
+  ),
+
+  observacions = paste(
+    "2020: 815075 locals d'ús Habitatge",
+    "i 20039 de Turisme i hostaleria;",
+    "2021: 824574 i 12189 respectivament;",
+    "canvis coherents amb la reclassificació d'HUT,",
+    "però no atribuïbles exclusivament a aquesta;",
+    "cadastre a 01/01 i F014 a 31/12;",
+    "F014 només cobreix 65 barris als CSV examinats;",
+    "no assimilar locals cadastrals",
+    "a habitatges principals ocupats;",
+    "verificar anys i alineació temporal a DAT-02"
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+stopifnot(identical(
+  names(inventari),
+  names(font_f015)
+))
+
+posicio <- match(
+  font_f015$id_font,
+  inventari$id_font
+)
+
+if (is.na(posicio)) {
+  inventari <- rbind(inventari, font_f015)
+} else {
+  inventari[posicio, ] <- font_f015
+}
+
+rownames(inventari) <- NULL
+
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

@@ -1870,3 +1870,116 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Pais de naixement (F004-PAIS)
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+font_pais <- data.frame(
+  id_font = "F004-PAIS",
+
+  organisme = paste(
+    "Ajuntament de Barcelona.",
+    "Oficina Municipal de Dades"
+  ),
+
+  nom_conjunt = paste(
+    "Població per país de naixement",
+    "i per país de naixement i sexe"
+  ),
+
+  url_origen = paste0(
+    "https://portaldades.ajuntament.barcelona.cat/",
+    "ca/estad%C3%ADstiques/nl93s2aon7"
+  ),
+
+  dimensions_relacionades =
+    "D3 - Origen i transnacionalització",
+
+  variables_candidates = paste(
+    "País de naixement; població per país;",
+    "sexe a escala de ciutat; territori; any"
+  ),
+
+  cobertura_temporal =
+    "1997-2026; període 2015-2025 disponible",
+
+  periodicitat = "Anual",
+
+  escala_territorial = paste(
+    "Ciutat i 10 districtes per país;",
+    "només ciutat per país i sexe"
+  ),
+
+  desagregacio_sexe =
+    "Sí, només a escala de ciutat",
+
+  canvis_metodologics = paste(
+    "Revisar categories de país i",
+    "comparabilitat temporal;",
+    "verificar significat de '..' i '-';",
+    "no desagregar artificialment a barris;",
+    "no unir directament amb dades de l'INE"
+  ),
+
+  llicencia = "CC BY 4.0",
+
+  estat_verificacio = paste(
+    "Font complementària D3;",
+    "dos CSV revisats;",
+    "sense detall de barri"
+  ),
+
+  observacions = paste(
+    "Països individualitzats a escala",
+    "de districte i ciutat;",
+    "desagregació per sexe només a ciutat;",
+    "complementa F004-INE per detall de país",
+    "i cobertura temporal;",
+    "conservar F004 i F004-ALT per barris;",
+    "font amb sexe:",
+    paste0(
+      "https://portaldades.ajuntament.barcelona.cat/",
+      "ca/estad%C3%ADstiques/5xcrmwjp8p"
+    )
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+stopifnot(identical(
+  names(inventari),
+  names(font_pais)
+))
+
+posicio <- match(
+  font_pais$id_font,
+  inventari$id_font
+)
+
+if (is.na(posicio)) {
+  inventari <- rbind(inventari, font_pais)
+} else {
+  inventari[posicio, ] <- font_pais
+}
+
+rownames(inventari) <- NULL
+
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

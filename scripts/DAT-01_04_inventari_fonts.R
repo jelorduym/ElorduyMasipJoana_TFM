@@ -1759,3 +1759,114 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Pais de naixement INE (F004-INE)
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+font_ine <- data.frame(
+  id_font = "F004-INE",
+
+  organisme = "Instituto Nacional de Estadística (INE)",
+
+  nom_conjunt = paste(
+    "Població per sexe i país de naixement",
+    "(principals països), taula 66386"
+  ),
+
+  url_origen =
+    "https://www.ine.es/jaxiT3/Tabla.htm?t=66386",
+
+  dimensions_relacionades =
+    "D3 - Origen i transnacionalització",
+
+  variables_candidates = paste(
+    "País de naixement (principals països);",
+    "població; sexe; secció censal;",
+    "municipi; any"
+  ),
+
+  cobertura_temporal = "2021-2025",
+
+  periodicitat = "Anual (1 de gener)",
+
+  escala_territorial = paste(
+    "Secció censal; municipi;",
+    "província; 1068 seccions",
+    "de Barcelona cada any"
+  ),
+
+  desagregacio_sexe = "Sí",
+
+  canvis_metodologics = paste(
+    "Cens anual de població;",
+    "no unir directament amb sèries",
+    "padronals anteriors;",
+    "verificar geometries entre anys;",
+    "només principals països;",
+    "España inclou antics territoris espanyols"
+  ),
+
+  llicencia = "CC BY 4.0",
+
+  estat_verificacio = paste(
+    "Font complementària D3;",
+    "CSV 66386 revisat;",
+    "2021-2025 verificat"
+  ),
+
+  observacions = paste(
+    "15 països identificats individualment",
+    "incloent Espanya;",
+    "5 agrupacions geogràfiques;",
+    "21 categories incloent Total;",
+    "1068 seccions per any;",
+    "sumes territorials i per sexe coherents;",
+    "sense símbols no numèrics detectats",
+    "a les dades de Barcelona;",
+    "verificar interpretació dels zeros;",
+    "no permet classificació IDH completa;",
+    "agregació a barris pendent de DAT-04;",
+    "CSV original:",
+    "https://www.ine.es/jaxiT3/files/t/csv_bdsc/66386.csv"
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+stopifnot(identical(
+  names(inventari),
+  names(font_ine)
+))
+
+posicio <- match(
+  font_ine$id_font,
+  inventari$id_font
+)
+
+if (is.na(posicio)) {
+  inventari <- rbind(inventari, font_ine)
+} else {
+  inventari[posicio, ] <- font_ine
+}
+
+rownames(inventari) <- NULL
+
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

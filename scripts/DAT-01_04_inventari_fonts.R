@@ -1636,3 +1636,126 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Transformacio comercial (F016)
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+font_f016 <- data.frame(
+  id_font = "F016",
+
+  organisme = paste(
+    "Ajuntament de Barcelona.",
+    "Direcció de Comerç"
+  ),
+
+  nom_conjunt = paste(
+    "Cens de locals en planta baixa",
+    "destinats a activitat econòmica"
+  ),
+
+  url_origen = paste0(
+    "https://opendata-ajuntament.barcelona.cat/",
+    "data/ca/dataset/",
+    "cens-locals-planta-baixa-act-economica"
+  ),
+
+  dimensions_relacionades =
+    "Context - transformació comercial",
+
+  variables_candidates = paste(
+    "Locals actius;",
+    "restauració, bars i hotels;",
+    "comerç quotidià alimentari;",
+    "sectors i grups d'activitat;",
+    "barri; districte; secció censal"
+  ),
+
+  cobertura_temporal = paste(
+    "Edicions 2014, 2016, 2019, 2022 i 2024;",
+    "CSV revisats: 2016, 2019, 2022 i 2024"
+  ),
+
+  periodicitat =
+    "Irregular, segons disponibilitat",
+
+  escala_territorial = paste(
+    "Local georeferenciat;",
+    "secció censal; barri; districte"
+  ),
+
+  desagregacio_sexe = "No",
+
+  canvis_metodologics = paste(
+    "2014 no comparable amb 2016;",
+    "2016 i 2019 comparables segons metadades;",
+    "canvi de l'univers de locals el 2022;",
+    "comparacions 2022-2024 condicionades",
+    "a l'harmonització de categories"
+  ),
+
+  llicencia = "CC BY 4.0",
+
+  estat_verificacio = paste(
+    "Contextual exploratòria;",
+    "quatre CSV revisats;",
+    "comparabilitat condicionada"
+  ),
+
+  observacions = paste(
+    "Registres totals:",
+    "2016=78033, 2019=80554,",
+    "2022=66088, 2024=68024;",
+    "locals actius:",
+    "2016=60265, 2019=61558,",
+    "2022=58908, 2024=61875;",
+    "73 barris en tots quatre CSV;",
+    "2016 inclou 13023 registres",
+    "sense informació;",
+    "no comparar directament totals",
+    "anteriors i posteriors a 2022;",
+    "consultar equivalències de",
+    "l'informe municipal de 2024;",
+    "ús contextual, no indicador causal;",
+    "2014 no revisat"
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+stopifnot(identical(
+  names(inventari),
+  names(font_f016)
+))
+
+posicio <- match(
+  font_f016$id_font,
+  inventari$id_font
+)
+
+if (is.na(posicio)) {
+  inventari <- rbind(inventari, font_f016)
+} else {
+  inventari[posicio, ] <- font_f016
+}
+
+rownames(inventari) <- NULL
+
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

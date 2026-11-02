@@ -1395,3 +1395,133 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Fonts cartografiques de suport
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+fonts_geo <- data.frame(
+  id_font = c("GEO001", "GEO002"),
+
+  organisme = c(
+    "Idescat i ICGC",
+    "Ajuntament de Barcelona. Open Data BCN"
+  ),
+
+  nom_conjunt = c(
+    "Geometries anuals de les seccions censals",
+    "Unitats administratives de Barcelona"
+  ),
+
+  url_origen = c(
+    "https://idescat.cat/codis/?id=50",
+    paste0(
+      "https://opendata-ajuntament.barcelona.cat/",
+      "data/ca/dataset/20170706-districtes-barris"
+    )
+  ),
+
+  dimensions_relacionades = rep(
+    "Suport cartogràfic - DAT-04",
+    2
+  ),
+
+  variables_candidates = c(
+    "MUNDISSEC; any; geometria",
+    "Codis territorials; geometries"
+  ),
+
+  cobertura_temporal = c(
+    "Anual; 2015-2025 disponible",
+    "Cartografia 2025 revisada; verificar altres anys"
+  ),
+
+  periodicitat = c(
+    "Anual",
+    "Segons actualitzacio de les unitats"
+  ),
+
+  escala_territorial = c(
+    "Seccio censal",
+    "Districte; barri; AEB; seccio censal"
+  ),
+
+  desagregacio_sexe = rep("No aplica", 2),
+
+  canvis_metodologics = c(
+    paste(
+      "93 seccions amb canvis geometrics",
+      "detectables entre 2015 i 2025;",
+      "harmonitzacio pendent"
+    ),
+    "Verificar la correspondencia temporal de les unitats"
+  ),
+
+  llicencia = rep("CC BY 4.0", 2),
+
+  estat_verificacio = c(
+    "Font tecnica - extrems 2015 i 2025 auditats",
+    "Font tecnica - cartografia 2025 revisada"
+  ),
+
+  observacions = c(
+    paste(
+      "M1: 1068 seccions en ambdos anys;",
+      "1068 codis coincidents;",
+      "93 geometries amb canvis detectables;",
+      "diferencia relativa maxima aproximada 22,6%;",
+      "verificacio i harmonitzacio a DAT-04"
+    ),
+    paste(
+      "Font municipal per a limits administratius;",
+      "mapa de 2025 utilitzat a la M2;",
+      "verificar codis i correspondencies",
+      "abans de les unions espacials"
+    )
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+stopifnot(identical(
+  names(inventari),
+  names(fonts_geo)
+))
+
+for (i in seq_len(nrow(fonts_geo))) {
+
+  posicio <- match(
+    fonts_geo$id_font[i],
+    inventari$id_font
+  )
+
+  if (is.na(posicio)) {
+    inventari <- rbind(
+      inventari,
+      fonts_geo[i, ]
+    )
+  } else {
+    inventari[posicio, ] <- fonts_geo[i, ]
+  }
+}
+
+rownames(inventari) <- NULL
+
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

@@ -1983,3 +1983,125 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - IPC per a preus reals (F017)
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+font_f017 <- data.frame(
+  id_font = "F017",
+
+  organisme =
+    "Instituto Nacional de Estadística (INE)",
+
+  nom_conjunt = paste(
+    "Índex de preus de consum.",
+    "Índexs provincials: general i grups",
+    "ECOICOP ver.2. Mitjanes anuals.",
+    "Taula 76154"
+  ),
+
+  url_origen =
+    "https://www.ine.es/jaxiT3/Tabla.htm?t=76154",
+
+  dimensions_relacionades =
+    "D6 - Mercat de l'habitatge; suport inflació",
+
+  variables_candidates = paste(
+    "IPC general;",
+    "mitjana anual;",
+    "província; any;",
+    "base 2025=100"
+  ),
+
+  cobertura_temporal = paste(
+    "2002-2025 al CSV revisat;",
+    "2015-2025 complet"
+  ),
+
+  periodicitat = "Anual (mitjana anual)",
+
+  escala_territorial =
+    "Província de Barcelona (08)",
+
+  desagregacio_sexe = "No aplica",
+
+  canvis_metodologics = paste(
+    "Sèrie publicada en base 2025;",
+    "grups ECOICOP ver.2;",
+    "utilitzar l'índex general",
+    "en una base comuna;",
+    "no barrejar sèries de bases diferents"
+  ),
+
+  llicencia = "CC BY 4.0",
+
+  estat_verificacio = paste(
+    "Font auxiliar D6;",
+    "CSV 76154 revisat;",
+    "2015-2025 complet i verificat"
+  ),
+
+  observacions = paste(
+    "CSV amb 336 registres i 5 columnes;",
+    "13 grups ECOICOP i índex general;",
+    "24 anys disponibles, 2002-2025;",
+    "seleccionar província 08 Barcelona,",
+    "Índice general i Media anual;",
+    "11 observacions entre 2015 i 2025;",
+    "sense duplicats ni valors absents",
+    "a l'índex general;",
+    "IPC 2015=79,185; 2025=100;",
+    "CSV separat per punt i coma,",
+    "coma decimal i codificació Windows-1252;",
+    "deflactor provincial comú per als barris;",
+    "expressar preus nominals en euros de 2025;",
+    "preu real=preu nominal*100/IPC anual;",
+    "aplicar a F011 i F012 durant IND-01;",
+    "conservar també els preus nominals;",
+    "no interpretar com a índex específic",
+    "del mercat immobiliari"
+  ),
+
+  stringsAsFactors = FALSE
+)
+
+# Verificar l'estructura
+stopifnot(identical(
+  names(inventari),
+  names(font_f017)
+))
+
+# Afegir o actualitzar F017
+posicio <- match(
+  font_f017$id_font,
+  inventari$id_font
+)
+
+if (is.na(posicio)) {
+  inventari <- rbind(inventari, font_f017)
+} else {
+  inventari[posicio, ] <- font_f017
+}
+
+rownames(inventari) <- NULL
+
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+
+# Desar l'inventari
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

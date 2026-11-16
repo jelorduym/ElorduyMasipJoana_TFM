@@ -2105,3 +2105,92 @@ write.csv(
   row.names = FALSE,
   fileEncoding = "UTF-8"
 )
+
+
+# ==========================================
+# DAT-01.4 - Auditoria completa F012
+# Compravenda d'habitatges 2015-2025
+# ==========================================
+
+ruta <- "metadades/inventari_fonts.csv"
+
+inventari <- read.csv(
+  ruta,
+  stringsAsFactors = FALSE,
+  fileEncoding = "UTF-8",
+  check.names = FALSE
+)
+
+posicio <- match("F012", inventari$id_font)
+
+stopifnot(!is.na(posicio))
+
+# Actualitzar cobertura temporal
+inventari$cobertura_temporal[posicio] <-
+  paste(
+    "2015-2025;",
+    "11 fitxers anuals revisats"
+  )
+
+# Actualitzar estat de verificacio
+inventari$estat_verificacio[posicio] <-
+  paste(
+    "Font principal D6;",
+    "11 fitxers anuals verificats;",
+    "cobertura territorial completa;",
+    "preus parcialment disponibles"
+  )
+
+# Incorporar els resultats de l'auditoria
+nota_auditoria <- paste(
+  "Auditoria completa F012:",
+  "2015-2025;",
+  "73 barris i 10 districtes cada any;",
+  "full 4tXX_acum per a 2015-2024",
+  "i full 2025 per al darrer any;",
+  "formats xls i xlsx;",
+  "803 observacions potencials barri-any;",
+  "783 preus positius d'habitatge usat;",
+  "18 preus zero i 2 n.d.;",
+  "67 barris amb preus positius",
+  "tots els anys;",
+  "68 barris amb preus positius",
+  "als dos anys extrems;",
+  "incidencies als barris",
+  "12, 42, 47, 54, 56 i 58;",
+  "zeros i n.d. no interpretables",
+  "com a preus reals;",
+  "conservar nombre de compravendes;",
+  "unions mitjancant codi de barri;",
+  "diferencies entre total municipal",
+  "i suma de barris per geolocalitzacio;",
+  "preu per m2 construit d'habitatge usat",
+  "com a indicador prioritari;",
+  "ajust per inflacio amb F017;",
+  "tractament de valors absents a DAT-03"
+)
+
+# Afegir la nota sense duplicar-la
+if (!grepl(
+  "Auditoria completa F012:",
+  inventari$observacions[posicio],
+  fixed = TRUE
+)) {
+  inventari$observacions[posicio] <- paste(
+    inventari$observacions[posicio],
+    nota_auditoria,
+    sep = " | "
+  )
+}
+
+# Comprovacions
+stopifnot(anyDuplicated(inventari$id_font) == 0L)
+stopifnot(sum(inventari$id_font == "F012") == 1L)
+
+# Desar l'inventari actualitzat
+write.csv(
+  inventari,
+  ruta,
+  row.names = FALSE,
+  fileEncoding = "UTF-8"
+)

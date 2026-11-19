@@ -1,0 +1,12 @@
+"any","registres","barris","aeb","dates_correctes","ordre_columnes_diferent","valors_protegits","pct_protegits","valors_buits","altres_no_numerics","codis_sexe","num_codis_edat","edat_codi_min","edat_codi_max","altres_codis_edat","edats_correctes","edat_no_consta","claus_duplicades"
+2015,45794,73,233,TRUE,FALSE,3111,6.79,0,0,"1, 2",101,0,100,"",TRUE,0,0
+2016,45834,73,233,TRUE,FALSE,3039,6.63,0,0,"1, 2",102,0,101,"",TRUE,1,0
+2017,45914,73,233,TRUE,FALSE,3032,6.6,0,0,"1, 2",102,0,101,"",TRUE,1,0
+2018,45936,73,233,TRUE,FALSE,2954,6.43,0,0,"1, 2",102,0,101,"",TRUE,1,0
+2019,46006,73,233,TRUE,FALSE,2944,6.4,0,0,"1, 2",101,0,100,"",TRUE,0,0
+2020,46086,73,233,TRUE,FALSE,2934,6.37,0,0,"1, 2",101,0,100,"",TRUE,0,0
+2021,46080,73,233,TRUE,FALSE,2920,6.34,0,0,"1, 2",101,0,100,"",TRUE,0,0
+2022,46110,73,233,TRUE,FALSE,2910,6.31,0,0,"1, 2",101,0,100,"",TRUE,0,0
+2023,46149,73,233,TRUE,FALSE,2949,6.39,0,0,"1, 2",101,0,100,"",TRUE,0,0
+2024,46162,73,233,TRUE,FALSE,2823,6.12,0,0,"1, 2",101,0,100,"",TRUE,0,0
+2025,46231,73,233,TRUE,TRUE,2807,6.07,0,0,"1, 2",101,0,100,"",TRUE,0,0

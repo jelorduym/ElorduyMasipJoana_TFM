@@ -1,0 +1,22 @@
+"dimensio","categoria","cel_les_esperades","numerics","dos_punts","guions","buits","altres","pct_numerics"
+"nacionalitat","Espanya",1452,1383,56,13,0,0,95.25
+"nacionalitat","Resta de la Unió Europea",1452,914,176,362,0,0,62.95
+"nacionalitat","Resta del món",1452,1131,254,67,0,0,77.89
+"nacionalitat","No consta",1452,8,137,1307,0,0,0.55
+"titulacio","Sense estudis",968,274,184,510,0,0,28.31
+"titulacio","Estudis primaris, certificat d'escolaritat, EGB",968,664,75,229,0,0,68.6
+"titulacio","Batxillerat elemental, graduat escolar, ESO, FPI",968,720,34,214,0,0,74.38
+"titulacio","Batxillerat superior, BUP, COU, FPII, CFGM grau mitjà",968,726,27,215,0,0,75
+"titulacio","Estudis universitaris, CFGS grau superior",968,734,68,166,0,0,75.83
+"titulacio","No consta",968,318,235,415,0,0,32.85
+"territori","Barcelona",528,374,59,95,0,0,70.83
+"territori","Ciutat Vella",528,319,45,164,0,0,60.42
+"territori","Eixample",528,316,66,146,0,0,59.85
+"territori","Sants-Montjuïc",528,334,28,166,0,0,63.26
+"territori","Les Corts",528,268,82,178,0,0,50.76
+"territori","Sarrià-Sant Gervasi",528,288,67,173,0,0,54.55
+"territori","Gràcia",528,289,64,175,0,0,54.73
+"territori","Horta-Guinardó",528,304,51,173,0,0,57.58
+"territori","Nou Barris",528,320,40,168,0,0,60.61
+"territori","Sant Andreu",528,301,61,166,0,0,57.01
+"territori","Sant Martí",528,323,60,145,0,0,61.17

@@ -1,0 +1,25 @@
+"dimensio","categoria","cel_les_esperades","numerics","dos_punts","guions","buits","altres","pct_numerics"
+"sexe","Dona",1100,1100,0,0,0,0,100
+"sexe","Home",1100,1100,0,0,0,0,100
+"districte_baixa","Ciutat Vella",220,220,0,0,0,0,100
+"districte_baixa","Eixample",220,220,0,0,0,0,100
+"districte_baixa","Sants-Montjuïc",220,220,0,0,0,0,100
+"districte_baixa","Les Corts",220,220,0,0,0,0,100
+"districte_baixa","Sarrià-Sant Gervasi",220,220,0,0,0,0,100
+"districte_baixa","Gràcia",220,220,0,0,0,0,100
+"districte_baixa","Horta-Guinardó",220,220,0,0,0,0,100
+"districte_baixa","Nou Barris",220,220,0,0,0,0,100
+"districte_baixa","Sant Andreu",220,220,0,0,0,0,100
+"districte_baixa","Sant Martí",220,220,0,0,0,0,100
+"districte_alta","Ciutat Vella",220,220,0,0,0,0,100
+"districte_alta","Eixample",220,220,0,0,0,0,100
+"districte_alta","Sants-Montjuïc",220,220,0,0,0,0,100
+"districte_alta","Les Corts",220,220,0,0,0,0,100
+"districte_alta","Sarrià-Sant Gervasi",220,220,0,0,0,0,100
+"districte_alta","Gràcia",220,220,0,0,0,0,100
+"districte_alta","Horta-Guinardó",220,220,0,0,0,0,100
+"districte_alta","Nou Barris",220,220,0,0,0,0,100
+"districte_alta","Sant Andreu",220,220,0,0,0,0,100
+"districte_alta","Sant Martí",220,220,0,0,0,0,100
+"tipus_moviment","Dins del mateix districte",220,220,0,0,0,0,100
+"tipus_moviment","Entre districtes",1980,1980,0,0,0,0,100

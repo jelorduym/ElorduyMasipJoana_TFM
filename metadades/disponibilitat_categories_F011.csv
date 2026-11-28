@@ -1,0 +1,13 @@
+"variable","ambit","registres","num","nd","nd_punt","buits","altres","zeros","negatius","no_disponibles","pct_numerics","no_disponibles_amb_6_contractes_o_mes"
+"contractes","ciutat",11,11,0,0,0,0,0,0,0,100,0
+"contractes","districte",110,110,0,0,0,0,0,0,0,100,0
+"contractes","barri",803,803,0,0,0,0,0,0,0,100,0
+"lloguer_mensual","ciutat",11,11,0,0,0,0,0,0,0,100,0
+"lloguer_mensual","districte",110,110,0,0,0,0,0,0,0,100,0
+"lloguer_mensual","barri",803,794,9,0,0,0,0,0,9,98.88,0
+"lloguer_m2","ciutat",11,11,0,0,0,0,0,0,0,100,0
+"lloguer_m2","districte",110,110,0,0,0,0,0,0,0,100,0
+"lloguer_m2","barri",803,793,10,0,0,0,0,0,10,98.75,1
+"superficie","ciutat",11,11,0,0,0,0,0,0,0,100,0
+"superficie","districte",110,110,0,0,0,0,0,0,0,100,0
+"superficie","barri",803,802,0,1,0,0,0,0,1,99.88,1

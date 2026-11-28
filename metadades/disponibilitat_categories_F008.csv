@@ -1,0 +1,29 @@
+"dimensio","categoria","cel_les_esperades","numerics","dos_punts","guions","buits","altres","pct_numerics"
+"titulacio","Sense estudis",1100,304,544,252,0,0,27.64
+"titulacio","Estudis primaris, certificat d'escolaritat, EGB",1100,1080,20,0,0,0,98.18
+"titulacio","Batxillerat elemental, graduat escolar, ESO, FPI",1100,1100,0,0,0,0,100
+"titulacio","Batxillerat superior, BUP, COU, FPII, CFGM grau mitjà",1100,1100,0,0,0,0,100
+"titulacio","Estudis universitaris, CFGS grau superior",1100,1100,0,0,0,0,100
+"titulacio","No consta",1100,32,52,1016,0,0,2.91
+"districte_baixa","Ciutat Vella",660,477,60,123,0,0,72.27
+"districte_baixa","Eixample",660,481,63,116,0,0,72.88
+"districte_baixa","Sants-Montjuïc",660,479,69,112,0,0,72.58
+"districte_baixa","Les Corts",660,442,69,149,0,0,66.97
+"districte_baixa","Sarrià-Sant Gervasi",660,455,54,151,0,0,68.94
+"districte_baixa","Gràcia",660,464,61,135,0,0,70.3
+"districte_baixa","Horta-Guinardó",660,475,68,117,0,0,71.97
+"districte_baixa","Nou Barris",660,486,50,124,0,0,73.64
+"districte_baixa","Sant Andreu",660,475,58,127,0,0,71.97
+"districte_baixa","Sant Martí",660,482,64,114,0,0,73.03
+"districte_alta","Ciutat Vella",660,460,50,150,0,0,69.7
+"districte_alta","Eixample",660,496,58,106,0,0,75.15
+"districte_alta","Sants-Montjuïc",660,475,64,121,0,0,71.97
+"districte_alta","Les Corts",660,437,72,151,0,0,66.21
+"districte_alta","Sarrià-Sant Gervasi",660,467,73,120,0,0,70.76
+"districte_alta","Gràcia",660,465,64,131,0,0,70.45
+"districte_alta","Horta-Guinardó",660,500,50,110,0,0,75.76
+"districte_alta","Nou Barris",660,476,57,127,0,0,72.12
+"districte_alta","Sant Andreu",660,463,61,136,0,0,70.15
+"districte_alta","Sant Martí",660,477,67,116,0,0,72.27
+"tipus_moviment","Dins del mateix districte",660,549,14,97,0,0,83.18
+"tipus_moviment","Entre districtes",5940,4167,602,1171,0,0,70.15

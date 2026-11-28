@@ -1,0 +1,12 @@
+"any","registres","barris_origen","barris_destinacio","barris_origen_1_73","barris_destinacio_1_73","anys_correctes","ordre_columnes_diferent","numerics","dos_punts","guions","zeros","buits","altres_no_numerics","claus_buides","claus_duplicades","codis_no_habituals","codis_amb_mes_un_nom","combinacions_esperades","combinacions_absents","pct_cobertura"
+2015,4361,73,73,73,73,TRUE,FALSE,2761,1600,0,0,0,0,0,0,0,0,5329,968,81.84
+2016,4191,73,73,73,73,TRUE,FALSE,2563,1628,0,0,0,0,0,0,0,0,5329,1138,78.65
+2017,4246,73,73,73,73,TRUE,FALSE,2608,1638,0,0,0,0,0,0,0,0,5329,1083,79.68
+2018,4324,73,73,73,73,TRUE,FALSE,2760,1564,0,0,0,0,0,0,0,0,5329,1005,81.14
+2019,4356,73,73,73,73,TRUE,FALSE,2864,1492,0,0,0,0,0,0,0,0,5329,973,81.74
+2020,4249,73,73,73,73,TRUE,FALSE,2672,1577,0,0,0,0,0,0,0,0,5329,1080,79.73
+2021,4388,73,73,73,73,TRUE,FALSE,2975,1413,0,0,0,0,0,0,0,0,5329,941,82.34
+2022,4365,73,73,73,73,TRUE,FALSE,2900,1465,0,0,0,0,0,0,0,0,5329,964,81.91
+2023,4454,73,73,73,73,TRUE,FALSE,2999,1455,0,0,0,0,0,0,0,0,5329,875,83.58
+2024,4483,73,73,73,73,TRUE,FALSE,3009,1474,0,0,0,0,0,0,0,0,5329,846,84.12
+2025,4398,73,73,73,73,TRUE,FALSE,2930,1468,0,0,0,0,0,0,0,0,5329,931,82.53

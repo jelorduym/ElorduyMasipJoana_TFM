@@ -1,0 +1,10 @@
+"serie","ambit","anys","territoris","registres","numerics","guions","buits","altres"
+"HUT","ciutat",12,1,12,12,0,0,0
+"HUT","districte",12,10,120,120,0,0,0
+"HUT","barri",12,65,780,769,11,0,0
+"Places_HUT","ciutat",9,1,9,9,0,0,0
+"Places_HUT","districte",9,10,90,90,0,0,0
+"Places_HUT","barri",9,65,585,387,198,0,0
+"Allotjaments_categoria","ciutat",9,1,153,145,8,0,0
+"Allotjaments_categoria","districte",9,10,900,867,33,0,0
+"Allotjaments_categoria","barri",9,65,2610,865,1745,0,0

@@ -1,0 +1,5 @@
+"capa","registres","registres_referencia","recompte_referencia_coincident","camps_atributs","epsg","tipus_geometria","geometries_no_poligonals","geometries_buides","geometries_invalides","geometries_no_verificables","claus_verificables","claus_buides","claus_duplicades"
+"Districtes",10,10,TRUE,2,25831,"MULTIPOLYGON, POLYGON",0,0,0,0,TRUE,0,0
+"Barris",73,73,TRUE,4,25831,"MULTIPOLYGON, POLYGON",0,0,0,0,TRUE,0,0
+"AEB",233,233,TRUE,5,25831,"MULTIPOLYGON, POLYGON",0,0,0,0,TRUE,0,0
+"Seccions_censals",1068,1068,TRUE,6,25831,"MULTIPOLYGON, POLYGON",0,0,0,0,FALSE,NA,NA

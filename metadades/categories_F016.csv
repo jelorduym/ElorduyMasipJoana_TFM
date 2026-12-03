@@ -1,0 +1,464 @@
+"edicio","camp","categoria","registres"
+2014,"BCN1","ALTRES",4136
+2014,"BCN1","COMERÇ AL DETALL",21414
+2014,"BCN1","LOCAL BUIT",10593
+2014,"BCN1","SERVEIS",31290
+2014,"BCN2","ALTRES",6345
+2014,"BCN2","AUTOMOCIÓ",360
+2014,"BCN2","EQUIPAMENT PERSONAL",5116
+2014,"BCN2","LOCAL BUIT",10593
+2014,"BCN2","OCI I CULTURA",2801
+2014,"BCN2","PARAMENT DE LA LLAR",3088
+2014,"BCN2","QUOTIDIÀ ALIMENTARI",6574
+2014,"BCN2","QUOTIDIÀ NO ALIMENTARI",1725
+2014,"BCN2","SERVEIS",30831
+2014,"BCN3","ACTIVITATS IMMOBILIÀRIES",605
+2014,"BCN3","ALIMENTACIÓ",2407
+2014,"BCN3","ALTRES",17996
+2014,"BCN3","APARELLS DOMÈSTICS",301
+2014,"BCN3","BEGUDES",199
+2014,"BCN3","CALÇAT I PELL",616
+2014,"BCN3","CARN I PORC",655
+2014,"BCN3","COMBUSTIBLES I CARBURANTS",60
+2014,"BCN3","DROGUERIA I PERFUMERIA",534
+2014,"BCN3","ENSENYAMENT",2265
+2014,"BCN3","EQUIPAMENTS CULTURALS I RECREATIUS",313
+2014,"BCN3","FARMÀCIES",1066
+2014,"BCN3","FINANCES I ASSEGURANCES",1553
+2014,"BCN3","FLORISTERIES",301
+2014,"BCN3","FRUITES I VERDURES",850
+2014,"BCN3","GRANS MAGATZEMS, HIPERMERCATS I CENTRES COMERCIALS",20
+2014,"BCN3","HERBOLARIS",65
+2014,"BCN3","INFORMÀTICA",472
+2014,"BCN3","JOGUINES I ESPORTS",517
+2014,"BCN3","JOGUINES I ESPORTS**",341
+2014,"BCN3","JOIERIA, RELLOTGERIA I BIJUTERIA",729
+2014,"BCN3","LLIBRES, DIARIS I REVISTES",1126
+2014,"BCN3","LOCAL BUIT",10593
+2014,"BCN3","MANTENIMENT, NETEJA I PRODUCCIÓ",763
+2014,"BCN3","MAQUINÀRIA",127
+2014,"BCN3","MATERIAL EQUIPAMENT LLAR",553
+2014,"BCN3","MERCATS",40
+2014,"BCN3","MERCERIA",281
+2014,"BCN3","MOBLES I ARTICLES FUSTA I METALL",1640
+2014,"BCN3","MÚSICA*",345
+2014,"BCN3","OUS I AUS",51
+2014,"BCN3","PA, PASTISSERIA I LÀCTICS",1706
+2014,"BCN3","PARAMENT FERRETERIA",293
+2014,"BCN3","PEIX I MARISC",170
+2014,"BCN3","REPARACIONS (ELECTRODOMÈSTICS I AUTOMÒBILS)",1284
+2014,"BCN3","RESTAURANTS, BARS I HOTELS (INCLÒS HOSTALS, PENSIONS I FONDES)",10252
+2014,"BCN3","SANITAT I ASSISTÈNCIA",1385
+2014,"BCN3","SEGELLS, MONEDES I ANTIGUITATS",613
+2014,"BCN3","TABAC I ARTICLES FUMADORS",496
+2014,"BCN3","VEHICLES",360
+2014,"BCN3","VESTIR",3490
+2016,"N_PRINCIP","Actiu",60265
+2016,"N_PRINCIP","Sense activitat",4745
+2016,"N_PRINCIP","Sense informació",13023
+2016,"N_SECTOR","Altres",5745
+2016,"N_SECTOR","Comerç al detall",22747
+2016,"N_SECTOR","En reforma",698
+2016,"N_SECTOR","Locals buits en lloguer",2208
+2016,"N_SECTOR","Locals buits en venda",787
+2016,"N_SECTOR","Locals buits en venda i lloguer",1052
+2016,"N_SECTOR","Sense informació",13023
+2016,"N_SECTOR","Serveis",31773
+2016,"N_GRUPACT","-",17768
+2016,"N_GRUPACT","Activitats immobiliàries",805
+2016,"N_GRUPACT","Altres",20867
+2016,"N_GRUPACT","Automoció",273
+2016,"N_GRUPACT","Ensenyament",1907
+2016,"N_GRUPACT","Equipament personal",5175
+2016,"N_GRUPACT","Equipaments culturals i recreatius",1236
+2016,"N_GRUPACT","Finances i assegurances",1511
+2016,"N_GRUPACT","Manteniment, neteja i producció",324
+2016,"N_GRUPACT","Oci i cultura",1801
+2016,"N_GRUPACT","Parament de la llar",2101
+2016,"N_GRUPACT","Quotidià alimentari",8536
+2016,"N_GRUPACT","Quotidià no alimentari",2181
+2016,"N_GRUPACT","Reparacions (Electrodomèstics i automòbils)",1511
+2016,"N_GRUPACT","Restaurants, bars i hotels (Inclòs hostals, pensions i fondes)",10339
+2016,"N_GRUPACT","Sanitat i assistència",1698
+2016,"N_ACT","-",17768
+2016,"N_ACT","Activitats de la construcció",1827
+2016,"N_ACT","Activitats de transport i emmagatzematge",2008
+2016,"N_ACT","Activitats immobiliàries",805
+2016,"N_ACT","Activitats industrials",341
+2016,"N_ACT","Administració",311
+2016,"N_ACT","Agències de viatge",324
+2016,"N_ACT","Altres",2906
+2016,"N_ACT","Aparells domèstics",191
+2016,"N_ACT","Arranjaments",552
+2016,"N_ACT","Arts gràfiques",700
+2016,"N_ACT","Associacions",764
+2016,"N_ACT","Begudes",204
+2016,"N_ACT","Calçat i pell",882
+2016,"N_ACT","Carn i Porc",1137
+2016,"N_ACT","Centres d'estètica",1188
+2016,"N_ACT","Combustibles i carburants",75
+2016,"N_ACT","Drogueria i perfumeria",796
+2016,"N_ACT","Ensenyament",1907
+2016,"N_ACT","Equipamants religiosos",325
+2016,"N_ACT","Equipaments culturals i recreatius",1236
+2016,"N_ACT","Esports",466
+2016,"N_ACT","Fabricació tèxtil",75
+2016,"N_ACT","Farmàcies",1090
+2016,"N_ACT","Finances i assegurances",1511
+2016,"N_ACT","Floristeries",240
+2016,"N_ACT","Fruites i verdures",1143
+2016,"N_ACT","Grans magatzems i hipermercats",30
+2016,"N_ACT","Herbolaris",220
+2016,"N_ACT","Informàtica",677
+2016,"N_ACT","Joguines i esports",435
+2016,"N_ACT","Joieria, rellotgeria i bijuteria",768
+2016,"N_ACT","Llibres, diaris i revistes",605
+2016,"N_ACT","Locutoris",205
+2016,"N_ACT","Manteniment, neteja i similars",323
+2016,"N_ACT","Maquinària",60
+2016,"N_ACT","Material equipament llar",786
+2016,"N_ACT","Merceria",229
+2016,"N_ACT","Mobles i articles fusta i metall",496
+2016,"N_ACT","Música",84
+2016,"N_ACT","Optiques i fotografia",492
+2016,"N_ACT","Ous i aus",304
+2016,"N_ACT","Pa, pastisseria i làctics",1522
+2016,"N_ACT","Parament ferreteria",388
+2016,"N_ACT","Pàrkings i garatges",503
+2016,"N_ACT","Peix i marisc",578
+2016,"N_ACT","Perruqueries",2613
+2016,"N_ACT","Reparacions (Electrodomèstics i automòbils)",1511
+2016,"N_ACT","Resta alimentació",3266
+2016,"N_ACT","Sanitat i assistència",1698
+2016,"N_ACT","Segells, monedes i antiguitats",119
+2016,"N_ACT","Serveis a les empreses i oficines",2795
+2016,"N_ACT","Serveis d'allotjament",656
+2016,"N_ACT","Serveis de menjar i begudes",9680
+2016,"N_ACT","Serveis de telecomunicacions",145
+2016,"N_ACT","Serveis Socials",415
+2016,"N_ACT","Souvenirs i basars",985
+2016,"N_ACT","Tabac i articles fumadors",382
+2016,"N_ACT","Tintoreries",365
+2016,"N_ACT","Vehicles",273
+2016,"N_ACT","Vestir",3296
+2016,"N_ACT","Veterinaris / Mascotes",357
+2019,"Nom_Principal_Activitat","Actiu",61558
+2019,"Nom_Principal_Activitat","Sense activitat Econòmica",18996
+2019,"Nom_Sector_Activitat","Altres",6148
+2019,"Nom_Sector_Activitat","Comerç al detall",21326
+2019,"Nom_Sector_Activitat","Comerç al detall /Engròs",682
+2019,"Nom_Sector_Activitat","En reforma",954
+2019,"Nom_Sector_Activitat","Locals buits en lloguer",1396
+2019,"Nom_Sector_Activitat","Locals buits en venda",642
+2019,"Nom_Sector_Activitat","Locals buits en venda i lloguer",564
+2019,"Nom_Sector_Activitat","Sense informació",11164
+2019,"Nom_Sector_Activitat","Sense informació - Havia tingut activitat (rètol)",4276
+2019,"Nom_Sector_Activitat","Serveis",33402
+2019,"Nom_Grup_Activitat","Activitats immobiliàries",950
+2019,"Nom_Grup_Activitat","Altres",21496
+2019,"Nom_Grup_Activitat","Automoció",386
+2019,"Nom_Grup_Activitat","Ensenyament",2115
+2019,"Nom_Grup_Activitat","Equipament personal",4918
+2019,"Nom_Grup_Activitat","Equipaments culturals i recreatius",1037
+2019,"Nom_Grup_Activitat","Finances i assegurances",1242
+2019,"Nom_Grup_Activitat","Grup no definit",18996
+2019,"Nom_Grup_Activitat","Manteniment, neteja i producció",321
+2019,"Nom_Grup_Activitat","Oci i cultura",1644
+2019,"Nom_Grup_Activitat","Parament de la llar",2421
+2019,"Nom_Grup_Activitat","Quotidià alimentari",7850
+2019,"Nom_Grup_Activitat","Quotidià no alimentari",2592
+2019,"Nom_Grup_Activitat","Reparacions (Electrodomèstics i automòbils)",1405
+2019,"Nom_Grup_Activitat","Restaurants, bars i hotels (Inclòs hostals, pensions i fondes)",11157
+2019,"Nom_Grup_Activitat","Sanitat i assistència",2024
+2019,"Nom_Activitat","Activitats de la construcció",1965
+2019,"Nom_Activitat","Activitats de transport",448
+2019,"Nom_Activitat","Activitats de transport i emmagatzematge",141
+2019,"Nom_Activitat","Activitats emmagatzematge",1442
+2019,"Nom_Activitat","Activitats immobiliàries",950
+2019,"Nom_Activitat","Activitats industrials",712
+2019,"Nom_Activitat","Administració",361
+2019,"Nom_Activitat","Agències de viatge",324
+2019,"Nom_Activitat","altres",16
+2019,"Nom_Activitat","Altres",2073
+2019,"Nom_Activitat","Altres ( per exemple VENDING)",16
+2019,"Nom_Activitat","Altres equipaments esportius",221
+2019,"Nom_Activitat","Aparells domèstics",169
+2019,"Nom_Activitat","Arranjaments",692
+2019,"Nom_Activitat","Arts gràfiques",642
+2019,"Nom_Activitat","Associacions",952
+2019,"Nom_Activitat","Autoservei / Supermercat",2337
+2019,"Nom_Activitat","Bars   / CIBERCAFÈ",3290
+2019,"Nom_Activitat","Bars especials amb actuació / Bars musicals / Discoteques /PUB",315
+2019,"Nom_Activitat","Basars",554
+2019,"Nom_Activitat","Begudes",254
+2019,"Nom_Activitat","Calçat i pell",808
+2019,"Nom_Activitat","Carn i Porc",1069
+2019,"Nom_Activitat","Centres d'estètica",1499
+2019,"Nom_Activitat","Combustibles i carburants",72
+2019,"Nom_Activitat","Drogueria i perfumeria",680
+2019,"Nom_Activitat","En reforma",954
+2019,"Nom_Activitat","Ensenyament",2115
+2019,"Nom_Activitat","Equipaments culturals i recreatius",1037
+2019,"Nom_Activitat","Equipaments religiosos",393
+2019,"Nom_Activitat","Esports",75
+2019,"Nom_Activitat","Fabricació tèxtil",150
+2019,"Nom_Activitat","Farmàcies PARAFARMÀCIA",1086
+2019,"Nom_Activitat","Finances i assegurances",1242
+2019,"Nom_Activitat","Floristeries",229
+2019,"Nom_Activitat","Fotografia",134
+2019,"Nom_Activitat","Fruites i verdures",1021
+2019,"Nom_Activitat","Gimnàs /fitnes",292
+2019,"Nom_Activitat","Grans magatzems i hipermercats",20
+2019,"Nom_Activitat","Herbolaris, dietètica i NUTRICIÓ",337
+2019,"Nom_Activitat","Informàtica",691
+2019,"Nom_Activitat","Joguines i esports",419
+2019,"Nom_Activitat","Joieria, rellotgeria i bijuteria",731
+2019,"Nom_Activitat","Llibres, diaris i revistes",453
+2019,"Nom_Activitat","Locals buits en lloguer",1396
+2019,"Nom_Activitat","Locals buits en venda",642
+2019,"Nom_Activitat","Locals buits en venda i lloguer",564
+2019,"Nom_Activitat","Locutoris",157
+2019,"Nom_Activitat","Manteniment, neteja i similars",321
+2019,"Nom_Activitat","Maquinària",67
+2019,"Nom_Activitat","Material equipament llar",966
+2019,"Nom_Activitat","Merceria",222
+2019,"Nom_Activitat","Mobles i articles fusta i metall",556
+2019,"Nom_Activitat","Música",81
+2019,"Nom_Activitat","Òptiques",328
+2019,"Nom_Activitat","Òptiques i fotografia",27
+2019,"Nom_Activitat","Ous i aus",280
+2019,"Nom_Activitat","Pa, pastisseria i làctics",1562
+2019,"Nom_Activitat","Parament ferreteria",309
+2019,"Nom_Activitat","Pàrquings i garatges",494
+2019,"Nom_Activitat","Peix i marisc",499
+2019,"Nom_Activitat","Perruqueries",2659
+2019,"Nom_Activitat","Plats preparats (no degustació)",146
+2019,"Nom_Activitat","Reparacions (Electrodomèstics i automòbils)",1405
+2019,"Nom_Activitat","Restaurants",5599
+2019,"Nom_Activitat","Sanitat i assistència",2024
+2019,"Nom_Activitat","Segells, monedes i antiguitats",192
+2019,"Nom_Activitat","Sense informació",11164
+2019,"Nom_Activitat","Sense informació - Havia tingut activitat (rètol)",4276
+2019,"Nom_Activitat","Serveis a les empreses i oficines",3464
+2019,"Nom_Activitat","serveis d'allotjament",740
+2019,"Nom_Activitat","serveis de menjar i begudes",88
+2019,"Nom_Activitat","Serveis de menjar take away MENJAR RÀPID",929
+2019,"Nom_Activitat","Serveis de telecomunicacions",233
+2019,"Nom_Activitat","Serveis Socials",450
+2019,"Nom_Activitat","Souvenirs",345
+2019,"Nom_Activitat","Souvenirs i basars",40
+2019,"Nom_Activitat","Tabac i articles fumadors",417
+2019,"Nom_Activitat","Tintoreries",432
+2019,"Nom_Activitat","Vehicles",386
+2019,"Nom_Activitat","Vestir",3157
+2019,"Nom_Activitat","Veterinaris / Mascotes",392
+2019,"Nom_Activitat","Xocolateries / Geladeries / Degustació",164
+2022,"Nom_Principal_Activitat","Actiu",58908
+2022,"Nom_Principal_Activitat","Sense activitat Econòmica",7180
+2022,"Nom_Sector_Activitat","Altres",6153
+2022,"Nom_Sector_Activitat","Comerç al detall",20293
+2022,"Nom_Sector_Activitat","Comerç al detall /Engròs",458
+2022,"Nom_Sector_Activitat","Locals buits en lloguer",1164
+2022,"Nom_Sector_Activitat","Locals buits en venda",364
+2022,"Nom_Sector_Activitat","Locals buits en venda i lloguer",5652
+2022,"Nom_Sector_Activitat","Serveis",32004
+2022,"Nom_Grup_Activitat","Activitats immobiliàries",870
+2022,"Nom_Grup_Activitat","Altres",20693
+2022,"Nom_Grup_Activitat","Automoció",400
+2022,"Nom_Grup_Activitat","Ensenyament",2066
+2022,"Nom_Grup_Activitat","Equipament personal",4063
+2022,"Nom_Grup_Activitat","Equipaments culturals i recreatius",934
+2022,"Nom_Grup_Activitat","Finances i assegurances",1028
+2022,"Nom_Grup_Activitat","Grup no definit",7180
+2022,"Nom_Grup_Activitat","Manteniment, neteja i producció",276
+2022,"Nom_Grup_Activitat","Oci i cultura",1599
+2022,"Nom_Grup_Activitat","Parament de la llar",2382
+2022,"Nom_Grup_Activitat","Quotidià alimentari",7967
+2022,"Nom_Grup_Activitat","Quotidià no alimentari",2486
+2022,"Nom_Grup_Activitat","Reparacions (Electrodomèstics i automòbils)",1329
+2022,"Nom_Grup_Activitat","Restaurants, bars i hotels (Inclòs hostals, pensions i fondes)",10722
+2022,"Nom_Grup_Activitat","Sanitat i assistència",2093
+2022,"Nom_Activitat","Activitats de la construcció",1840
+2022,"Nom_Activitat","Activitats de transport",485
+2022,"Nom_Activitat","Activitats emmagatzematge",1688
+2022,"Nom_Activitat","Activitats immobiliàries",870
+2022,"Nom_Activitat","Activitats industrials",1049
+2022,"Nom_Activitat","Administració",358
+2022,"Nom_Activitat","Agències de viatge",254
+2022,"Nom_Activitat","altres",24
+2022,"Nom_Activitat","Altres",1521
+2022,"Nom_Activitat","Altres ( per exemple VENDING)",10
+2022,"Nom_Activitat","Altres equipaments esportius",252
+2022,"Nom_Activitat","Aparells domèstics",158
+2022,"Nom_Activitat","Arranjaments",649
+2022,"Nom_Activitat","Arts gràfiques",583
+2022,"Nom_Activitat","Associacions",856
+2022,"Nom_Activitat","Autoservei / Supermercat",2509
+2022,"Nom_Activitat","Bars / CIBERCAFÈ",3447
+2022,"Nom_Activitat","Bars especials amb actuació / Bars musicals / Discoteques /PUB",345
+2022,"Nom_Activitat","Basars",572
+2022,"Nom_Activitat","Begudes",273
+2022,"Nom_Activitat","Calçat i pell",621
+2022,"Nom_Activitat","Carn i Porc",1036
+2022,"Nom_Activitat","Centres d'estètica",1597
+2022,"Nom_Activitat","Combustibles i carburants",69
+2022,"Nom_Activitat","Drogueria i perfumeria",602
+2022,"Nom_Activitat","Ensenyament",2066
+2022,"Nom_Activitat","Equipaments culturals i recreatius",934
+2022,"Nom_Activitat","Equipaments religiosos",377
+2022,"Nom_Activitat","Fabricació tèxtil",147
+2022,"Nom_Activitat","Farmàcies PARAFARMÀCIA",1076
+2022,"Nom_Activitat","Finances i assegurances",1028
+2022,"Nom_Activitat","Floristeries",269
+2022,"Nom_Activitat","Fotografia",144
+2022,"Nom_Activitat","Fruites i verdures",1050
+2022,"Nom_Activitat","Gimnàs /fitnes",368
+2022,"Nom_Activitat","Grans magatzems i hipermercats",24
+2022,"Nom_Activitat","Herbolaris, dietètica i NUTRICIÓ",291
+2022,"Nom_Activitat","Informàtica",710
+2022,"Nom_Activitat","Joguines i esports",406
+2022,"Nom_Activitat","Joieria, rellotgeria i bijuteria",628
+2022,"Nom_Activitat","Llibres, diaris i revistes",402
+2022,"Nom_Activitat","Locals buits en lloguer",1164
+2022,"Nom_Activitat","Locals buits en venda",364
+2022,"Nom_Activitat","Locals buits en venda i lloguer",773
+2022,"Nom_Activitat","Locals buits en venda i lloguer – reanalisi",4879
+2022,"Nom_Activitat","Locutoris",117
+2022,"Nom_Activitat","Manteniment, neteja i similars",276
+2022,"Nom_Activitat","Maquinària",65
+2022,"Nom_Activitat","Material equipament llar",968
+2022,"Nom_Activitat","Merceria",180
+2022,"Nom_Activitat","Mobles i articles fusta i metall",515
+2022,"Nom_Activitat","Música",81
+2022,"Nom_Activitat","Òptiques",324
+2022,"Nom_Activitat","Ous i aus",265
+2022,"Nom_Activitat","Pa, pastisseria i làctics",1545
+2022,"Nom_Activitat","Parament ferreteria",280
+2022,"Nom_Activitat","Pàrquings i garatges",466
+2022,"Nom_Activitat","Peix i marisc",461
+2022,"Nom_Activitat","Perruqueries",2616
+2022,"Nom_Activitat","Plats preparats (no degustació)",202
+2022,"Nom_Activitat","Reparacions (Electrodomèstics i automòbils)",1329
+2022,"Nom_Activitat","Resta alimentació",1
+2022,"Nom_Activitat","Restaurants",5088
+2022,"Nom_Activitat","Sanitat i assistència",2093
+2022,"Nom_Activitat","Segells, monedes i antiguitats",203
+2022,"Nom_Activitat","Serveis a les empreses i oficines",3214
+2022,"Nom_Activitat","serveis d'allotjament",720
+2022,"Nom_Activitat","serveis de menjar i begudes",74
+2022,"Nom_Activitat","Serveis de menjar take away MENJAR RÀPID",840
+2022,"Nom_Activitat","Serveis de telecomunicacions",204
+2022,"Nom_Activitat","Serveis Socials",470
+2022,"Nom_Activitat","Souvenirs",254
+2022,"Nom_Activitat","Souvenirs i basars",2
+2022,"Nom_Activitat","Tabac i articles fumadors",448
+2022,"Nom_Activitat","Tintoreries",416
+2022,"Nom_Activitat","Vehicles",400
+2022,"Nom_Activitat","Vestir",2634
+2022,"Nom_Activitat","Veterinaris / Mascotes",395
+2022,"Nom_Activitat","Xocolateries / Geladeries / Degustació",174
+2024,"Nom_Principal_Activitat","Actiu",61875
+2024,"Nom_Principal_Activitat","Sense activitat Econòmica",6149
+2024,"Nom_Sector_Activitat","Altres",6968
+2024,"Nom_Sector_Activitat","Comerç al detall",20784
+2024,"Nom_Sector_Activitat","Comerç al detall /Engròs",383
+2024,"Nom_Sector_Activitat","Locals buits en lloguer",2864
+2024,"Nom_Sector_Activitat","Locals buits en venda",279
+2024,"Nom_Sector_Activitat","Locals buits en venda i lloguer",3006
+2024,"Nom_Sector_Activitat","Serveis",33740
+2024,"Nom_Grup_Activitat","Activitats immobiliàries",894
+2024,"Nom_Grup_Activitat","Altres",22934
+2024,"Nom_Grup_Activitat","Automoció",384
+2024,"Nom_Grup_Activitat","Ensenyament",2214
+2024,"Nom_Grup_Activitat","Equipament personal",4168
+2024,"Nom_Grup_Activitat","Equipaments culturals i recreatius",907
+2024,"Nom_Grup_Activitat","Finances i assegurances",918
+2024,"Nom_Grup_Activitat","Grup no definit",6149
+2024,"Nom_Grup_Activitat","Manteniment, neteja i producció",280
+2024,"Nom_Grup_Activitat","Oci i cultura",1698
+2024,"Nom_Grup_Activitat","Parament de la llar",2370
+2024,"Nom_Grup_Activitat","Quotidià alimentari",8144
+2024,"Nom_Grup_Activitat","Quotidià no alimentari",2486
+2024,"Nom_Grup_Activitat","Reparacions (Electrodomèstics i automòbils)",1301
+2024,"Nom_Grup_Activitat","Restaurants, bars i hotels (Inclòs hostals, pensions i fondes)",10864
+2024,"Nom_Grup_Activitat","Sanitat i assistència",2313
+2024,"Nom_Activitat","Activitats de la construcció",1869
+2024,"Nom_Activitat","Activitats de transport",493
+2024,"Nom_Activitat","Activitats emmagatzematge",2419
+2024,"Nom_Activitat","Activitats immobiliàries",894
+2024,"Nom_Activitat","Activitats industrials",1344
+2024,"Nom_Activitat","Administració",373
+2024,"Nom_Activitat","Agències de viatge",257
+2024,"Nom_Activitat","altres",6
+2024,"Nom_Activitat","Altres",1565
+2024,"Nom_Activitat","Altres ( per exemple VENDING)",4
+2024,"Nom_Activitat","Altres equipaments esportius",205
+2024,"Nom_Activitat","Aparells domèstics",150
+2024,"Nom_Activitat","Arranjaments",641
+2024,"Nom_Activitat","Arts gràfiques",582
+2024,"Nom_Activitat","Associacions",998
+2024,"Nom_Activitat","Autoservei / Supermercat",2594
+2024,"Nom_Activitat","Bars   / CIBERCAFÈ",4273
+2024,"Nom_Activitat","Bars especials amb actuació / Bars musicals / Discoteques /PUB",387
+2024,"Nom_Activitat","Basars",615
+2024,"Nom_Activitat","Begudes",272
+2024,"Nom_Activitat","Calçat i pell",630
+2024,"Nom_Activitat","Carn i Porc",1017
+2024,"Nom_Activitat","Centres d'estètica",1880
+2024,"Nom_Activitat","Combustibles i carburants",64
+2024,"Nom_Activitat","Drogueria i perfumeria",593
+2024,"Nom_Activitat","Ensenyament",2214
+2024,"Nom_Activitat","Equipaments culturals i recreatius",907
+2024,"Nom_Activitat","Equipaments religiosos",406
+2024,"Nom_Activitat","Esports",2
+2024,"Nom_Activitat","Fabricació tèxtil",141
+2024,"Nom_Activitat","Farmàcies PARAFARMÀCIA",1070
+2024,"Nom_Activitat","Finances i assegurances",918
+2024,"Nom_Activitat","Floristeries",273
+2024,"Nom_Activitat","Fotografia",161
+2024,"Nom_Activitat","Fruites i verdures",985
+2024,"Nom_Activitat","Gimnàs /fitnes",486
+2024,"Nom_Activitat","Grans magatzems i hipermercats",13
+2024,"Nom_Activitat","Herbolaris, dietètica i NUTRICIÓ",270
+2024,"Nom_Activitat","Informàtica",764
+2024,"Nom_Activitat","Joguines i esports",450
+2024,"Nom_Activitat","Joieria, rellotgeria i bijuteria",678
+2024,"Nom_Activitat","Llibres, diaris i revistes",387
+2024,"Nom_Activitat","Locals buits en lloguer",2864
+2024,"Nom_Activitat","Locals buits en venda",279
+2024,"Nom_Activitat","Locals buits en venda i lloguer",3006
+2024,"Nom_Activitat","Locutoris",91
+2024,"Nom_Activitat","Manteniment, neteja i similars",280
+2024,"Nom_Activitat","Maquinària",67
+2024,"Nom_Activitat","Material equipament llar",1012
+2024,"Nom_Activitat","Merceria",173
+2024,"Nom_Activitat","Mobles i articles fusta i metall",526
+2024,"Nom_Activitat","Música",97
+2024,"Nom_Activitat","Òptiques",333
+2024,"Nom_Activitat","Òptiques i fotografia",1
+2024,"Nom_Activitat","Ous i aus",260
+2024,"Nom_Activitat","Pa, pastisseria i làctics",1804
+2024,"Nom_Activitat","Parament ferreteria",266
+2024,"Nom_Activitat","Pàrquings i garatges",445
+2024,"Nom_Activitat","Peix i marisc",437
+2024,"Nom_Activitat","Perruqueries",2807
+2024,"Nom_Activitat","Plats preparats (no degustació)",233
+2024,"Nom_Activitat","Reparacions (Electrodomèstics i automòbils)",1301
+2024,"Nom_Activitat","Resta alimentació",2
+2024,"Nom_Activitat","Restaurants",4430
+2024,"Nom_Activitat","Sanitat i assistència",2313
+2024,"Nom_Activitat","Segells, monedes i antiguitats",143
+2024,"Nom_Activitat","Serveis a les empreses i oficines",3411
+2024,"Nom_Activitat","serveis d'allotjament",764
+2024,"Nom_Activitat","serveis de menjar i begudes",74
+2024,"Nom_Activitat","Serveis de menjar take away MENJAR RÀPID",778
+2024,"Nom_Activitat","Serveis de telecomunicacions",204
+2024,"Nom_Activitat","Serveis Socials",500
+2024,"Nom_Activitat","Souvenirs",342
+2024,"Nom_Activitat","Souvenirs i basars",2
+2024,"Nom_Activitat","Tabac i articles fumadors",489
+2024,"Nom_Activitat","Tintoreries",422
+2024,"Nom_Activitat","Vehicles",384
+2024,"Nom_Activitat","Vestir",2687
+2024,"Nom_Activitat","Veterinaris / Mascotes",399
+2024,"Nom_Activitat","Xocolateries / Geladeries / Degustació",148

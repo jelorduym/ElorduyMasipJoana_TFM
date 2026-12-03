@@ -1,0 +1,6 @@
+"edicio","fitxer","registres","registres_referencia","recompte_referencia_coincident","camps","codificacio_lectura","camp_id","id_buits","id_duplicats","files_duplicades","camp_districte","districtes","camp_barri","barris","camp_seccio","seccions","codis_districte_barri_buits","camp_any","anys_discrepants","camps_sense_valors","cel_les_buides","camps_classificacio","camps_coordenades"
+2014,"2014_CENS_ACTIVITATS_COMERCIALS.csv",67433,NA,NA,19,"UTF-8-BOM",NA,NA,NA,989,"CDISTRI",11,"CBARRI",74,NA,NA,0,NA,NA,0,2689,3,"X; Y; X_ED50; Y_ED50"
+2016,"2016_CENS_LOCALS_PlantaBaixa.csv",78033,78033,TRUE,34,"UTF-8-BOM","ID_BCN",0,0,0,"Codi_Districte",10,"Codi_Barri",73,NA,NA,0,NA,NA,0,281711,4,"LATITUD; LONGITUD"
+2019,"2019_CensComercialBCN_Detall.csv",80554,80554,TRUE,49,"UTF-8-BOM","ID_Bcn_2019",0,0,0,"Codi_Districte",10,"Codi_Barri",73,"Seccio_Censal",1083,0,NA,NA,0,461487,4,"Latitud; Longitud"
+2022,"2022_CensComercialBCN.csv",66088,66088,TRUE,49,"UTF-8-BOM","ID_Global",0,0,0,"Codi_Districte",10,"Codi_Barri",73,"Seccio_Censal",1067,0,NA,NA,0,376972,4,"Latitud; Longitud"
+2024,"2024_CensComercial_BCN.csv",68024,68024,TRUE,49,"UTF-8-BOM","ID_Global",0,0,0,"Codi_Districte",10,"Codi_Barri",73,"Seccio_Censal",1067,0,NA,NA,0,389786,4,"Latitud; Longitud"

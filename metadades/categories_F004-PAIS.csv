@@ -1,0 +1,193 @@
+"categoria_pais","a_taula_territorial","a_taula_sexe","territoris_on_apareix"
+"Afganistan",TRUE,TRUE,11
+"Albània",TRUE,TRUE,11
+"Alemanya",TRUE,TRUE,11
+"Algèria",TRUE,TRUE,11
+"Andorra",TRUE,TRUE,11
+"Angola",TRUE,TRUE,11
+"Antigua i Barbuda",TRUE,TRUE,8
+"Aràbia Saudí",TRUE,TRUE,11
+"Argentina",TRUE,TRUE,11
+"Armènia",TRUE,TRUE,11
+"Austràlia",TRUE,TRUE,11
+"Àustria",TRUE,TRUE,11
+"Azerbaidjan",TRUE,TRUE,11
+"Bahames, les",TRUE,TRUE,11
+"Bahrain",TRUE,TRUE,11
+"Bangladesh",TRUE,TRUE,11
+"Barbados",TRUE,TRUE,11
+"Belarús",TRUE,TRUE,11
+"Bèlgica",TRUE,TRUE,11
+"Belize",TRUE,TRUE,7
+"Benín",TRUE,TRUE,11
+"Bhutan",TRUE,TRUE,4
+"Bolívia",TRUE,TRUE,11
+"Bòsnia i Hercegovina",TRUE,TRUE,11
+"Botswana",TRUE,TRUE,6
+"Brasil",TRUE,TRUE,11
+"Brunei",TRUE,TRUE,4
+"Bulgària",TRUE,TRUE,11
+"Burkina Faso",TRUE,TRUE,11
+"Burundi",TRUE,TRUE,9
+"Cambodja",TRUE,TRUE,11
+"Camerun",TRUE,TRUE,11
+"Canadà",TRUE,TRUE,11
+"Cap Verd",TRUE,TRUE,11
+"Colòmbia",TRUE,TRUE,11
+"Comores, les",TRUE,TRUE,6
+"Congo",TRUE,TRUE,11
+"Corea del Nord",TRUE,TRUE,10
+"Corea del Sud",TRUE,TRUE,11
+"Costa d'Ivori",TRUE,TRUE,11
+"Costa Rica",TRUE,TRUE,11
+"Croàcia",TRUE,TRUE,11
+"Cuba",TRUE,TRUE,11
+"Dinamarca",TRUE,TRUE,11
+"Djibouti",TRUE,TRUE,10
+"Dominica",TRUE,TRUE,11
+"Egipte",TRUE,TRUE,11
+"El Salvador",TRUE,TRUE,11
+"Emirats Àrabs Units, els",TRUE,TRUE,11
+"Equador",TRUE,TRUE,11
+"Eritrea",TRUE,TRUE,9
+"Eslovàquia",TRUE,TRUE,11
+"Eslovènia",TRUE,TRUE,11
+"Espanya",TRUE,TRUE,11
+"Estats Units, els",TRUE,TRUE,11
+"Estònia",TRUE,TRUE,11
+"Eswatini",TRUE,TRUE,8
+"Etiòpia",TRUE,TRUE,11
+"Fiji",TRUE,TRUE,4
+"Filipines",TRUE,TRUE,11
+"Finlàndia",TRUE,TRUE,11
+"França",TRUE,TRUE,11
+"Gabon",TRUE,TRUE,11
+"Gàmbia",TRUE,TRUE,11
+"Geòrgia",TRUE,TRUE,11
+"Ghana",TRUE,TRUE,11
+"Grècia",TRUE,TRUE,11
+"Grenada",TRUE,TRUE,11
+"Guatemala",TRUE,TRUE,11
+"Guinea",TRUE,TRUE,11
+"Guinea-Bissau",TRUE,TRUE,11
+"Guinea Equatorial",TRUE,TRUE,11
+"Guyana",TRUE,TRUE,10
+"Haití",TRUE,TRUE,11
+"Hondures",TRUE,TRUE,11
+"Hongria",TRUE,TRUE,11
+"Iemen, el",TRUE,TRUE,11
+"Illes Salomó",TRUE,TRUE,2
+"Índia",TRUE,TRUE,11
+"Indonèsia",TRUE,TRUE,11
+"Iran",TRUE,TRUE,11
+"Iraq, l'",TRUE,TRUE,11
+"Irlanda",TRUE,TRUE,11
+"Islàndia",TRUE,TRUE,11
+"Israel",TRUE,TRUE,11
+"Itàlia",TRUE,TRUE,11
+"Jamaica",TRUE,TRUE,10
+"Japó",TRUE,TRUE,11
+"Jordània",TRUE,TRUE,11
+"Kazakhstan",TRUE,TRUE,11
+"Kenya",TRUE,TRUE,11
+"Kirguizstan",TRUE,TRUE,11
+"Kiribati",TRUE,TRUE,2
+"Kuwait",TRUE,TRUE,11
+"Lao",TRUE,TRUE,10
+"Lesotho",TRUE,TRUE,9
+"Letònia",TRUE,TRUE,11
+"Líban",TRUE,TRUE,11
+"Libèria",TRUE,TRUE,11
+"Líbia",TRUE,TRUE,11
+"Liechtenstein",TRUE,TRUE,8
+"Lituània",TRUE,TRUE,11
+"Luxemburg",TRUE,TRUE,11
+"Macedònia",TRUE,TRUE,11
+"Macedònia del Nord",TRUE,TRUE,11
+"Madagascar",TRUE,TRUE,11
+"Malàisia",TRUE,TRUE,11
+"Malawi",TRUE,TRUE,10
+"Maldives",TRUE,TRUE,9
+"Mali",TRUE,TRUE,11
+"Malta",TRUE,TRUE,11
+"Marroc, el",TRUE,TRUE,11
+"Maurici",TRUE,TRUE,10
+"Mauritània",TRUE,TRUE,11
+"Mèxic",TRUE,TRUE,11
+"Moçambic",TRUE,TRUE,11
+"Moldàvia",TRUE,TRUE,11
+"Mònaco",TRUE,TRUE,11
+"Mongòlia",TRUE,TRUE,11
+"Montenegro",TRUE,TRUE,11
+"Myanmar",TRUE,TRUE,11
+"Namíbia",TRUE,TRUE,9
+"Nepal",TRUE,TRUE,11
+"Nicaragua",TRUE,TRUE,11
+"Níger",TRUE,TRUE,11
+"Nigèria",TRUE,TRUE,11
+"No consta",TRUE,TRUE,11
+"Noruega",TRUE,TRUE,11
+"Nova Zelanda",TRUE,TRUE,11
+"Oman",TRUE,TRUE,11
+"Països Baixos",TRUE,TRUE,11
+"Pakistan",TRUE,TRUE,11
+"Palestina",TRUE,TRUE,11
+"Panamà",TRUE,TRUE,11
+"Papua Nova Guinea",TRUE,TRUE,7
+"Paraguai",TRUE,TRUE,11
+"Perú",TRUE,TRUE,11
+"Polònia",TRUE,TRUE,11
+"Portugal",TRUE,TRUE,11
+"Puerto Rico",TRUE,TRUE,6
+"Qatar",TRUE,TRUE,11
+"Regne Unit",TRUE,TRUE,11
+"República Centreafricana",TRUE,TRUE,11
+"República Democràtica del Congo",TRUE,TRUE,11
+"República Dominicana",TRUE,TRUE,11
+"Romania",TRUE,TRUE,11
+"Ruanda",TRUE,TRUE,11
+"Rússia",TRUE,TRUE,11
+"Saint Kitts i Nevis",TRUE,TRUE,7
+"Saint Lucia",TRUE,TRUE,7
+"Saint Vincent i les Grenadines",TRUE,TRUE,4
+"San Marino",TRUE,TRUE,9
+"Santa Seu",TRUE,TRUE,2
+"São Tomé i Príncipe",TRUE,TRUE,8
+"Senegal",TRUE,TRUE,11
+"Sèrbia",TRUE,TRUE,11
+"Seychelles",TRUE,TRUE,8
+"Sierra Leone",TRUE,TRUE,11
+"Singapur",TRUE,TRUE,11
+"Síria",TRUE,TRUE,11
+"Somàlia",TRUE,TRUE,11
+"Sri Lanka",TRUE,TRUE,11
+"Sud-àfrica",TRUE,TRUE,11
+"Sudan del Sud, el",TRUE,TRUE,3
+"Sudan, el",TRUE,TRUE,11
+"Suècia",TRUE,TRUE,11
+"Suïssa",TRUE,TRUE,11
+"Surinam",TRUE,TRUE,11
+"Tadjikistan",TRUE,TRUE,11
+"Tailàndia",TRUE,TRUE,11
+"Tanzània",TRUE,TRUE,11
+"Timor-Leste",TRUE,TRUE,5
+"Togo",TRUE,TRUE,11
+"Tonga",TRUE,TRUE,2
+"Trinidad i Tobago",TRUE,TRUE,11
+"Tunísia",TRUE,TRUE,11
+"Turkmenistan",TRUE,TRUE,11
+"Turquia",TRUE,TRUE,11
+"Txad",TRUE,TRUE,11
+"Txèquia",TRUE,TRUE,11
+"Ucraïna",TRUE,TRUE,11
+"Uganda",TRUE,TRUE,11
+"Uruguai",TRUE,TRUE,11
+"Uzbekistan",TRUE,TRUE,11
+"Vanuatu",TRUE,TRUE,4
+"Veneçuela",TRUE,TRUE,11
+"Vietnam",TRUE,TRUE,11
+"Xile",TRUE,TRUE,11
+"Xina",TRUE,TRUE,11
+"Xipre",TRUE,TRUE,11
+"Zàmbia",TRUE,TRUE,10
+"Zimbàbue",TRUE,TRUE,11

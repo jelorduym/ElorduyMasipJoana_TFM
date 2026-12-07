@@ -1,0 +1,220 @@
+"comparacio","codi_barri","nom_barri","area_origen_m2","area_referencia_m2","variacio_area_pct","solapament_iou_pct","diferencia_simetrica_pct"
+"GEO001 2015 vs GEO002 (data no confirmada)","01","el Raval",1089861.98,1100291.19,0.95693,98.20378,1.8125
+"GEO001 2015 vs GEO002 (data no confirmada)","02","el Barri Gòtic",815035.17,815595.06,0.0687,98.59672,1.4132
+"GEO001 2015 vs GEO002 (data no confirmada)","03","la Barceloneta",1145426.26,1179393.02,2.96543,92.48514,7.80825
+"GEO001 2015 vs GEO002 (data no confirmada)","04","Sant Pere, Santa Caterina i la Ribera",1115081.39,1109652.96,-0.48682,99.2826,0.71998
+"GEO001 2015 vs GEO002 (data no confirmada)","05","el Fort Pienc",928903.89,929367.41,0.0499,98.92766,1.07812
+"GEO001 2015 vs GEO002 (data no confirmada)","06","la Sagrada Família",1050994.36,1041790.79,-0.8757,98.75226,1.25557
+"GEO001 2015 vs GEO002 (data no confirmada)","07","la Dreta de l'Eixample",2123411.12,2119880.68,-0.16626,99.50768,0.49353
+"GEO001 2015 vs GEO002 (data no confirmada)","08","l'Antiga Esquerra de l'Eixample",1234457.12,1228455.25,-0.48619,99.40951,0.59224
+"GEO001 2015 vs GEO002 (data no confirmada)","09","la Nova Esquerra de l'Eixample",1339173.93,1340677.18,0.11225,99.32182,0.68048
+"GEO001 2015 vs GEO002 (data no confirmada)","10","Sant Antoni",807360.41,804113.6,-0.40215,98.83194,1.17492
+"GEO001 2015 vs GEO002 (data no confirmada)","11","el Poble-sec",4604653.25,4585330.07,-0.41964,98.92039,1.08547
+"GEO001 2015 vs GEO002 (data no confirmada)","12","la Marina del Prat Vermell",13836600.59,14237459.69,2.89709,95.57545,4.52465
+"GEO001 2015 vs GEO002 (data no confirmada)","13","la Marina de Port",1259116.29,1268606.82,0.75375,98.63221,1.37721
+"GEO001 2015 vs GEO002 (data no confirmada)","14","la Font de la Guatlla",301639.5,297072.29,-1.51413,97.40414,2.62999
+"GEO001 2015 vs GEO002 (data no confirmada)","15","Hostafrancs",414820.56,409927.28,-1.17961,98.26067,1.75459
+"GEO001 2015 vs GEO002 (data no confirmada)","16","la Bordeta",569062.07,572210.44,0.55326,98.25627,1.75907
+"GEO001 2015 vs GEO002 (data no confirmada)","17","Sants - Badal",420298.78,414594.62,-1.35717,97.95766,2.06341
+"GEO001 2015 vs GEO002 (data no confirmada)","18","Sants",1097494.35,1094645.14,-0.25961,99.55592,0.44507
+"GEO001 2015 vs GEO002 (data no confirmada)","19","les Corts",1412577.01,1410413.16,-0.15318,99.22151,0.78153
+"GEO001 2015 vs GEO002 (data no confirmada)","20","la Maternitat i Sant Ramon",1919695.68,1915395.65,-0.224,98.78887,1.21851
+"GEO001 2015 vs GEO002 (data no confirmada)","21","Pedralbes",2682020.11,2684960.31,0.10963,98.30621,1.70826
+"GEO001 2015 vs GEO002 (data no confirmada)","22","Vallvidrera, el Tibidabo i les Planes",11410236.75,11324655.58,-0.75004,94.97233,5.15732
+"GEO001 2015 vs GEO002 (data no confirmada)","23","Sarrià",3048266.48,3047453.51,-0.02667,99.68919,0.3113
+"GEO001 2015 vs GEO002 (data no confirmada)","24","les Tres Torres",788282.02,787976.64,-0.03874,99.63821,0.36244
+"GEO001 2015 vs GEO002 (data no confirmada)","25","Sant Gervasi - la Bonanova",2235235.24,2233614.25,-0.07252,99.73009,0.27028
+"GEO001 2015 vs GEO002 (data no confirmada)","26","Sant Gervasi - Galvany",1658921.2,1669205.37,0.61993,99.27599,0.72664
+"GEO001 2015 vs GEO002 (data no confirmada)","27","el Putxet i el Farró",845988.1,847872.3,0.22272,99.39493,0.60691
+"GEO001 2015 vs GEO002 (data no confirmada)","28","Vallcarca i els Penitents",1209004.38,1250953.47,3.46972,96.11247,3.9646
+"GEO001 2015 vs GEO002 (data no confirmada)","29","el Coll",357911.6,353226.13,-1.30911,98.1428,1.8746
+"GEO001 2015 vs GEO002 (data no confirmada)","30","la Salut",643331.25,648382.64,0.78519,98.91325,1.09269
+"GEO001 2015 vs GEO002 (data no confirmada)","31","la Vila de Gràcia",1326024.47,1321182.04,-0.36518,99.23229,0.77067
+"GEO001 2015 vs GEO002 (data no confirmada)","32","el Camp d'en Grassot i Gràcia Nova",649535.23,650534.22,0.1538,99.21626,0.78683
+"GEO001 2015 vs GEO002 (data no confirmada)","33","el Baix Guinardó",559838.08,562467.57,0.46969,99.13792,0.86581
+"GEO001 2015 vs GEO002 (data no confirmada)","34","Can Baró",383735.9,384186.33,0.11738,97.49912,2.53254
+"GEO001 2015 vs GEO002 (data no confirmada)","35","el Guinardó",1308256.68,1308729.45,0.03614,99.17388,0.82955
+"GEO001 2015 vs GEO002 (data no confirmada)","36","la Font d'en Fargues",657223.48,657222.61,-0.00013,99.55035,0.45066
+"GEO001 2015 vs GEO002 (data no confirmada)","37","el Carmel",941586.81,939980.84,-0.17056,99.29599,0.7065
+"GEO001 2015 vs GEO002 (data no confirmada)","38","la Teixonera",337047.17,337543.25,0.14718,98.89901,1.10709
+"GEO001 2015 vs GEO002 (data no confirmada)","39","Sant Genís dels Agudells",1719287.42,1684572.35,-2.01915,96.98018,3.06612
+"GEO001 2015 vs GEO002 (data no confirmada)","40","Montbau",2057161.11,2053974.43,-0.15491,98.79953,1.20772
+"GEO001 2015 vs GEO002 (data no confirmada)","41","la Vall d'Hebron",741225.44,744539.41,0.44709,98.96851,1.03683
+"GEO001 2015 vs GEO002 (data no confirmada)","42","la Clota",178273.05,178494.69,0.12432,98.9009,1.10517
+"GEO001 2015 vs GEO002 (data no confirmada)","43","Horta",3090231.89,3070019.09,-0.65409,98.37799,1.63528
+"GEO001 2015 vs GEO002 (data no confirmada)","44","Vilapicina i la Torre Llobeta",567116.15,564272.44,-0.50143,98.52701,1.48392
+"GEO001 2015 vs GEO002 (data no confirmada)","45","Porta",841102.54,836828.76,-0.50812,99.14269,0.861
+"GEO001 2015 vs GEO002 (data no confirmada)","46","el Turó de la Peira",354109,354209.5,0.02838,99.3282,0.67406
+"GEO001 2015 vs GEO002 (data no confirmada)","47","Can Peguera",119514.95,118688.52,-0.69148,98.0338,1.98572
+"GEO001 2015 vs GEO002 (data no confirmada)","48","la Guineueta",611415.94,611952.61,0.08777,99.44933,0.55219
+"GEO001 2015 vs GEO002 (data no confirmada)","49","Canyelles",798970.47,790102.42,-1.10993,97.80505,2.2193
+"GEO001 2015 vs GEO002 (data no confirmada)","50","les Roquetes",641726.39,643008.65,0.19981,98.96938,1.03595
+"GEO001 2015 vs GEO002 (data no confirmada)","51","Verdun",237436.59,237120.85,-0.13298,99.57369,0.42722
+"GEO001 2015 vs GEO002 (data no confirmada)","52","la Prosperitat",593636.7,591232.16,-0.40505,99.58941,0.41143
+"GEO001 2015 vs GEO002 (data no confirmada)","53","la Trinitat Nova",578914.67,576712.96,-0.38032,98.98582,1.01935
+"GEO001 2015 vs GEO002 (data no confirmada)","54","Torre Baró",1774258.47,1741828.99,-1.82778,96.18448,3.88973
+"GEO001 2015 vs GEO002 (data no confirmada)","55","Ciutat Meridiana",363753.5,376678.85,3.55333,91.61074,8.75657
+"GEO001 2015 vs GEO002 (data no confirmada)","56","Vallbona",554765.06,613842.03,10.64901,88.73517,11.93719
+"GEO001 2015 vs GEO002 (data no confirmada)","57","la Trinitat Vella",809626.89,807605.86,-0.24962,97.18693,2.8532
+"GEO001 2015 vs GEO002 (data no confirmada)","58","Baró de Viver",232325.35,229885.29,-1.05028,98.76735,1.24029
+"GEO001 2015 vs GEO002 (data no confirmada)","59","el Bon Pastor",1845855.98,1868216.89,1.21141,95.5839,4.51581
+"GEO001 2015 vs GEO002 (data no confirmada)","60","Sant Andreu",1840596.26,1867418.96,1.45728,98.1114,1.90661
+"GEO001 2015 vs GEO002 (data no confirmada)","61","la Sagrera",974147.78,986313.42,1.24885,98.37739,1.63588
+"GEO001 2015 vs GEO002 (data no confirmada)","62","el Congrés i els Indians",407025.48,409214.11,0.53771,99.26551,0.73719
+"GEO001 2015 vs GEO002 (data no confirmada)","63","Navas",423349.42,423819.76,0.1111,99.02118,0.98364
+"GEO001 2015 vs GEO002 (data no confirmada)","64","el Camp de l'Arpa del Clot",741735.22,740639.38,-0.14774,99.47372,0.52767
+"GEO001 2015 vs GEO002 (data no confirmada)","65","el Clot",695955.43,696823.66,0.12475,99.42219,0.57948
+"GEO001 2015 vs GEO002 (data no confirmada)","66","el Parc i la Llacuna del Poblenou",1114041.5,1122054.47,0.71927,98.2192,1.7968
+"GEO001 2015 vs GEO002 (data no confirmada)","67","la Vila Olímpica del Poblenou",907417.76,924835.28,1.91946,96.91609,3.13221
+"GEO001 2015 vs GEO002 (data no confirmada)","68","el Poblenou",1525517.16,1567029.57,2.7212,96.56064,3.49954
+"GEO001 2015 vs GEO002 (data no confirmada)","69","Diagonal Mar i el Front Marítim del Poblenou",1192666.58,1226941.06,2.87377,94.67697,5.46858
+"GEO001 2015 vs GEO002 (data no confirmada)","70","el Besòs i el Maresme",1167352.3,1208713.65,3.54318,87.19082,13.68569
+"GEO001 2015 vs GEO002 (data no confirmada)","71","Provençals del Poblenou",1104979.13,1085719.98,-1.74294,97.84029,2.18328
+"GEO001 2015 vs GEO002 (data no confirmada)","72","Sant Martí de Provençals",746029.93,733992.96,-1.61347,98.10332,1.91484
+"GEO001 2015 vs GEO002 (data no confirmada)","73","la Verneda i la Pau",1145152.18,1129965.34,-1.32618,95.45024,4.65567
+"GEO001 2025 vs GEO002 (data no confirmada)","01","el Raval",1089499.36,1100291.19,0.99053,98.54391,1.46677
+"GEO001 2025 vs GEO002 (data no confirmada)","02","el Barri Gòtic",818278.5,815595.06,-0.32794,98.6552,1.35391
+"GEO001 2025 vs GEO002 (data no confirmada)","03","la Barceloneta",1189427.97,1179393.02,-0.84368,93.98521,6.20129
+"GEO001 2025 vs GEO002 (data no confirmada)","04","Sant Pere, Santa Caterina i la Ribera",1114864.66,1109652.96,-0.46747,99.27821,0.7244
+"GEO001 2025 vs GEO002 (data no confirmada)","05","el Fort Pienc",928903.89,929367.41,0.0499,98.92766,1.07812
+"GEO001 2025 vs GEO002 (data no confirmada)","06","la Sagrada Família",1050994.36,1041790.79,-0.8757,98.75226,1.25557
+"GEO001 2025 vs GEO002 (data no confirmada)","07","la Dreta de l'Eixample",2123411.12,2119880.68,-0.16626,99.50768,0.49353
+"GEO001 2025 vs GEO002 (data no confirmada)","08","l'Antiga Esquerra de l'Eixample",1234457.12,1228455.25,-0.48619,99.40951,0.59224
+"GEO001 2025 vs GEO002 (data no confirmada)","09","la Nova Esquerra de l'Eixample",1339173.93,1340677.18,0.11225,99.32182,0.68048
+"GEO001 2025 vs GEO002 (data no confirmada)","10","Sant Antoni",807360.41,804113.6,-0.40215,98.83194,1.17492
+"GEO001 2025 vs GEO002 (data no confirmada)","11","el Poble-sec",4604653.25,4585330.07,-0.41964,98.92039,1.08547
+"GEO001 2025 vs GEO002 (data no confirmada)","12","la Marina del Prat Vermell",14252594.72,14237459.69,-0.10619,98.40959,1.60316
+"GEO001 2025 vs GEO002 (data no confirmada)","13","la Marina de Port",1257990.35,1268606.82,0.84392,98.52025,1.49078
+"GEO001 2025 vs GEO002 (data no confirmada)","14","la Font de la Guatlla",301639.5,297072.29,-1.51413,97.40414,2.62999
+"GEO001 2025 vs GEO002 (data no confirmada)","15","Hostafrancs",414820.56,409927.28,-1.17961,98.26067,1.75459
+"GEO001 2025 vs GEO002 (data no confirmada)","16","la Bordeta",568921.69,572210.44,0.57807,98.29682,1.71781
+"GEO001 2025 vs GEO002 (data no confirmada)","17","Sants - Badal",417233.87,414594.62,-0.63256,98.13789,1.87961
+"GEO001 2025 vs GEO002 (data no confirmada)","18","Sants",1097788.78,1094645.14,-0.28636,99.51924,0.48191
+"GEO001 2025 vs GEO002 (data no confirmada)","19","les Corts",1412208.18,1410413.16,-0.12711,99.19835,0.80488
+"GEO001 2025 vs GEO002 (data no confirmada)","20","la Maternitat i Sant Ramon",1921321.52,1915395.65,-0.30843,99.03716,0.96749
+"GEO001 2025 vs GEO002 (data no confirmada)","21","Pedralbes",2683148.89,2684960.31,0.06751,99.57058,0.43035
+"GEO001 2025 vs GEO002 (data no confirmada)","22","Vallvidrera, el Tibidabo i les Planes",11325249.4,11324655.58,-0.00524,99.90468,0.09537
+"GEO001 2025 vs GEO002 (data no confirmada)","23","Sarrià",3048266.48,3047453.51,-0.02667,99.68919,0.3113
+"GEO001 2025 vs GEO002 (data no confirmada)","24","les Tres Torres",788282.02,787976.64,-0.03874,99.63821,0.36244
+"GEO001 2025 vs GEO002 (data no confirmada)","25","Sant Gervasi - la Bonanova",2235220.49,2233614.25,-0.07186,99.73075,0.26962
+"GEO001 2025 vs GEO002 (data no confirmada)","26","Sant Gervasi - Galvany",1658921.2,1669205.37,0.61993,99.27599,0.72664
+"GEO001 2025 vs GEO002 (data no confirmada)","27","el Putxet i el Farró",846002.85,847872.3,0.22097,99.39652,0.60531
+"GEO001 2025 vs GEO002 (data no confirmada)","28","Vallcarca i els Penitents",1246021.2,1250953.47,0.39584,98.88928,1.11692
+"GEO001 2025 vs GEO002 (data no confirmada)","29","el Coll",357911.6,353226.13,-1.30911,98.1428,1.8746
+"GEO001 2025 vs GEO002 (data no confirmada)","30","la Salut",643331.25,648382.64,0.78519,98.91325,1.09269
+"GEO001 2025 vs GEO002 (data no confirmada)","31","la Vila de Gràcia",1326024.47,1321182.04,-0.36518,99.23229,0.77067
+"GEO001 2025 vs GEO002 (data no confirmada)","32","el Camp d'en Grassot i Gràcia Nova",649535.23,650534.22,0.1538,99.21626,0.78683
+"GEO001 2025 vs GEO002 (data no confirmada)","33","el Baix Guinardó",559838.08,562467.57,0.46969,99.13792,0.86581
+"GEO001 2025 vs GEO002 (data no confirmada)","34","Can Baró",383735.9,384186.33,0.11738,97.49912,2.53254
+"GEO001 2025 vs GEO002 (data no confirmada)","35","el Guinardó",1308256.68,1308729.45,0.03614,99.17388,0.82955
+"GEO001 2025 vs GEO002 (data no confirmada)","36","la Font d'en Fargues",657223.48,657222.61,-0.00013,99.55035,0.45066
+"GEO001 2025 vs GEO002 (data no confirmada)","37","el Carmel",941586.81,939980.84,-0.17056,99.29599,0.7065
+"GEO001 2025 vs GEO002 (data no confirmada)","38","la Teixonera",337047.17,337543.25,0.14718,98.89901,1.10709
+"GEO001 2025 vs GEO002 (data no confirmada)","39","Sant Genís dels Agudells",1685276.83,1684572.35,-0.0418,99.61032,0.39044
+"GEO001 2025 vs GEO002 (data no confirmada)","40","Montbau",2053846.82,2053974.43,0.00621,99.91667,0.08336
+"GEO001 2025 vs GEO002 (data no confirmada)","41","la Vall d'Hebron",741225.44,744539.41,0.44709,98.96851,1.03683
+"GEO001 2025 vs GEO002 (data no confirmada)","42","la Clota",178273.05,178494.69,0.12432,98.9009,1.10517
+"GEO001 2025 vs GEO002 (data no confirmada)","43","Horta",3073570.31,3070019.09,-0.11554,99.54762,0.45341
+"GEO001 2025 vs GEO002 (data no confirmada)","44","Vilapicina i la Torre Llobeta",567116.15,564272.44,-0.50143,98.52701,1.48392
+"GEO001 2025 vs GEO002 (data no confirmada)","45","Porta",841102.54,836828.76,-0.50812,99.14269,0.861
+"GEO001 2025 vs GEO002 (data no confirmada)","46","el Turó de la Peira",354109,354209.5,0.02838,99.3282,0.67406
+"GEO001 2025 vs GEO002 (data no confirmada)","47","Can Peguera",119514.95,118688.52,-0.69148,98.0338,1.98572
+"GEO001 2025 vs GEO002 (data no confirmada)","48","la Guineueta",611415.94,611952.61,0.08777,99.44933,0.55219
+"GEO001 2025 vs GEO002 (data no confirmada)","49","Canyelles",799954.97,790102.42,-1.23164,98.14418,1.8732
+"GEO001 2025 vs GEO002 (data no confirmada)","50","les Roquetes",641726.39,643008.65,0.19981,98.96938,1.03595
+"GEO001 2025 vs GEO002 (data no confirmada)","51","Verdun",237436.59,237120.85,-0.13298,99.57369,0.42722
+"GEO001 2025 vs GEO002 (data no confirmada)","52","la Prosperitat",593636.7,591232.16,-0.40505,99.58941,0.41143
+"GEO001 2025 vs GEO002 (data no confirmada)","53","la Trinitat Nova",578914.67,576712.96,-0.38032,98.98582,1.01935
+"GEO001 2025 vs GEO002 (data no confirmada)","54","Torre Baró",1760630.63,1741828.99,-1.06789,97.53942,2.49123
+"GEO001 2025 vs GEO002 (data no confirmada)","55","Ciutat Meridiana",382362.42,376678.85,-1.48644,97.92495,2.0968
+"GEO001 2025 vs GEO002 (data no confirmada)","56","Vallbona",577131.24,613842.03,6.36091,93.92643,6.26379
+"GEO001 2025 vs GEO002 (data no confirmada)","57","la Trinitat Vella",814200.21,807605.86,-0.80992,98.09718,1.92109
+"GEO001 2025 vs GEO002 (data no confirmada)","58","Baró de Viver",230056.14,229885.29,-0.07426,99.74066,0.25968
+"GEO001 2025 vs GEO002 (data no confirmada)","59","el Bon Pastor",1852872.33,1868216.89,0.82815,97.29301,2.74413
+"GEO001 2025 vs GEO002 (data no confirmada)","60","Sant Andreu",1840596.26,1867418.96,1.45728,98.1114,1.90661
+"GEO001 2025 vs GEO002 (data no confirmada)","61","la Sagrera",974147.78,986313.42,1.24885,98.37739,1.63588
+"GEO001 2025 vs GEO002 (data no confirmada)","62","el Congrés i els Indians",407025.48,409214.11,0.53771,99.26551,0.73719
+"GEO001 2025 vs GEO002 (data no confirmada)","63","Navas",423349.42,423819.76,0.1111,99.02118,0.98364
+"GEO001 2025 vs GEO002 (data no confirmada)","64","el Camp de l'Arpa del Clot",741735.22,740639.38,-0.14774,99.47372,0.52767
+"GEO001 2025 vs GEO002 (data no confirmada)","65","el Clot",695871.22,696823.66,0.13687,99.4171,0.5846
+"GEO001 2025 vs GEO002 (data no confirmada)","66","el Parc i la Llacuna del Poblenou",1114168.38,1122054.47,0.7078,98.21775,1.79828
+"GEO001 2025 vs GEO002 (data no confirmada)","67","la Vila Olímpica del Poblenou",907320.11,924835.28,1.93043,97.29602,2.74104
+"GEO001 2025 vs GEO002 (data no confirmada)","68","el Poblenou",1544296.39,1567029.57,1.47207,97.51764,2.51356
+"GEO001 2025 vs GEO002 (data no confirmada)","69","Diagonal Mar i el Front Marítim del Poblenou",1185167.45,1226941.06,3.5247,94.55906,5.5931
+"GEO001 2025 vs GEO002 (data no confirmada)","70","el Besòs i el Maresme",1213576.57,1208713.65,-0.40071,96.35651,3.71109
+"GEO001 2025 vs GEO002 (data no confirmada)","71","Provençals del Poblenou",1104936.45,1085719.98,-1.73915,97.84381,2.17969
+"GEO001 2025 vs GEO002 (data no confirmada)","72","Sant Martí de Provençals",746029.93,733992.96,-1.61347,98.10332,1.91484
+"GEO001 2025 vs GEO002 (data no confirmada)","73","la Verneda i la Pau",1155812.31,1129965.34,-2.23626,96.0782,4.00024
+"GEO001 2015 vs GEO001 2025","01","el Raval",1089861.98,1089499.36,-0.03327,99.60557,0.39521
+"GEO001 2015 vs GEO001 2025","02","el Barri Gòtic",815035.17,818278.5,0.39794,98.81204,1.19506
+"GEO001 2015 vs GEO001 2025","03","la Barceloneta",1145426.26,1189427.97,3.84151,91.57941,8.7907
+"GEO001 2015 vs GEO001 2025","04","Sant Pere, Santa Caterina i la Ribera",1115081.39,1114864.66,-0.01944,99.98056,0.01944
+"GEO001 2015 vs GEO001 2025","05","el Fort Pienc",928903.89,928903.89,0,100,0
+"GEO001 2015 vs GEO001 2025","06","la Sagrada Família",1050994.36,1050994.36,0,100,0
+"GEO001 2015 vs GEO001 2025","07","la Dreta de l'Eixample",2123411.12,2123411.12,0,100,0
+"GEO001 2015 vs GEO001 2025","08","l'Antiga Esquerra de l'Eixample",1234457.12,1234457.12,0,100,0
+"GEO001 2015 vs GEO001 2025","09","la Nova Esquerra de l'Eixample",1339173.93,1339173.93,0,100,0
+"GEO001 2015 vs GEO001 2025","10","Sant Antoni",807360.41,807360.41,0,100,0
+"GEO001 2015 vs GEO001 2025","11","el Poble-sec",4604653.25,4604653.25,0,100,0
+"GEO001 2015 vs GEO001 2025","12","la Marina del Prat Vermell",13836600.59,14252594.72,3.00648,95.8032,4.28676
+"GEO001 2015 vs GEO001 2025","13","la Marina de Port",1259116.29,1257990.35,-0.08942,99.71033,0.29009
+"GEO001 2015 vs GEO001 2025","14","la Font de la Guatlla",301639.5,301639.5,0,100,0
+"GEO001 2015 vs GEO001 2025","15","Hostafrancs",414820.56,414820.56,0,100,0
+"GEO001 2015 vs GEO001 2025","16","la Bordeta",569062.07,568921.69,-0.02467,99.61738,0.38335
+"GEO001 2015 vs GEO001 2025","17","Sants - Badal",420298.78,417233.87,-0.72922,99.03332,0.97138
+"GEO001 2015 vs GEO001 2025","18","Sants",1097494.35,1097788.78,0.02683,99.95059,0.04943
+"GEO001 2015 vs GEO001 2025","19","les Corts",1412577.01,1412208.18,-0.02611,99.96701,0.033
+"GEO001 2015 vs GEO001 2025","20","la Maternitat i Sant Ramon",1919695.68,1921321.52,0.08469,99.59954,0.40126
+"GEO001 2015 vs GEO001 2025","21","Pedralbes",2682020.11,2683148.89,0.04209,98.65227,1.35687
+"GEO001 2015 vs GEO001 2025","22","Vallvidrera, el Tibidabo i les Planes",11410236.75,11325249.4,-0.74483,94.97739,5.15199
+"GEO001 2015 vs GEO001 2025","23","Sarrià",3048266.48,3048266.48,0,100,0
+"GEO001 2015 vs GEO001 2025","24","les Tres Torres",788282.02,788282.02,0,100,0
+"GEO001 2015 vs GEO001 2025","25","Sant Gervasi - la Bonanova",2235235.24,2235220.49,-0.00066,99.99928,0.00072
+"GEO001 2015 vs GEO001 2025","26","Sant Gervasi - Galvany",1658921.2,1658921.2,0,100,0
+"GEO001 2015 vs GEO001 2025","27","el Putxet i el Farró",845988.1,846002.85,0.00174,99.99809,0.00191
+"GEO001 2015 vs GEO001 2025","28","Vallcarca i els Penitents",1209004.38,1246021.2,3.06176,97.0292,3.0156
+"GEO001 2015 vs GEO001 2025","29","el Coll",357911.6,357911.6,0,100,0
+"GEO001 2015 vs GEO001 2025","30","la Salut",643331.25,643331.25,0,100,0
+"GEO001 2015 vs GEO001 2025","31","la Vila de Gràcia",1326024.47,1326024.47,0,100,0
+"GEO001 2015 vs GEO001 2025","32","el Camp d'en Grassot i Gràcia Nova",649535.23,649535.23,0,100,0
+"GEO001 2015 vs GEO001 2025","33","el Baix Guinardó",559838.08,559838.08,0,100,0
+"GEO001 2015 vs GEO001 2025","34","Can Baró",383735.9,383735.9,0,100,0
+"GEO001 2015 vs GEO001 2025","35","el Guinardó",1308256.68,1308256.68,0,100,0
+"GEO001 2015 vs GEO001 2025","36","la Font d'en Fargues",657223.48,657223.48,0,100,0
+"GEO001 2015 vs GEO001 2025","37","el Carmel",941586.81,941586.81,0,100,0
+"GEO001 2015 vs GEO001 2025","38","la Teixonera",337047.17,337047.17,0,100,0
+"GEO001 2015 vs GEO001 2025","39","Sant Genís dels Agudells",1719287.42,1685276.83,-1.97818,97.22834,2.81061
+"GEO001 2015 vs GEO001 2025","40","Montbau",2057161.11,2053846.82,-0.16111,98.88149,1.1248
+"GEO001 2015 vs GEO001 2025","41","la Vall d'Hebron",741225.44,741225.44,0,100,0
+"GEO001 2015 vs GEO001 2025","42","la Clota",178273.05,178273.05,0,100,0
+"GEO001 2015 vs GEO001 2025","43","Horta",3090231.89,3073570.31,-0.53917,98.82245,1.18453
+"GEO001 2015 vs GEO001 2025","44","Vilapicina i la Torre Llobeta",567116.15,567116.15,0,100,0
+"GEO001 2015 vs GEO001 2025","45","Porta",841102.54,841102.54,0,100,0
+"GEO001 2015 vs GEO001 2025","46","el Turó de la Peira",354109,354109,0,100,0
+"GEO001 2015 vs GEO001 2025","47","Can Peguera",119514.95,119514.95,0,100,0
+"GEO001 2015 vs GEO001 2025","48","la Guineueta",611415.94,611415.94,0,100,0
+"GEO001 2015 vs GEO001 2025","49","Canyelles",798970.47,799954.97,0.12322,99.65757,0.34302
+"GEO001 2015 vs GEO001 2025","50","les Roquetes",641726.39,641726.39,0,100,0
+"GEO001 2015 vs GEO001 2025","51","Verdun",237436.59,237436.59,0,100,0
+"GEO001 2015 vs GEO001 2025","52","la Prosperitat",593636.7,593636.7,0,100,0
+"GEO001 2015 vs GEO001 2025","53","la Trinitat Nova",578914.67,578914.67,0,100,0
+"GEO001 2015 vs GEO001 2025","54","Torre Baró",1774258.47,1760630.63,-0.76809,98.60883,1.40092
+"GEO001 2015 vs GEO001 2025","55","Ciutat Meridiana",363753.5,382362.42,5.11581,93.33391,6.89594
+"GEO001 2015 vs GEO001 2025","56","Vallbona",554765.06,577131.24,4.03165,94.42584,5.73397
+"GEO001 2015 vs GEO001 2025","57","la Trinitat Vella",809626.89,814200.21,0.56487,99.07979,0.92446
+"GEO001 2015 vs GEO001 2025","58","Baró de Viver",232325.35,230056.14,-0.97674,99.02326,0.98153
+"GEO001 2015 vs GEO001 2025","59","el Bon Pastor",1845855.98,1852872.33,0.38011,98.0487,1.97053
+"GEO001 2015 vs GEO001 2025","60","Sant Andreu",1840596.26,1840596.26,0,100,0
+"GEO001 2015 vs GEO001 2025","61","la Sagrera",974147.78,974147.78,0,100,0
+"GEO001 2015 vs GEO001 2025","62","el Congrés i els Indians",407025.48,407025.48,0,100,0
+"GEO001 2015 vs GEO001 2025","63","Navas",423349.42,423349.42,0,100,0
+"GEO001 2015 vs GEO001 2025","64","el Camp de l'Arpa del Clot",741735.22,741735.22,0,100,0
+"GEO001 2015 vs GEO001 2025","65","el Clot",695955.43,695871.22,-0.0121,99.9879,0.0121
+"GEO001 2015 vs GEO001 2025","66","el Parc i la Llacuna del Poblenou",1114041.5,1114168.38,0.01139,99.98861,0.01139
+"GEO001 2015 vs GEO001 2025","67","la Vila Olímpica del Poblenou",907417.76,907320.11,-0.01076,98.83419,1.17265
+"GEO001 2015 vs GEO001 2025","68","el Poblenou",1525517.16,1544296.39,1.23101,98.75763,1.25014
+"GEO001 2015 vs GEO001 2025","69","Diagonal Mar i el Front Marítim del Poblenou",1192666.58,1185167.45,-0.62877,97.58782,2.44163
+"GEO001 2015 vs GEO001 2025","70","el Besòs i el Maresme",1167352.3,1213576.57,3.95975,89.64942,10.91549
+"GEO001 2015 vs GEO001 2025","71","Provençals del Poblenou",1104979.13,1104936.45,-0.00386,99.9893,0.0107
+"GEO001 2015 vs GEO001 2025","72","Sant Martí de Provençals",746029.93,746029.93,0,100,0
+"GEO001 2015 vs GEO001 2025","73","la Verneda i la Pau",1145152.18,1155812.31,0.93089,98.85337,1.15324

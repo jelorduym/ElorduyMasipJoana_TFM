@@ -1,0 +1,4 @@
+"comparacio","barris","iou_mediana_pct","iou_minim_pct","barris_iou_menys_95_pct","barris_variacio_area_mes_1_pct","max_variacio_area_absoluta_pct","max_diferencia_simetrica_pct"
+"GEO001 2015 vs GEO002 (data no confirmada)",73,98.78887,87.19082,6,23,10.64901,13.68569
+"GEO001 2025 vs GEO002 (data no confirmada)",73,98.92766,93.92643,3,15,6.36091,6.26379
+"GEO001 2015 vs GEO001 2025",73,100,89.64942,5,8,5.11581,10.91549

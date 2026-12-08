@@ -1,0 +1,89 @@
+"any","escala","Codi_Districte","Codi_Barri","Nom_Barri","AEB","Seccio_Censal","total_F005","total_F005_ALT","diferencia"
+2015,"seccio","10","64","el Camp de l'Arpa del Clot","202","10009",680,681,-1
+2015,"seccio","10","64","el Camp de l'Arpa del Clot","202","10010",773,772,1
+2015,"seccio","10","65","el Clot","206","10032",530,531,-1
+2015,"seccio","10","65","el Clot","206","10036",520,519,1
+2015,"seccio","10","70","el Besòs i el Maresme","220","10088",563,561,2
+2015,"seccio","10","71","Provençals del Poblenou","225","10237",325,327,-2
+2015,"seccio","2","6","la Sagrada Família","24","2026",865,867,-2
+2015,"seccio","2","6","la Sagrada Família","27","2050",696,694,2
+2015,"seccio","2","8","l'Antiga Esquerra de l'Eixample","38","2089",817,815,2
+2015,"seccio","2","8","l'Antiga Esquerra de l'Eixample","38","2090",742,744,-2
+2015,"seccio","6","28","Vallcarca i els Penitents","117","6011",490,489,1
+2015,"seccio","6","28","Vallcarca i els Penitents","117","6012",409,410,-1
+2015,"seccio","7","43","Horta","154","7109",715,714,1
+2015,"seccio","7","43","Horta","154","7110",388,389,-1
+2015,"seccio","8","52","la Prosperitat","176","8094",549,548,1
+2015,"seccio","8","52","la Prosperitat","177","8096",552,553,-1
+2015,"seccio","9","60","Sant Andreu","186","9022",500,499,1
+2015,"seccio","9","60","Sant Andreu","186","9023",479,480,-1
+2015,"barri","10","70","el Besòs i el Maresme",NA,NA,8084,8082,2
+2015,"barri","10","71","Provençals del Poblenou",NA,NA,7989,7991,-2
+2016,"seccio","10","65","el Clot","206","10032",527,529,-2
+2016,"seccio","10","65","el Clot","206","10036",522,520,2
+2016,"seccio","2","6","la Sagrada Família","24","2026",860,861,-1
+2016,"seccio","2","6","la Sagrada Família","27","2050",699,698,1
+2016,"seccio","4","19","les Corts","78","4010",359,360,-1
+2016,"seccio","4","19","les Corts","84","4031",587,586,1
+2016,"seccio","5","27","el Putxet i el Farró","112","5090",802,801,1
+2016,"seccio","5","27","el Putxet i el Farró","112","5091",633,634,-1
+2016,"seccio","7","43","Horta","154","7109",707,706,1
+2016,"seccio","7","43","Horta","154","7110",392,393,-1
+2016,"seccio","9","63","Navas","199","9084",699,701,-2
+2016,"seccio","9","63","Navas","199","9086",579,577,2
+2017,"seccio","10","65","el Clot","206","10032",513,514,-1
+2017,"seccio","10","65","el Clot","206","10036",526,525,1
+2017,"seccio","10","68","el Poblenou","213","10061",720,721,-1
+2017,"seccio","10","68","el Poblenou","214","10064",720,719,1
+2017,"seccio","10","70","el Besòs i el Maresme","220","10088",577,575,2
+2017,"seccio","10","71","Provençals del Poblenou","225","10237",327,329,-2
+2017,"seccio","2","6","la Sagrada Família","24","2026",865,864,1
+2017,"seccio","2","6","la Sagrada Família","27","2050",700,701,-1
+2017,"seccio","5","27","el Putxet i el Farró","112","5090",800,798,2
+2017,"seccio","5","27","el Putxet i el Farró","112","5091",624,626,-2
+2017,"seccio","7","43","Horta","154","7109",706,705,1
+2017,"seccio","7","43","Horta","154","7110",391,392,-1
+2017,"seccio","9","60","Sant Andreu","186","9022",488,487,1
+2017,"seccio","9","60","Sant Andreu","186","9023",478,479,-1
+2017,"seccio","9","60","Sant Andreu","191","9042",528,529,-1
+2017,"seccio","9","60","Sant Andreu","191","9044",637,636,1
+2017,"seccio","9","63","Navas","199","9084",704,705,-1
+2017,"seccio","9","63","Navas","199","9086",576,575,1
+2017,"barri","10","70","el Besòs i el Maresme",NA,NA,8108,8106,2
+2017,"barri","10","71","Provençals del Poblenou",NA,NA,8054,8056,-2
+2018,"seccio","10","64","el Camp de l'Arpa del Clot","202","10009",681,680,1
+2018,"seccio","10","64","el Camp de l'Arpa del Clot","202","10010",765,766,-1
+2018,"seccio","10","65","el Clot","206","10032",514,513,1
+2018,"seccio","10","65","el Clot","206","10036",514,515,-1
+2018,"seccio","10","68","el Poblenou","213","10061",728,729,-1
+2018,"seccio","10","68","el Poblenou","214","10064",716,715,1
+2018,"seccio","10","70","el Besòs i el Maresme","220","10088",593,592,1
+2018,"seccio","10","71","Provençals del Poblenou","225","10237",320,321,-1
+2018,"seccio","4","19","les Corts","78","4010",354,353,1
+2018,"seccio","4","19","les Corts","84","4031",601,602,-1
+2018,"seccio","7","35","el Guinardó","140","7035",710,709,1
+2018,"seccio","7","35","el Guinardó","140","7036",575,576,-1
+2018,"seccio","7","43","Horta","154","7109",703,704,-1
+2018,"seccio","7","43","Horta","154","7110",388,387,1
+2018,"seccio","8","52","la Prosperitat","176","8094",560,559,1
+2018,"seccio","8","52","la Prosperitat","177","8096",568,569,-1
+2018,"seccio","9","60","Sant Andreu","191","9042",541,542,-1
+2018,"seccio","9","60","Sant Andreu","191","9044",628,627,1
+2018,"seccio","9","63","Navas","199","9084",714,716,-2
+2018,"seccio","9","63","Navas","199","9086",582,580,2
+2018,"barri","10","70","el Besòs i el Maresme",NA,NA,8135,8134,1
+2018,"barri","10","71","Provençals del Poblenou",NA,NA,8110,8111,-1
+2019,"seccio","10","64","el Camp de l'Arpa del Clot","202","10009",690,689,1
+2019,"seccio","10","64","el Camp de l'Arpa del Clot","202","10010",772,773,-1
+2019,"seccio","10","68","el Poblenou","213","10061",724,723,1
+2019,"seccio","10","68","el Poblenou","214","10064",707,708,-1
+2019,"seccio","2","6","la Sagrada Família","24","2026",872,873,-1
+2019,"seccio","2","6","la Sagrada Família","27","2050",719,718,1
+2019,"seccio","5","27","el Putxet i el Farró","112","5090",809,810,-1
+2019,"seccio","5","27","el Putxet i el Farró","112","5091",631,630,1
+2019,"seccio","6","28","Vallcarca i els Penitents","117","6011",520,518,2
+2019,"seccio","6","28","Vallcarca i els Penitents","117","6012",411,413,-2
+2019,"seccio","7","43","Horta","154","7109",710,711,-1
+2019,"seccio","7","43","Horta","154","7110",394,393,1
+2019,"seccio","9","63","Navas","199","9084",722,723,-1
+2019,"seccio","9","63","Navas","199","9086",587,586,1

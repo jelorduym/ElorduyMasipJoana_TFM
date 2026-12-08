@@ -1,0 +1,104 @@
+﻿ruta,en_zip_08_12,bloc,decisio,funcio,dependencia_o_prova
+scripts/DAT-01_04_inventari_fonts.R,Sí,DAT-01,Conservar,Valida l’inventari; fotografia històrica de DAT-01,metadades/inventari_fonts.csv
+scripts/DAT-02_01_descarrega_F001-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F001.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F002-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F002.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F003-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F003.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F004-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F004-INE.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F004-PAIS.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F004.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F005-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F005.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F006.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F007.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F008.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F009.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F010.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F011.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F012.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F013-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F013.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F014.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F015.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F016.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_F017.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_GEO001.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_01_descarrega_GEO002.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F001-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F001.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F002-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F002.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F003-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F003.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F004-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F004-INE.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F004-PAIS.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F004.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F005-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F005.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F006.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F007.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F008.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F009.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F010.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F011.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F012.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F013-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F013.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F014.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F015.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F016.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_F017.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_GEO001.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_02_control_qualitat_GEO002.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F001-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F001.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F002-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F002.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F003-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F003.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F004-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F004-INE.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F004-PAIS.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F004.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F005-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F005.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F006.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F007.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F008.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F009.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F010.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F011.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F012.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F013-ALT.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F013.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F014.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F015.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F016.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_F017.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_GEO001.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_03_registre_GEO002.R,Sí,DAT-02 / tríada,Conservar,"Reproducció de descàrrega, control de qualitat i traçabilitat",Sense dependència d’execució addicional identificada
+scripts/DAT-02_04_comparacio_F001_F001-ALT.R,Sí,DAT-02 / comparació,Conservar,Comparabilitat F001/F001-ALT,"F001, F001-ALT"
+scripts/DAT-02_05_cartografia_AEB.R,Sí,DAT-02 / cartografia,Conservar,"Validació d’AEB, no substituïda pels controls GEO001/GEO002",GEO002
+scripts/DAT-02_06_completitud_F001.R,Sí,DAT-02 / completitud,Conservar,Control específic de combinacions F001,F001
+scripts/DAT-03_02_denominadors_demografics.R,Sí,DAT-03 / denominadors,Conservar,Denominadors oficials demogràfics,F001-DEN i F001-DEN-SEX
+scripts/DAT-03_02_impacte_agregacions_F001.R,Sí,DAT-03 / exploratori,Candidat a arxivar (no esborrar),"Diagnòstic 0–89/90+/0–100+, diferencial; no llegeixen altres scripts",Cap referència textual en altres scripts/documents del ZIP
+scripts/DAT-03_03_contrast_F001_denominadors.R,Sí,DAT-03 / contrast,Conservar,Control independent entre F001 i denominadors,RDS de DAT-03_03
+scripts/DAT-03_03_denominadors_AEB.R,Sí,DAT-03 / harmonització,"Conservar, necessari",Genera l’RDS denominadors a AEB,dades/intermedies/F001_denominadors_AEB_2015_2025.rds
+scripts/DAT-03_03_harmonitzacio_F001.R,Sí,DAT-03 / harmonització,"Conservar, necessari",Genera l’RDS harmonitzat F001,dades/intermedies/F001_harmonitzada_2015_2025.rds
+scripts/DAT-03_04_comparabilitat_temporal_F001.R,Sí,DAT-03 / F001,Conservar,"Validesa anual, extrems o sèrie completa segons script",RDS DAT-03_03
+scripts/DAT-03_04_serie_completa_F001.R,Sí,DAT-03 / F001,Conservar,"Validesa anual, extrems o sèrie completa segons script",RDS DAT-03_03
+scripts/DAT-03_04_validesa_agregats_F001.R,Sí,DAT-03 / F001,Conservar,"Validesa anual, extrems o sèrie completa segons script",RDS DAT-03_03
+scripts/DAT-03_05_comparacio_F002_F002-ALT.R,Sí,DAT-03 / D2,Conservar,Compara F002 i F002-ALT,F002 i F002-ALT
+scripts/DAT-03_06_diagnostic_denominador_D2.R,Sí,DAT-03 / D2,"Conservar, necessari",Genera el diagnòstic del denominador,DAT-03_07 en depèn
+scripts/DAT-03_07_alternativa_denominador_D2.R,Sí,DAT-03 / D2,"Conservar, necessari",Denominador híbrid,Llegeix DAT-03_06; DAT-03_08 en depèn
+scripts/DAT-03_08_consolidacio_denominador_D2.R,Sí,DAT-03 / D2,"Conservar, necessari",Denominador consolidat i procedència,Llegeix DAT-03_07
+scripts/DAT-04_01_diagnostic_geometries_GEO001.R,Sí,DAT-04,Conservar,Control territorial completat i versionat,"GEO001, GEO002 i/o F001-DEN segons script"
+scripts/DAT-04_02_comparacio_geometries_GEO001.R,Sí,DAT-04,Conservar,Control territorial completat i versionat,"GEO001, GEO002 i/o F001-DEN segons script"
+scripts/DAT-04_03_contrast_GEO001_GEO002.R,Sí,DAT-04,Conservar,Control territorial completat i versionat,"GEO001, GEO002 i/o F001-DEN segons script"
+scripts/DAT-04_04_coherencia_barris_GEO001_GEO002.R,Sí,DAT-04,Conservar,Control territorial completat i versionat,"GEO001, GEO002 i/o F001-DEN segons script"
+scripts/DAT-03_09_coherencia_F005_F005-ALT.R,No,DAT-03 / D4,Conservar i incorporar després de comprovar,Contrasta F005 i F005-ALT; resultat comunicat al xat,No apareix al ZIP; comprovar estat local
+scripts/IND-01_01_estoc_educatiu_D2.R,No,IND-01 (esborrany),"Mantenir en espera, fora de la producció","Script proposat, no executar ni versionar encara",No apareix al ZIP; dependria de DAT-03_08

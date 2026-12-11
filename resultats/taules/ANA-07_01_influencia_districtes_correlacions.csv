@@ -1,0 +1,41 @@
+"indicador_1","indicador_2","districte_exclos","n_barris","n_barris_exclosos","rho_mostra_comuna","rho_sense_districte"
+"D3_origen","D6_lloguer_real","Ciutat Vella",51,2,0.401064344460571,0.369773755656109
+"D3_origen","D6_lloguer_real","Eixample",48,5,0.401064344460571,0.439752496743378
+"D3_origen","D6_lloguer_real","Sants-Montjuïc",46,7,0.401064344460571,0.40536540240518
+"D3_origen","D6_lloguer_real","Les Corts",51,2,0.401064344460571,0.36814479638009
+"D3_origen","D6_lloguer_real","Sarrià-Sant Gervasi",48,5,0.401064344460571,0.320234476769431
+"D3_origen","D6_lloguer_real","Gràcia",48,5,0.401064344460571,0.391337386018237
+"D3_origen","D6_lloguer_real","Horta-Guinardó",47,6,0.401064344460571,0.398820536540241
+"D3_origen","D6_lloguer_real","Nou Barris",48,5,0.401064344460571,0.43454190186713
+"D3_origen","D6_lloguer_real","Sant Andreu",47,6,0.401064344460571,0.553191489361702
+"D3_origen","D6_lloguer_real","Sant Martí",43,10,0.401064344460571,0.290546662639686
+"D2_educacio","D6_lloguer_real","Ciutat Vella",51,2,0.165618448637317,0.228597285067873
+"D2_educacio","D6_lloguer_real","Eixample",48,5,0.165618448637317,0.164133738601824
+"D2_educacio","D6_lloguer_real","Sants-Montjuïc",46,7,0.165618448637317,0.150786308973173
+"D2_educacio","D6_lloguer_real","Les Corts",51,2,0.165618448637317,0.126877828054299
+"D2_educacio","D6_lloguer_real","Sarrià-Sant Gervasi",48,5,0.165618448637317,0.100629613547547
+"D2_educacio","D6_lloguer_real","Gràcia",48,5,0.165618448637317,0.169669995657838
+"D2_educacio","D6_lloguer_real","Horta-Guinardó",47,6,0.165618448637317,0.171484736355227
+"D2_educacio","D6_lloguer_real","Nou Barris",48,5,0.165618448637317,0.262700825010855
+"D2_educacio","D6_lloguer_real","Sant Andreu",47,6,0.165618448637317,0.16049953746531
+"D2_educacio","D6_lloguer_real","Sant Martí",43,10,0.165618448637317,0.111446692842042
+"D1_25_39","D4_unipersonals","Ciutat Vella",51,2,-0.327124657313337,-0.422262443438914
+"D1_25_39","D4_unipersonals","Eixample",48,5,-0.327124657313337,-0.207663916630482
+"D1_25_39","D4_unipersonals","Sants-Montjuïc",46,7,-0.327124657313337,-0.316312056737589
+"D1_25_39","D4_unipersonals","Les Corts",51,2,-0.327124657313337,-0.322805429864253
+"D1_25_39","D4_unipersonals","Sarrià-Sant Gervasi",48,5,-0.327124657313337,-0.288536691272254
+"D1_25_39","D4_unipersonals","Gràcia",48,5,-0.327124657313337,-0.329244463742944
+"D1_25_39","D4_unipersonals","Horta-Guinardó",47,6,-0.327124657313337,-0.289777983348751
+"D1_25_39","D4_unipersonals","Nou Barris",48,5,-0.327124657313337,-0.325553625705601
+"D1_25_39","D4_unipersonals","Sant Andreu",47,6,-0.327124657313337,-0.29463459759482
+"D1_25_39","D4_unipersonals","Sant Martí",43,10,-0.327124657313337,-0.480217456961643
+"D3_origen","D4_unipersonals","Ciutat Vella",51,2,-0.290356394129979,-0.243438914027149
+"D3_origen","D4_unipersonals","Eixample",48,5,-0.290356394129979,-0.306990881458967
+"D3_origen","D4_unipersonals","Sants-Montjuïc",46,7,-0.290356394129979,-0.258834412580944
+"D3_origen","D4_unipersonals","Les Corts",51,2,-0.290356394129979,-0.28316742081448
+"D3_origen","D4_unipersonals","Sarrià-Sant Gervasi",48,5,-0.290356394129979,-0.328376031263569
+"D3_origen","D4_unipersonals","Gràcia",48,5,-0.290356394129979,-0.297872340425532
+"D3_origen","D4_unipersonals","Horta-Guinardó",47,6,-0.290356394129979,-0.298450508788159
+"D3_origen","D4_unipersonals","Nou Barris",48,5,-0.290356394129979,-0.23230568823274
+"D3_origen","D4_unipersonals","Sant Andreu",47,6,-0.290356394129979,-0.3027289546716
+"D3_origen","D4_unipersonals","Sant Martí",43,10,-0.290356394129979,-0.363032316520689

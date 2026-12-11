@@ -15,6 +15,9 @@
 /dades/intermedies/*
 /dades/processades/*
 
+# Resultats
+/resultats/figures/*.png
+
 # Dependències locals de renv
 /renv/library/
 /renv/staging/

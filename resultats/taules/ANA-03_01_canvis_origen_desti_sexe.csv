@@ -1,0 +1,301 @@
+"Codi_Districte_baixa","Codi_Districte_alta","SEXE","origen","desti","sexe_etiqueta","tipus_moviment","moviments_2015","moviments_2025","delta_moviments","pct_origen_2015","pct_origen_2025","delta_pct_origen_pp"
+"01","01","1","Ciutat Vella","Ciutat Vella","Dona","mateix_districte",2482,1665,-817,47.602608362102,38.7840670859539,-8.81854127614815
+"01","02","1","Ciutat Vella","Eixample","Dona","entre_districtes",878,708,-170,16.8392788645953,16.491963661775,-0.34731520282034
+"01","03","1","Ciutat Vella","Sants-Montjuïc","Dona","entre_districtes",560,450,-110,10.7403145377829,10.482180293501,-0.258134244281843
+"01","04","1","Ciutat Vella","Les Corts","Dona","entre_districtes",71,82,11,1.36171845032605,1.91008618681575,0.548367736489701
+"01","05","1","Ciutat Vella","Sarrià-Sant Gervasi","Dona","entre_districtes",155,156,1,2.97276563099348,3.63382250174703,0.661056870753551
+"01","06","1","Ciutat Vella","Gràcia","Dona","entre_districtes",195,256,61,3.73993095512083,5.96319590030282,2.22326494518199
+"01","07","1","Ciutat Vella","Horta-Guinardó","Dona","entre_districtes",190,246,56,3.64403528960491,5.73025856044724,2.08622327084233
+"01","08","1","Ciutat Vella","Nou Barris","Dona","entre_districtes",178,161,-17,3.4138856923667,3.75029117167482,0.336405479308115
+"01","09","1","Ciutat Vella","Sant Andreu","Dona","entre_districtes",133,142,9,2.55082470272344,3.30771022594922,0.756885523225783
+"01","10","1","Ciutat Vella","Sant Martí","Dona","entre_districtes",372,427,55,7.13463751438435,9.94642441183322,2.81178689744887
+"02","01","1","Eixample","Ciutat Vella","Dona","entre_districtes",589,633,44,6.8953406696324,7.61457957416095,0.719238904528548
+"02","02","1","Eixample","Eixample","Dona","mateix_districte",3804,3088,-716,44.5328962772184,37.1466377962228,-7.38625848099566
+"02","03","1","Eixample","Sants-Montjuïc","Dona","entre_districtes",795,849,54,9.30695387497073,10.2129195236377,0.905965648666944
+"02","04","1","Eixample","Les Corts","Dona","entre_districtes",250,310,60,2.92671505502224,3.72909900156382,0.802383946541573
+"02","05","1","Eixample","Sarrià-Sant Gervasi","Dona","entre_districtes",569,592,23,6.66120346523063,7.12137615782509,0.460172692594468
+"02","06","1","Eixample","Gràcia","Dona","entre_districtes",669,630,-39,7.83188948723952,7.57849151930711,-0.253397967932413
+"02","07","1","Eixample","Horta-Guinardó","Dona","entre_districtes",507,573,66,5.93537813158511,6.89281847708409,0.957440345498976
+"02","08","1","Eixample","Nou Barris","Dona","entre_districtes",302,291,-11,3.53547178646687,3.50054132082281,-0.0349304656440621
+"02","09","1","Eixample","Sant Andreu","Dona","entre_districtes",297,418,121,3.47693748536642,5.02826897630218,1.55133149093575
+"02","10","1","Eixample","Sant Martí","Dona","entre_districtes",760,929,169,8.89721376726762,11.1752676530735,2.27805388580588
+"03","01","1","Sants-Montjuïc","Ciutat Vella","Dona","entre_districtes",419,396,-23,7.41461688196779,8.09815950920245,0.68354262723466
+"03","02","1","Sants-Montjuïc","Eixample","Dona","entre_districtes",693,671,-22,12.2633162272164,13.721881390593,1.45856516337663
+"03","03","1","Sants-Montjuïc","Sants-Montjuïc","Dona","mateix_districte",3046,2069,-977,53.9019642541143,42.3108384458078,-11.5911258083066
+"03","04","1","Sants-Montjuïc","Les Corts","Dona","entre_districtes",312,324,12,5.52114669969917,6.62576687116564,1.10462017146648
+"03","05","1","Sants-Montjuïc","Sarrià-Sant Gervasi","Dona","entre_districtes",159,172,13,2.81366129888515,3.51738241308793,0.703721114202781
+"03","06","1","Sants-Montjuïc","Gràcia","Dona","entre_districtes",163,221,58,2.88444523093258,4.51942740286299,1.63498217193041
+"03","07","1","Sants-Montjuïc","Horta-Guinardó","Dona","entre_districtes",189,255,66,3.34454078924084,5.21472392638037,1.87018313713953
+"03","08","1","Sants-Montjuïc","Nou Barris","Dona","entre_districtes",194,222,28,3.43302070430012,4.5398773006135,1.10685659631337
+"03","09","1","Sants-Montjuïc","Sant Andreu","Dona","entre_districtes",160,212,52,2.83135728189701,4.33537832310838,1.50402104121138
+"03","10","1","Sants-Montjuïc","Sant Martí","Dona","entre_districtes",316,348,32,5.59193063174659,7.11656441717791,1.52463378543132
+"04","01","1","Les Corts","Ciutat Vella","Dona","entre_districtes",48,50,2,2.37037037037037,2.7114967462039,0.341126375833534
+"04","02","1","Les Corts","Eixample","Dona","entre_districtes",225,280,55,11.1111111111111,15.1843817787419,4.07327066763076
+"04","03","1","Les Corts","Sants-Montjuïc","Dona","entre_districtes",330,297,-33,16.2962962962963,16.1062906724512,-0.190005623845103
+"04","04","1","Les Corts","Les Corts","Dona","mateix_districte",786,583,-203,38.8148148148148,31.6160520607375,-7.19876275407729
+"04","05","1","Les Corts","Sarrià-Sant Gervasi","Dona","entre_districtes",339,277,-62,16.7407407407407,15.0216919739696,-1.71904876677111
+"04","06","1","Les Corts","Gràcia","Dona","entre_districtes",57,73,16,2.81481481481481,3.9587852494577,1.14397043464289
+"04","07","1","Les Corts","Horta-Guinardó","Dona","entre_districtes",64,61,-3,3.16049382716049,3.30802603036876,0.14753220320827
+"04","08","1","Les Corts","Nou Barris","Dona","entre_districtes",66,68,2,3.25925925925926,3.68763557483731,0.428376315578051
+"04","09","1","Les Corts","Sant Andreu","Dona","entre_districtes",34,62,28,1.67901234567901,3.36225596529284,1.68324361961383
+"04","10","1","Les Corts","Sant Martí","Dona","entre_districtes",76,93,17,3.75308641975309,5.04338394793926,1.29029752818618
+"05","01","1","Sarrià-Sant Gervasi","Ciutat Vella","Dona","entre_districtes",131,110,-21,3.28320802005013,2.80040733197556,-0.482800688074565
+"05","02","1","Sarrià-Sant Gervasi","Eixample","Dona","entre_districtes",387,486,99,9.69924812030075,12.3727087576375,2.67346063733672
+"05","03","1","Sarrià-Sant Gervasi","Sants-Montjuïc","Dona","entre_districtes",127,186,59,3.18295739348371,4.73523421588595,1.55227682240224
+"05","04","1","Sarrià-Sant Gervasi","Les Corts","Dona","entre_districtes",255,279,24,6.39097744360902,7.10285132382892,0.711873880219898
+"05","05","1","Sarrià-Sant Gervasi","Sarrià-Sant Gervasi","Dona","mateix_districte",2264,2003,-261,56.7418546365915,50.9928716904277,-5.74898294616378
+"05","06","1","Sarrià-Sant Gervasi","Gràcia","Dona","entre_districtes",405,354,-51,10.1503759398496,9.0122199592668,-1.13815598058282
+"05","07","1","Sarrià-Sant Gervasi","Horta-Guinardó","Dona","entre_districtes",172,213,41,4.31077694235589,5.42260692464358,1.11182998228769
+"05","08","1","Sarrià-Sant Gervasi","Nou Barris","Dona","entre_districtes",73,78,5,1.82957393483709,1.9857433808554,0.156169446018305
+"05","09","1","Sarrià-Sant Gervasi","Sant Andreu","Dona","entre_districtes",56,85,29,1.40350877192982,2.16395112016293,0.760442348233108
+"05","10","1","Sarrià-Sant Gervasi","Sant Martí","Dona","entre_districtes",120,134,14,3.00751879699248,3.41140529531568,0.403886498323201
+"06","01","1","Gràcia","Ciutat Vella","Dona","entre_districtes",169,150,-19,4.32667690732207,4.00855157669695,-0.318125330625115
+"06","02","1","Gràcia","Eixample","Dona","entre_districtes",509,596,87,13.0312339989759,15.9273115980759,2.89607759909996
+"06","03","1","Gràcia","Sants-Montjuïc","Dona","entre_districtes",136,248,112,3.48182283666155,6.62747194013896,3.14564910347742
+"06","04","1","Gràcia","Les Corts","Dona","entre_districtes",73,84,11,1.86891961085509,2.24478888295029,0.375869272095199
+"06","05","1","Gràcia","Sarrià-Sant Gervasi","Dona","entre_districtes",422,328,-94,10.8038914490527,8.76536611437734,-2.0385253346754
+"06","06","1","Gràcia","Gràcia","Dona","mateix_districte",1604,1109,-495,41.0650281618024,29.6365579903795,-11.4284701714229
+"06","07","1","Gràcia","Horta-Guinardó","Dona","entre_districtes",537,527,-10,13.7480798771121,14.0833778727953,0.335297995683161
+"06","08","1","Gràcia","Nou Barris","Dona","entre_districtes",131,203,72,3.35381464413722,5.42490646712988,2.07109182299265
+"06","09","1","Gràcia","Sant Andreu","Dona","entre_districtes",104,183,79,2.66257040450589,4.89043292357028,2.22786251906439
+"06","10","1","Gràcia","Sant Martí","Dona","entre_districtes",221,314,93,5.65796210957501,8.39123463388562,2.73327252431061
+"07","01","1","Horta-Guinardó","Ciutat Vella","Dona","entre_districtes",127,139,12,2.72590684696287,3.08888888888889,0.362982041926021
+"07","02","1","Horta-Guinardó","Eixample","Dona","entre_districtes",375,408,33,8.04893754024469,9.06666666666667,1.01772912642198
+"07","03","1","Horta-Guinardó","Sants-Montjuïc","Dona","entre_districtes",161,240,79,3.45567718394505,5.33333333333333,1.87765614938828
+"07","04","1","Horta-Guinardó","Les Corts","Dona","entre_districtes",57,75,18,1.22343850611719,1.66666666666667,0.443228160549474
+"07","05","1","Horta-Guinardó","Sarrià-Sant Gervasi","Dona","entre_districtes",113,168,55,2.42541317879373,3.73333333333333,1.3079201545396
+"07","06","1","Horta-Guinardó","Gràcia","Dona","entre_districtes",324,346,22,6.95428203477141,7.68888888888889,0.734606854117479
+"07","07","1","Horta-Guinardó","Horta-Guinardó","Dona","mateix_districte",2412,1869,-543,51.7707662588538,41.5333333333333,-10.2374329255205
+"07","08","1","Horta-Guinardó","Nou Barris","Dona","entre_districtes",483,583,100,10.3670315518352,12.9555555555556,2.5885240037204
+"07","09","1","Horta-Guinardó","Sant Andreu","Dona","entre_districtes",317,300,-17,6.80403520068684,6.66666666666667,-0.137368534020176
+"07","10","1","Horta-Guinardó","Sant Martí","Dona","entre_districtes",290,372,82,6.22451169778923,8.26666666666667,2.04215496887744
+"08","01","1","Nou Barris","Ciutat Vella","Dona","entre_districtes",115,148,33,2.10931768158474,3.28669775705086,1.17738007546612
+"08","02","1","Nou Barris","Eixample","Dona","entre_districtes",218,224,6,3.99853264856933,4.97446147013102,0.975928821561691
+"08","03","1","Nou Barris","Sants-Montjuïc","Dona","entre_districtes",177,191,14,3.24651504035216,4.24161669997779,0.995101659625628
+"08","04","1","Nou Barris","Les Corts","Dona","entre_districtes",48,48,0,0.880410858400587,1.06595602931379,0.185545170913204
+"08","05","1","Nou Barris","Sarrià-Sant Gervasi","Dona","entre_districtes",76,83,7,1.39398385913426,1.84321563402176,0.449231774887501
+"08","06","1","Nou Barris","Gràcia","Dona","entre_districtes",127,123,-4,2.32942039618489,2.73151232511659,0.402091928931703
+"08","07","1","Nou Barris","Horta-Guinardó","Dona","entre_districtes",500,524,24,9.17094644167278,11.6366866533422,2.46574021166944
+"08","08","1","Nou Barris","Nou Barris","Dona","mateix_districte",3517,2380,-1137,64.5084372707263,52.8536531201421,-11.6547841505842
+"08","09","1","Nou Barris","Sant Andreu","Dona","entre_districtes",457,482,25,8.38224504768892,10.7039751276926,2.32173008000373
+"08","10","1","Nou Barris","Sant Martí","Dona","entre_districtes",217,300,83,3.98019075568599,6.66222518321119,2.68203442752521
+"09","01","1","Sant Andreu","Ciutat Vella","Dona","entre_districtes",85,110,25,2.10084033613445,3.11791383219955,1.01707349606509
+"09","02","1","Sant Andreu","Eixample","Dona","entre_districtes",256,264,8,6.32723677706377,7.48299319727891,1.15575642021515
+"09","03","1","Sant Andreu","Sants-Montjuïc","Dona","entre_districtes",140,174,34,3.46020761245675,4.93197278911565,1.4717651766589
+"09","04","1","Sant Andreu","Les Corts","Dona","entre_districtes",32,32,0,0.790904597132971,0.90702947845805,0.116124881325079
+"09","05","1","Sant Andreu","Sarrià-Sant Gervasi","Dona","entre_districtes",85,61,-24,2.10084033613445,1.72902494331066,-0.371815392823796
+"09","06","1","Sant Andreu","Gràcia","Dona","entre_districtes",95,119,24,2.34799802273851,3.37301587301587,1.02501785027737
+"09","07","1","Sant Andreu","Horta-Guinardó","Dona","entre_districtes",304,258,-46,7.51359367276322,7.31292517006803,-0.200668502695196
+"09","08","1","Sant Andreu","Nou Barris","Dona","entre_districtes",564,510,-54,13.9396935244686,14.4557823129252,0.516088788456559
+"09","09","1","Sant Andreu","Sant Andreu","Dona","mateix_districte",2117,1625,-492,52.3232822540781,46.0600907029478,-6.26319155113026
+"09","10","1","Sant Andreu","Sant Martí","Dona","entre_districtes",368,375,7,9.09540286702916,10.6292517006803,1.53384883365111
+"10","01","1","Sant Martí","Ciutat Vella","Dona","entre_districtes",282,298,16,4.57717902937835,5.03718728870859,0.460008259330239
+"10","02","1","Sant Martí","Eixample","Dona","entre_districtes",584,718,134,9.47898068495374,12.1365787694388,2.65759808448507
+"10","03","1","Sant Martí","Sants-Montjuïc","Dona","entre_districtes",262,320,58,4.2525564031813,5.40906017579446,1.15650377261315
+"10","04","1","Sant Martí","Les Corts","Dona","entre_districtes",81,92,11,1.31472163609804,1.55510480054091,0.24038316444287
+"10","05","1","Sant Martí","Sarrià-Sant Gervasi","Dona","entre_districtes",160,163,3,2.59698100957637,2.7552400270453,0.158259017468933
+"10","06","1","Sant Martí","Gràcia","Dona","entre_districtes",198,232,34,3.21376399935075,3.92156862745098,0.707804628100225
+"10","07","1","Sant Martí","Horta-Guinardó","Dona","entre_districtes",373,327,-46,6.05421197857491,5.52738336713996,-0.526828611434947
+"10","08","1","Sant Martí","Nou Barris","Dona","entre_districtes",301,334,33,4.88557052426554,5.64570655848546,0.760136034219921
+"10","09","1","Sant Martí","Sant Andreu","Dona","entre_districtes",432,512,80,7.01184872585619,8.65449628127113,1.64264755541494
+"10","10","1","Sant Martí","Sant Martí","Dona","mateix_districte",3488,2920,-568,56.6141860087648,49.3576741041244,-7.2565119046404
+"01","01","2","Ciutat Vella","Ciutat Vella","Home","mateix_districte",4077,2482,-1595,55.5373927257867,45.2919708029197,-10.245421922867
+"01","02","2","Ciutat Vella","Eixample","Home","entre_districtes",952,786,-166,12.9682604549789,14.3430656934307,1.37480523845177
+"01","03","2","Ciutat Vella","Sants-Montjuïc","Home","entre_districtes",804,587,-217,10.9521863506334,10.7116788321168,-0.24050751851664
+"01","04","2","Ciutat Vella","Les Corts","Home","entre_districtes",60,71,11,0.81732733959951,1.2956204379562,0.478293098356695
+"01","05","2","Ciutat Vella","Sarrià-Sant Gervasi","Home","entre_districtes",138,141,3,1.87985288107887,2.57299270072993,0.693139819651055
+"01","06","2","Ciutat Vella","Gràcia","Home","entre_districtes",204,234,30,2.77891295463833,4.27007299270073,1.4911600380624
+"01","07","2","Ciutat Vella","Horta-Guinardó","Home","entre_districtes",219,276,57,2.98324478953821,5.03649635036496,2.05325156082675
+"01","08","2","Ciutat Vella","Nou Barris","Home","entre_districtes",215,213,-2,2.92875630023158,3.88686131386861,0.958105013637037
+"01","09","2","Ciutat Vella","Sant Andreu","Home","entre_districtes",167,189,22,2.27489442855197,3.44890510948905,1.17401068093708
+"01","10","2","Ciutat Vella","Sant Martí","Home","entre_districtes",505,501,-4,6.87917177496254,9.14233576642336,2.26316399146082
+"02","01","2","Eixample","Ciutat Vella","Home","entre_districtes",727,778,51,9.07388916625062,10.0542775911088,0.980388424858191
+"02","02","2","Eixample","Eixample","Home","mateix_districte",3552,2874,-678,44.3334997503744,37.1413802016025,-7.19211954877196
+"02","03","2","Eixample","Sants-Montjuïc","Home","entre_districtes",759,855,96,9.47329006490265,11.0493667614371,1.57607669653442
+"02","04","2","Eixample","Les Corts","Home","entre_districtes",217,271,54,2.70843734398402,3.50219695011631,0.793759606132285
+"02","05","2","Eixample","Sarrià-Sant Gervasi","Home","entre_districtes",509,506,-3,6.35297054418372,6.53915740501422,0.186186860830491
+"02","06","2","Eixample","Gràcia","Home","entre_districtes",529,527,-2,6.60259610584124,6.81054536055828,0.207949254717046
+"02","07","2","Eixample","Horta-Guinardó","Home","entre_districtes",438,486,48,5.46679980029955,6.28069268544844,0.813892885148885
+"02","08","2","Eixample","Nou Barris","Home","entre_districtes",243,266,23,3.03295057413879,3.43758077022486,0.404630196086073
+"02","09","2","Eixample","Sant Andreu","Home","entre_districtes",333,328,-5,4.1562656015976,4.23882140087878,0.0825557992811765
+"02","10","2","Eixample","Sant Martí","Home","entre_districtes",705,847,142,8.79930104842736,10.9459808736108,2.14667982518339
+"03","01","2","Sants-Montjuïc","Ciutat Vella","Home","entre_districtes",616,535,-81,10.7335772782715,10.74081509737,0.00723781909853116
+"03","02","2","Sants-Montjuïc","Eixample","Home","entre_districtes",653,640,-13,11.3782889005053,12.8488255370408,1.47053663653544
+"03","03","2","Sants-Montjuïc","Sants-Montjuïc","Home","mateix_districte",3052,2131,-921,53.1799965150723,42.7825737803654,-10.3974227347069
+"03","04","2","Sants-Montjuïc","Les Corts","Home","entre_districtes",283,273,-10,4.93117267816693,5.48082714314395,0.549654464977019
+"03","05","2","Sants-Montjuïc","Sarrià-Sant Gervasi","Home","entre_districtes",149,148,-1,2.59627112737411,2.97129090544067,0.375019778066568
+"03","06","2","Sants-Montjuïc","Gràcia","Home","entre_districtes",171,194,23,2.97961317302666,3.89480024091548,0.915187067888819
+"03","07","2","Sants-Montjuïc","Horta-Guinardó","Home","entre_districtes",177,245,68,3.08416100365917,4.91869102589841,1.83453002223924
+"03","08","2","Sants-Montjuïc","Nou Barris","Home","entre_districtes",187,249,62,3.2584073880467,4.99899618550492,1.74058879745822
+"03","09","2","Sants-Montjuïc","Sant Andreu","Home","entre_districtes",161,210,49,2.80536678863914,4.2160208793415,1.41065409070236
+"03","10","2","Sants-Montjuïc","Sant Martí","Home","entre_districtes",290,356,66,5.05314514723819,7.14715920497892,2.09401405774073
+"04","01","2","Les Corts","Ciutat Vella","Home","entre_districtes",58,56,-2,3.27868852459016,3.4440344403444,0.165345915754239
+"04","02","2","Les Corts","Eixample","Home","entre_districtes",194,255,61,10.9666478236292,15.6826568265683,4.7160090029391
+"04","03","2","Les Corts","Sants-Montjuïc","Home","entre_districtes",256,259,3,14.4714527981911,15.9286592865929,1.4572064884018
+"04","04","2","Les Corts","Les Corts","Home","mateix_districte",688,522,-166,38.8920293951385,32.1033210332103,-6.78870836192816
+"04","05","2","Les Corts","Sarrià-Sant Gervasi","Home","entre_districtes",283,229,-54,15.9977388355003,14.0836408364084,-1.91409799909192
+"04","06","2","Les Corts","Gràcia","Home","entre_districtes",65,79,14,3.6743923120407,4.85854858548586,1.18415627344515
+"04","07","2","Les Corts","Horta-Guinardó","Home","entre_districtes",58,58,0,3.27868852459016,3.5670356703567,0.28834714576654
+"04","08","2","Les Corts","Nou Barris","Home","entre_districtes",58,42,-16,3.27868852459016,2.5830258302583,-0.695662694331861
+"04","09","2","Les Corts","Sant Andreu","Home","entre_districtes",40,49,9,2.26116449971735,3.01353013530135,0.752365635583998
+"04","10","2","Les Corts","Sant Martí","Home","entre_districtes",69,77,8,3.90050876201244,4.73554735547355,0.835038593461118
+"05","01","2","Sarrià-Sant Gervasi","Ciutat Vella","Home","entre_districtes",98,83,-15,2.74509803921569,2.41419429901105,-0.330903740204633
+"05","02","2","Sarrià-Sant Gervasi","Eixample","Home","entre_districtes",363,419,56,10.1680672268908,12.1873182082606,2.01925098136986
+"05","03","2","Sarrià-Sant Gervasi","Sants-Montjuïc","Home","entre_districtes",128,152,24,3.58543417366947,4.42117510180337,0.835740928133907
+"05","04","2","Sarrià-Sant Gervasi","Les Corts","Home","entre_districtes",219,223,4,6.13445378151261,6.48632926119837,0.351875479685765
+"05","05","2","Sarrià-Sant Gervasi","Sarrià-Sant Gervasi","Home","mateix_districte",2031,1757,-274,56.890756302521,51.1052937754508,-5.78546252707016
+"05","06","2","Sarrià-Sant Gervasi","Gràcia","Home","entre_districtes",347,342,-5,9.71988795518207,9.94764397905759,0.22775602387552
+"05","07","2","Sarrià-Sant Gervasi","Horta-Guinardó","Home","entre_districtes",152,198,46,4.25770308123249,5.75916230366492,1.50145922243243
+"05","08","2","Sarrià-Sant Gervasi","Nou Barris","Home","entre_districtes",48,64,16,1.34453781512605,1.86154741128563,0.517009596159581
+"05","09","2","Sarrià-Sant Gervasi","Sant Andreu","Home","entre_districtes",44,66,22,1.23249299719888,1.91972076788831,0.687227770689428
+"05","10","2","Sarrià-Sant Gervasi","Sant Martí","Home","entre_districtes",140,134,-6,3.92156862745098,3.89761489237929,-0.0239537350716899
+"06","01","2","Gràcia","Ciutat Vella","Home","entre_districtes",160,176,16,4.51212633953751,5.56785827269851,1.05573193316101
+"06","02","2","Gràcia","Eixample","Home","entre_districtes",450,492,42,12.6903553299492,15.5646947168618,2.87433938691252
+"06","03","2","Gràcia","Sants-Montjuïc","Home","entre_districtes",164,209,45,4.62492949802594,6.61183169882948,1.98690220080354
+"06","04","2","Gràcia","Les Corts","Home","entre_districtes",62,68,6,1.74844895657078,2.15121796899715,0.402769012426369
+"06","05","2","Gràcia","Sarrià-Sant Gervasi","Home","entre_districtes",374,280,-94,10.5470953186689,8.85795634292945,-1.68913897573947
+"06","06","2","Gràcia","Gràcia","Home","mateix_districte",1415,914,-501,39.9041173152848,28.9149003479911,-10.9892169672937
+"06","07","2","Gràcia","Horta-Guinardó","Home","entre_districtes",481,429,-52,13.5645798082346,13.5716545397026,0.00707473146799487
+"06","08","2","Gràcia","Nou Barris","Home","entre_districtes",111,161,50,3.13028764805415,5.09332489718444,1.96303724913029
+"06","09","2","Gràcia","Sant Andreu","Home","entre_districtes",107,179,72,3.01748448956571,5.66276494780133,2.64528045823562
+"06","10","2","Gràcia","Sant Martí","Home","entre_districtes",222,253,31,6.26057529610829,8.00379626700411,1.74322097089582
+"07","01","2","Horta-Guinardó","Ciutat Vella","Home","entre_districtes",159,142,-17,3.79565528765815,3.58224016145308,-0.213415126205075
+"07","02","2","Horta-Guinardó","Eixample","Home","entre_districtes",303,340,37,7.23322988780138,8.57719475277498,1.34396486497359
+"07","03","2","Horta-Guinardó","Sants-Montjuïc","Home","entre_districtes",160,204,44,3.81952733349248,5.14631685166498,1.3267895181725
+"07","04","2","Horta-Guinardó","Les Corts","Home","entre_districtes",46,61,15,1.09811410837909,1.53884964682139,0.440735538442304
+"07","05","2","Horta-Guinardó","Sarrià-Sant Gervasi","Home","entre_districtes",108,113,5,2.57818095010742,2.85065590312815,0.272474953020729
+"07","06","2","Horta-Guinardó","Gràcia","Home","entre_districtes",314,296,-18,7.49582239197899,7.46720484359233,-0.028617548386662
+"07","07","2","Horta-Guinardó","Horta-Guinardó","Home","mateix_districte",2147,1656,-491,51.2532824063022,41.7759838546922,-9.47729855160999
+"07","08","2","Horta-Guinardó","Nou Barris","Home","entre_districtes",409,519,110,9.76366674624015,13.0928355196771,3.32916877343694
+"07","09","2","Horta-Guinardó","Sant Andreu","Home","entre_districtes",268,297,29,6.3977082835999,7.49243188698285,1.09472360338294
+"07","10","2","Horta-Guinardó","Sant Martí","Home","entre_districtes",275,336,61,6.5648126044402,8.47628657921292,1.91147397477271
+"08","01","2","Nou Barris","Ciutat Vella","Home","entre_districtes",131,158,27,2.72802998750521,3.80814654133526,1.08011655383006
+"08","02","2","Nou Barris","Eixample","Home","entre_districtes",193,173,-20,4.01915868388172,4.16967944082912,0.1505207569474
+"08","03","2","Nou Barris","Sants-Montjuïc","Home","entre_districtes",164,180,16,3.4152436484798,4.33839479392625,0.923151145446448
+"08","04","2","Nou Barris","Les Corts","Home","entre_districtes",36,40,4,0.749687630154102,0.964087731983611,0.214400101829508
+"08","05","2","Nou Barris","Sarrià-Sant Gervasi","Home","entre_districtes",53,44,-9,1.10370678883798,1.06049650518197,-0.0432102836560126
+"08","06","2","Nou Barris","Gràcia","Home","entre_districtes",116,129,13,2.41566014160766,3.10918293564714,0.693522794039481
+"08","07","2","Nou Barris","Horta-Guinardó","Home","entre_districtes",429,460,31,8.93377759266972,11.0870089178115,2.1532313251418
+"08","08","2","Nou Barris","Nou Barris","Home","mateix_districte",3036,2257,-779,63.2236568096626,54.3986502771752,-8.82500653248742
+"08","09","2","Nou Barris","Sant Andreu","Home","entre_districtes",408,420,12,8.49645980841316,10.1229211858279,1.62646137741475
+"08","10","2","Nou Barris","Sant Martí","Home","entre_districtes",236,288,52,4.914618908788,6.941431670282,2.02681276149399
+"09","01","2","Sant Andreu","Ciutat Vella","Home","entre_districtes",121,146,25,3.15268368942157,4.44579780755177,1.29311411813019
+"09","02","2","Sant Andreu","Eixample","Home","entre_districtes",242,243,1,6.30536737884315,7.39951278928136,1.09414541043822
+"09","03","2","Sant Andreu","Sants-Montjuïc","Home","entre_districtes",158,165,7,4.11672746221991,5.02436053593179,0.907633073711884
+"09","04","2","Sant Andreu","Les Corts","Home","entre_districtes",47,39,-8,1.22459614382491,1.18757612667479,-0.037020017150122
+"09","05","2","Sant Andreu","Sarrià-Sant Gervasi","Home","entre_districtes",63,44,-19,1.64147993746743,1.33982947624848,-0.301650461218953
+"09","06","2","Sant Andreu","Gràcia","Home","entre_districtes",74,88,14,1.92808754559666,2.67965895249695,0.75157140690029
+"09","07","2","Sant Andreu","Horta-Guinardó","Home","entre_districtes",252,212,-40,6.56591974986972,6.45554202192448,-0.110377727945242
+"09","08","2","Sant Andreu","Nou Barris","Home","entre_districtes",499,424,-75,13.0015633142262,12.911084043849,-0.0904792703771946
+"09","09","2","Sant Andreu","Sant Andreu","Home","mateix_districte",2023,1569,-454,52.7097446586764,47.7771010962241,-4.93264356245228
+"09","10","2","Sant Andreu","Sant Martí","Home","entre_districtes",359,354,-5,9.35383011985409,10.7795371498173,1.4257070299632
+"10","01","2","Sant Martí","Ciutat Vella","Home","entre_districtes",383,362,-21,6.01822752985544,6.24030339596621,0.222075866110776
+"10","02","2","Sant Martí","Eixample","Home","entre_districtes",595,702,107,9.34946574481458,12.1013618341665,2.75189608935194
+"10","03","2","Sant Martí","Sants-Montjuïc","Home","entre_districtes",264,326,62,4.14833438089252,5.61972073780383,1.47138635691131
+"10","04","2","Sant Martí","Les Corts","Home","entre_districtes",79,75,-4,1.24135763670647,1.2928805378383,0.0515229011318299
+"10","05","2","Sant Martí","Sarrià-Sant Gervasi","Home","entre_districtes",170,146,-24,2.67127592708988,2.5168074469919,-0.154468480097983
+"10","06","2","Sant Martí","Gràcia","Home","entre_districtes",173,215,42,2.71841609050911,3.70625754180314,0.987841451294023
+"10","07","2","Sant Martí","Horta-Guinardó","Home","entre_districtes",350,344,-6,5.49968573224387,5.93001206688502,0.430326334641148
+"10","08","2","Sant Martí","Nou Barris","Home","entre_districtes",298,314,16,4.6825895663105,5.4128598517497,0.730270285439202
+"10","09","2","Sant Martí","Sant Andreu","Home","entre_districtes",476,446,-30,7.47957259585167,7.68832959834511,0.208757002493447
+"10","10","2","Sant Martí","Sant Martí","Home","mateix_districte",3576,2871,-705,56.191074795726,49.4914669884503,-6.69960780727569
+"01","01","total","Ciutat Vella","Ciutat Vella","Total","mateix_districte",6559,4147,-2412,52.242134607726,42.433234421365,-9.80890018636102
+"02","01","total","Eixample","Ciutat Vella","Total","entre_districtes",1316,1411,95,7.94974024404978,8.79072954956077,0.840989305510998
+"03","01","total","Sants-Montjuïc","Ciutat Vella","Total","entre_districtes",1035,931,-104,9.08691834942932,9.43166852395907,0.344750174529748
+"04","01","total","Les Corts","Ciutat Vella","Total","entre_districtes",106,106,0,2.79388508170796,3.05475504322767,0.260869961519706
+"05","01","total","Sarrià-Sant Gervasi","Ciutat Vella","Total","entre_districtes",229,193,-36,3.02910052910053,2.62014661960358,-0.408953909496945
+"06","01","total","Gràcia","Ciutat Vella","Total","entre_districtes",329,326,-3,4.41492216854536,4.72258438360133,0.307662215055975
+"07","01","total","Horta-Guinardó","Ciutat Vella","Total","entre_districtes",286,281,-5,3.23236889692586,3.31994328922495,0.0875743922990937
+"08","01","total","Nou Barris","Ciutat Vella","Total","entre_districtes",246,306,60,2.3990637799883,3.53675450762829,1.13769072764
+"09","01","total","Sant Andreu","Ciutat Vella","Total","entre_districtes",206,256,50,2.6128868594622,3.75807398708162,1.14518712761942
+"10","01","total","Sant Martí","Ciutat Vella","Total","entre_districtes",665,660,-5,5.30938123752495,5.6328411709482,0.323459933423245
+"01","02","total","Ciutat Vella","Eixample","Total","entre_districtes",1830,1494,-336,14.5758661887694,15.2870152460862,0.711149057316742
+"02","02","total","Eixample","Eixample","Total","mateix_districte",7356,5962,-1394,44.4363899963755,37.144103171142,-7.29228682523351
+"03","02","total","Sants-Montjuïc","Eixample","Total","entre_districtes",1346,1311,-35,11.8173836698859,13.2813291459832,1.46394547609732
+"04","02","total","Les Corts","Eixample","Total","entre_districtes",419,535,116,11.0437532946758,15.4178674351585,4.3741141404827
+"05","02","total","Sarrià-Sant Gervasi","Eixample","Total","entre_districtes",750,905,155,9.92063492063492,12.2861797447733,2.36554482413836
+"06","02","total","Gràcia","Eixample","Total","entre_districtes",959,1088,129,12.8690284487386,15.7612632188903,2.89223477015175
+"07","02","total","Horta-Guinardó","Eixample","Total","entre_districtes",678,748,70,7.6627486437613,8.83742911153119,1.17468046776989
+"08","02","total","Nou Barris","Eixample","Total","entre_districtes",411,397,-14,4.0081919251024,4.58853444290337,0.580342517800975
+"09","02","total","Sant Andreu","Eixample","Total","entre_districtes",498,507,9,6.31659056316591,7.44274809160305,1.12615752843715
+"10","02","total","Sant Martí","Eixample","Total","entre_districtes",1179,1420,241,9.41317365269461,12.1191431253734,2.70596947267878
+"01","03","total","Ciutat Vella","Sants-Montjuïc","Total","entre_districtes",1364,1037,-327,10.8641975308642,10.6108666734882,-0.253330857376016
+"02","03","total","Eixample","Sants-Montjuïc","Total","entre_districtes",1554,1704,150,9.38745922435665,10.6161609868544,1.22870176249775
+"03","03","total","Sants-Montjuïc","Sants-Montjuïc","Total","mateix_districte",6098,4200,-1898,53.5381913959614,42.5488805592139,-10.9893108367475
+"04","03","total","Les Corts","Sants-Montjuïc","Total","entre_districtes",586,556,-30,15.4454401686874,16.0230547550432,0.577614586355825
+"05","03","total","Sarrià-Sant Gervasi","Sants-Montjuïc","Total","entre_districtes",255,338,83,3.37301587301587,4.58865055661146,1.21563468359558
+"06","03","total","Gràcia","Sants-Montjuïc","Total","entre_districtes",300,457,157,4.02576489533011,6.62031001014052,2.59454511481041
+"07","03","total","Horta-Guinardó","Sants-Montjuïc","Total","entre_districtes",321,444,123,3.62793851717902,5.24574669187146,1.61780817469243
+"08","03","total","Nou Barris","Sants-Montjuïc","Total","entre_districtes",341,371,30,3.32553149990248,4.28802588996764,0.962494390065161
+"09","03","total","Sant Andreu","Sants-Montjuïc","Total","entre_districtes",298,339,41,3.77980720446474,4.97651203758074,1.196704833116
+"10","03","total","Sant Martí","Sants-Montjuïc","Total","entre_districtes",526,646,120,4.19960079840319,5.51335666126142,1.31375586285822
+"01","04","total","Ciutat Vella","Les Corts","Total","entre_districtes",131,153,22,1.04340900039825,1.56553770592449,0.522128705526238
+"02","04","total","Eixample","Les Corts","Total","entre_districtes",467,581,114,2.82107043614836,3.6197121674662,0.798641731317839
+"03","04","total","Sants-Montjuïc","Les Corts","Total","entre_districtes",595,597,2,5.22388059701493,6.04801945091683,0.824138853901902
+"04","04","total","Les Corts","Les Corts","Total","mateix_districte",1474,1105,-369,38.8508170795994,31.8443804034582,-7.00643667614115
+"05","04","total","Sarrià-Sant Gervasi","Les Corts","Total","entre_districtes",474,502,28,6.26984126984127,6.81509638881347,0.545255118972197
+"06","04","total","Gràcia","Les Corts","Total","entre_districtes",135,152,17,1.81159420289855,2.20194118499203,0.390346982093482
+"07","04","total","Horta-Guinardó","Les Corts","Total","entre_districtes",103,136,33,1.16410488245931,1.60680529300567,0.442700410546358
+"08","04","total","Nou Barris","Les Corts","Total","entre_districtes",84,88,4,0.819192510239906,1.0171058714748,0.197913361234897
+"09","04","total","Sant Andreu","Les Corts","Total","entre_districtes",79,71,-8,1.00202942668696,1.04227833235467,0.0402489056677073
+"10","04","total","Sant Martí","Les Corts","Total","entre_districtes",160,167,7,1.27744510978044,1.42527950840659,0.14783439862615
+"01","05","total","Ciutat Vella","Sarrià-Sant Gervasi","Total","entre_districtes",293,297,4,2.33373158104341,3.0389849585593,0.705253377515887
+"02","05","total","Eixample","Sarrià-Sant Gervasi","Total","entre_districtes",1078,1098,20,6.5120212637429,6.84069528378294,0.32867402004004
+"03","05","total","Sants-Montjuïc","Sarrià-Sant Gervasi","Total","entre_districtes",308,320,12,2.70412642669008,3.2418194711782,0.53769304448812
+"04","05","total","Les Corts","Sarrià-Sant Gervasi","Total","entre_districtes",622,506,-116,16.3943068002109,14.5821325648415,-1.81217423536936
+"05","05","total","Sarrià-Sant Gervasi","Sarrià-Sant Gervasi","Total","mateix_districte",4295,3760,-535,56.8121693121693,51.0453434699973,-5.76682584217203
+"06","05","total","Gràcia","Sarrià-Sant Gervasi","Total","entre_districtes",796,608,-188,10.6816961889426,8.80776473996813,-1.87393144897444
+"07","05","total","Horta-Guinardó","Sarrià-Sant Gervasi","Total","entre_districtes",221,281,60,2.49773960216998,3.31994328922495,0.822203687054971
+"08","05","total","Nou Barris","Sarrià-Sant Gervasi","Total","entre_districtes",129,127,-2,1.25804564072557,1.46786870087841,0.209823060152839
+"09","05","total","Sant Andreu","Sarrià-Sant Gervasi","Total","entre_districtes",148,105,-43,1.87721968543886,1.54139753376395,-0.335822151674917
+"10","05","total","Sant Martí","Sarrià-Sant Gervasi","Total","entre_districtes",330,309,-21,2.63473053892216,2.63719382094393,0.00246328202177226
+"01","06","total","Ciutat Vella","Gràcia","Total","entre_districtes",399,490,91,3.17801672640382,5.01381356799345,1.83579684158963
+"02","06","total","Eixample","Gràcia","Total","entre_districtes",1198,1157,-41,7.23692158994805,7.20827362781135,-0.0286479621366977
+"03","06","total","Sants-Montjuïc","Gràcia","Total","entre_districtes",334,415,81,2.93239683933275,4.20423462668423,1.27183778735148
+"04","06","total","Les Corts","Gràcia","Total","entre_districtes",122,152,30,3.21560358460727,4.38040345821326,1.16479987360598
+"05","06","total","Sarrià-Sant Gervasi","Gràcia","Total","entre_districtes",752,696,-56,9.94708994708995,9.44881889763779,-0.498271049452153
+"06","06","total","Gràcia","Gràcia","Total","mateix_districte",3019,2023,-996,40.5126140633387,29.3060987976242,-11.2065152657145
+"07","06","total","Horta-Guinardó","Gràcia","Total","entre_districtes",638,642,4,7.21066907775768,7.58506616257089,0.374397084813204
+"08","06","total","Nou Barris","Gràcia","Total","entre_districtes",243,252,9,2.36980690462259,2.9126213592233,0.542814454600715
+"09","06","total","Sant Andreu","Gràcia","Total","entre_districtes",169,207,38,2.14358193810249,3.03875513799178,0.895173199889293
+"10","06","total","Sant Martí","Gràcia","Total","entre_districtes",371,447,76,2.96207584830339,3.81496970214219,0.852893853838793
+"01","07","total","Ciutat Vella","Horta-Guinardó","Total","entre_districtes",409,522,113,3.25766626841896,5.34124629080119,2.08358002238223
+"02","07","total","Eixample","Horta-Guinardó","Total","entre_districtes",945,1059,114,5.70859006886553,6.59771976823874,0.889129699373208
+"03","07","total","Sants-Montjuïc","Horta-Guinardó","Total","entre_districtes",366,500,134,3.21334503950834,5.06534292371594,1.8519978842076
+"04","07","total","Les Corts","Horta-Guinardó","Total","entre_districtes",122,119,-3,3.21560358460727,3.42939481268012,0.213791228072841
+"05","07","total","Sarrià-Sant Gervasi","Horta-Guinardó","Total","entre_districtes",324,411,87,4.28571428571429,5.57969046972577,1.29397618401148
+"06","07","total","Gràcia","Horta-Guinardó","Total","entre_districtes",1018,956,-62,13.6607622114868,13.8490511371867,0.188288925699881
+"07","07","total","Horta-Guinardó","Horta-Guinardó","Total","mateix_districte",4559,3525,-1034,51.5257685352622,41.6469754253308,-9.87879310993139
+"08","07","total","Nou Barris","Horta-Guinardó","Total","entre_districtes",929,984,55,9.05987907158182,11.373092926491,2.31321385490916
+"09","07","total","Sant Andreu","Horta-Guinardó","Total","entre_districtes",556,470,-86,7.05225773718924,6.89958896065766,-0.152668776531581
+"10","07","total","Sant Martí","Horta-Guinardó","Total","entre_districtes",723,671,-52,5.77245508982036,5.72672185713066,-0.0457332326896944
+"01","08","total","Ciutat Vella","Nou Barris","Total","entre_districtes",393,374,-19,3.13022700119474,3.82686994781541,0.696642946620667
+"02","08","total","Eixample","Nou Barris","Total","entre_districtes",545,557,12,3.29225564818171,3.47018877328515,0.177933125103445
+"03","08","total","Sants-Montjuïc","Nou Barris","Total","entre_districtes",381,471,90,3.34503950834065,4.77155303414041,1.42651352579976
+"04","08","total","Les Corts","Nou Barris","Total","entre_districtes",124,110,-14,3.26831839746969,3.1700288184438,-0.0982895790258849
+"05","08","total","Sarrià-Sant Gervasi","Nou Barris","Total","entre_districtes",121,142,21,1.6005291005291,1.92777626934564,0.327247168816542
+"06","08","total","Gràcia","Nou Barris","Total","entre_districtes",242,364,122,3.24745034889962,5.27306967984934,2.02561933094972
+"07","08","total","Horta-Guinardó","Nou Barris","Total","entre_districtes",892,1102,210,10.0813743218807,13.0198487712665,2.93847444938589
+"08","08","total","Nou Barris","Nou Barris","Total","mateix_districte",6553,4637,-1916,63.9067680905013,53.5945446139621,-10.3122234765392
+"09","08","total","Sant Andreu","Nou Barris","Total","entre_districtes",1063,934,-129,13.4830035514967,13.7110980622431,0.228094510746399
+"10","08","total","Sant Martí","Nou Barris","Total","entre_districtes",599,648,49,4.78243512974052,5.53042587693095,0.747990747190435
+"01","09","total","Ciutat Vella","Sant Andreu","Total","entre_districtes",300,331,31,2.389486260454,3.38688222654251,0.997395966088512
+"02","09","total","Eixample","Sant Andreu","Total","entre_districtes",630,746,116,3.80572671257702,4.64768550246091,0.841958789883885
+"03","09","total","Sants-Montjuïc","Sant Andreu","Total","entre_districtes",321,422,101,2.81826163301141,4.27514942761625,1.45688779460484
+"04","09","total","Les Corts","Sant Andreu","Total","entre_districtes",74,111,37,1.95044807590933,3.19884726224784,1.24839918633851
+"05","09","total","Sarrià-Sant Gervasi","Sant Andreu","Total","entre_districtes",100,151,51,1.32275132275132,2.04995927233234,0.727207949581015
+"06","09","total","Gràcia","Sant Andreu","Total","entre_districtes",211,362,151,2.83145464304885,5.2440967695205,2.41264212647165
+"07","09","total","Horta-Guinardó","Sant Andreu","Total","entre_districtes",585,597,12,6.61166365280289,7.05340264650284,0.441738993699942
+"08","09","total","Nou Barris","Sant Andreu","Total","entre_districtes",865,902,37,8.43573239711332,10.4253351826167,1.98960278550341
+"09","09","total","Sant Andreu","Sant Andreu","Total","mateix_districte",4140,3194,-946,52.5114155251142,46.887844979448,-5.62357054566612
+"10","09","total","Sant Martí","Sant Andreu","Total","entre_districtes",908,958,50,7.24950099800399,8.17615430570965,0.926653307705662
+"01","10","total","Ciutat Vella","Sant Martí","Total","entre_districtes",877,928,51,6.9852648347272,9.49554896142433,2.51028412669713
+"02","10","total","Eixample","Sant Martí","Total","entre_districtes",1465,1776,311,8.8498248157545,11.0647311693975,2.21490635364304
+"03","10","total","Sants-Montjuïc","Sant Martí","Total","entre_districtes",606,704,98,5.32045654082529,7.13200283659204,1.81154629576675
+"04","10","total","Les Corts","Sant Martí","Total","entre_districtes",145,170,25,3.82182393252504,4.89913544668588,1.07731151416084
+"05","10","total","Sarrià-Sant Gervasi","Sant Martí","Total","entre_districtes",260,268,8,3.43915343915344,3.63833831115938,0.199184872005942
+"06","10","total","Gràcia","Sant Martí","Total","entre_districtes",443,567,124,5.9447128287708,8.21382007822686,2.26910724945606
+"07","10","total","Horta-Guinardó","Sant Martí","Total","entre_districtes",565,708,143,6.38562386980109,8.3648393194707,1.97921544966961
+"08","10","total","Nou Barris","Sant Martí","Total","entre_districtes",453,588,135,4.41778818022235,6.79611650485437,2.37832832463202
+"09","10","total","Sant Andreu","Sant Martí","Total","entre_districtes",727,729,2,9.22120750887874,10.7017028772754,1.48049536839665
+"10","10","total","Sant Martí","Sant Martí","Total","mateix_districte",7064,5791,-1273,56.3992015968064,49.423913971153,-6.97528762565336

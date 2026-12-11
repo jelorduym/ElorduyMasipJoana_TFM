@@ -1,0 +1,11 @@
+"Codi_Districte","Nom_Districte","n_barris","n_mostra_comuna","n_fora_mostra_comuna","pct_barris_mostra_comuna"
+"01","Ciutat Vella",4,2,2,50
+"02","Eixample",6,5,1,83.3333333333333
+"03","Sants-Montjuïc",8,7,1,87.5
+"04","Les Corts",3,2,1,66.6666666666667
+"05","Sarrià-Sant Gervasi",6,5,1,83.3333333333333
+"06","Gràcia",5,5,0,100
+"07","Horta-Guinardó",11,6,5,54.5454545454545
+"08","Nou Barris",13,5,8,38.4615384615385
+"09","Sant Andreu",7,6,1,85.7142857142857
+"10","Sant Martí",10,10,0,100

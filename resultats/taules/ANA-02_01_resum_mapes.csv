@@ -1,0 +1,8 @@
+"dimensio","indicador","escala","n_2015","n_2025","n_canvi","n_sense_canvi","mediana_canvi","unitat_canvi"
+"D1","D1_25_39","barri",73,73,73,0,0.476385327745867,"punts percentuals"
+"D2","D2_educacio","barri",68,72,68,5,7.73319360153818,"punts percentuals"
+"D3","D3_origen","barri",61,61,58,15,19.3924493521808,"punts percentuals"
+"D4","D4_unipersonals","barri",73,73,73,0,3.75632122478669,"domicilis / 1.000 habitants"
+"D6","D6_lloguer_real","barri",73,73,73,0,19.1782613284281,"% de variacio real"
+"D6","D6_usat_real","barri",71,70,68,5,37.8159364693154,"% de variacio real"
+"D5","D5_saldo_interdistrital","districte",10,10,10,0,-0.258511108312688,"delta de taxa / 1.000 habitants"

@@ -1,0 +1,74 @@
+"Codi_Districte","Codi_Barri","Nom_Barri","Nom_Districte","mostra_comuna_5_dimensions","disponible_D1_25_39","disponible_D2_educacio","disponible_D3_origen","disponible_D4_unipersonals","disponible_D6_lloguer_real"
+"01","01","el Raval","Ciutat Vella",FALSE,TRUE,FALSE,TRUE,TRUE,TRUE
+"01","02","el Barri Gòtic","Ciutat Vella",FALSE,TRUE,FALSE,TRUE,TRUE,TRUE
+"01","03","la Barceloneta","Ciutat Vella",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"01","04","Sant Pere, Santa Caterina i la Ribera","Ciutat Vella",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"02","05","el Fort Pienc","Eixample",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"02","06","la Sagrada Família","Eixample",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"02","07","la Dreta de l'Eixample","Eixample",FALSE,TRUE,FALSE,TRUE,TRUE,TRUE
+"02","08","l'Antiga Esquerra de l'Eixample","Eixample",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"02","09","la Nova Esquerra de l'Eixample","Eixample",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"02","10","Sant Antoni","Eixample",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"03","11","el Poble-sec","Sants-Montjuïc",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"03","12","la Marina del Prat Vermell","Sants-Montjuïc",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"03","13","la Marina de Port","Sants-Montjuïc",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"03","14","la Font de la Guatlla","Sants-Montjuïc",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"03","15","Hostafrancs","Sants-Montjuïc",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"03","16","la Bordeta","Sants-Montjuïc",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"03","17","Sants - Badal","Sants-Montjuïc",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"03","18","Sants","Sants-Montjuïc",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"04","19","les Corts","Les Corts",FALSE,TRUE,FALSE,TRUE,TRUE,TRUE
+"04","20","la Maternitat i Sant Ramon","Les Corts",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"04","21","Pedralbes","Les Corts",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"05","22","Vallvidrera, el Tibidabo i les Planes","Sarrià-Sant Gervasi",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"05","23","Sarrià","Sarrià-Sant Gervasi",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"05","24","les Tres Torres","Sarrià-Sant Gervasi",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"05","25","Sant Gervasi - la Bonanova","Sarrià-Sant Gervasi",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"05","26","Sant Gervasi - Galvany","Sarrià-Sant Gervasi",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"05","27","el Putxet i el Farró","Sarrià-Sant Gervasi",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"06","28","Vallcarca i els Penitents","Gràcia",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"06","29","el Coll","Gràcia",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"06","30","la Salut","Gràcia",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"06","31","la Vila de Gràcia","Gràcia",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"06","32","el Camp d'en Grassot i Gràcia Nova","Gràcia",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"07","33","el Baix Guinardó","Horta-Guinardó",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"07","34","Can Baró","Horta-Guinardó",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"07","35","el Guinardó","Horta-Guinardó",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"07","36","la Font d'en Fargues","Horta-Guinardó",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"07","37","el Carmel","Horta-Guinardó",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"07","38","la Teixonera","Horta-Guinardó",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"07","39","Sant Genís dels Agudells","Horta-Guinardó",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"07","40","Montbau","Horta-Guinardó",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"07","41","la Vall d'Hebron","Horta-Guinardó",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"07","42","la Clota","Horta-Guinardó",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"07","43","Horta","Horta-Guinardó",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"08","44","Vilapicina i la Torre Llobeta","Nou Barris",FALSE,TRUE,FALSE,TRUE,TRUE,TRUE
+"08","45","Porta","Nou Barris",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"08","46","el Turó de la Peira","Nou Barris",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"08","47","Can Peguera","Nou Barris",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"08","48","la Guineueta","Nou Barris",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"08","49","Canyelles","Nou Barris",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"08","50","les Roquetes","Nou Barris",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"08","51","Verdun","Nou Barris",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"08","52","la Prosperitat","Nou Barris",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"08","53","la Trinitat Nova","Nou Barris",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"08","54","Torre Baró","Nou Barris",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"08","55","Ciutat Meridiana","Nou Barris",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"08","56","Vallbona","Nou Barris",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"09","57","la Trinitat Vella","Sant Andreu",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"09","58","Baró de Viver","Sant Andreu",FALSE,TRUE,TRUE,FALSE,TRUE,TRUE
+"09","59","el Bon Pastor","Sant Andreu",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"09","60","Sant Andreu","Sant Andreu",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"09","61","la Sagrera","Sant Andreu",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"09","62","el Congrés i els Indians","Sant Andreu",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"09","63","Navas","Sant Andreu",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","64","el Camp de l'Arpa del Clot","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","65","el Clot","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","66","el Parc i la Llacuna del Poblenou","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","67","la Vila Olímpica del Poblenou","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","68","el Poblenou","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","69","Diagonal Mar i el Front Marítim del Poblenou","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","70","el Besòs i el Maresme","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","71","Provençals del Poblenou","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","72","Sant Martí de Provençals","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE
+"10","73","la Verneda i la Pau","Sant Martí",TRUE,TRUE,TRUE,TRUE,TRUE,TRUE

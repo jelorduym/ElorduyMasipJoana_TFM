@@ -41,10 +41,10 @@ Per desactivar la còpia en una execució posterior: `Sys.unsetenv("TFM_LATEX_DI
 
 ## Dependències i controls
 
-Es necessiten `ggplot2`, `sf`, `jsonlite` i `viridisLite`. `ragg` es pot utilitzar com a dispositiu gràfic opcional quan està instal·lat. Aquestes dependències s'han de registrar correctament a `renv.lock` després de comprovar l'entorn a RStudio.
+Es necessiten `ggplot2`, `sf`, `jsonlite` i `viridisLite`. `ragg` es pot utilitzar com a dispositiu gràfic opcional quan està instal·lat. Les dependències s'han registrat a `renv.lock`, amb comprovació posterior satisfactòria de `renv::status()`.
 
 La sortida de consola ha d'indicar 20 figures i, si hi ha ruta externa configurada, la sincronització correcta amb MD5 verificat. La consola valida la generació, però cal revisar després les imatges i el PDF en mida real; en particular, el mapa del canvi real del lloguer pot tenir valors extrems que comprimeixin el contrast de la majoria dels barris.
 
 ## Ús de Git
 
-Versionar l'script, aquesta guia i les figures finals seleccionades quan s'hagin validat. Evitar duplicar tant la sèrie original `ANA-*.png` com la sèrie `VIS-01/*.png` sense una finalitat documentada. No versionar carpetes personals de OneDrive, ni dades originals voluminoses, ni ZIP de còpia del projecte.
+L'script, aquesta guia i les 20 figures finals ja s'han versionat a M3. Evitar duplicar tant la sèrie original `ANA-*.png` com la sèrie `VIS-01/*.png` sense una finalitat documentada. No versionar carpetes personals de OneDrive, ni dades originals voluminoses, ni ZIP de còpia del projecte.

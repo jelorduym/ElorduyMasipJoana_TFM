@@ -15,7 +15,7 @@ Aquesta guia descriu l'organització i les dependències generals **però no és
 - `resultats/taules/`: CSV derivats amb indicadors, estadístics i comprovacions.
 - `resultats/figures/`: PNG originals de l'anàlisi; versions finals a `resultats/figures/VIS-01/`.
 - `documentacio/`: criteris i decisions metodològiques i guies.
-- `renv.lock`: dependències R registrades. **S'ha de revisar/actualitzar** perquè la còpia auditada no inclou tots els paquets que necessiten els scripts nous.
+- `renv.lock`: dependències R registrades. Actualitzat i comprovat amb `renv::status()` el 12/12/2026; no s'hi han detectat inconsistències.
 
 ## Ordre lògic de treball (no és un orquestrador automàtic)
 
@@ -28,23 +28,18 @@ Aquesta guia descriu l'organització i les dependències generals **però no és
 
 L'ordre exacte dels scripts DAT-02 i DAT-03, les rutes dels originals i les dependències entre ells requereixen una comprovació final sobre l'arbre complet del projecte. **ANA-06** és una decisió metodològica documentada sobre la no-construcció d'un índex compost; no és un script d'R que falti executar.
 
-## Dependències, abans del registre a Git
+## Dependències i estat de l'entorn
 
-A RStudio i des de l'arrel del projecte:
+L'entorn del projecte es gestiona amb `renv.lock`. Després d'incorporar els scripts INT, IND, ANA i VIS, es va executar `renv::snapshot()` i posteriorment `renv::status()`, amb el resultat «No issues found -- the project is in a consistent state.» (12/12/2026). El registre actual conté les dependències requerides pels scripts nous, com ara `ggplot2`, `readxl` i `viridisLite`.
 
-```r
-renv::status()
-renv::dependencies()
-```
-
-Revisar en particular `ggplot2`, `readxl`, `viridisLite` (requerits pels scripts nous) i, si s'utilitza el dispositiu opcional, `ragg`. Una vegada comprovades les versions realment instal·lades i compatibles, regenerar el fitxer de bloqueig:
+En un clon nou o un **entorn de prova aïllat**, i sempre després de revisar el fitxer de bloqueig, es pot utilitzar:
 
 ```r
-renv::snapshot()
+renv::restore()
 renv::status()
 ```
 
-No editar manualment les versions de `renv.lock`. `renv::restore()` s'ha de provar només en un entorn aïllat o amb una còpia del projecte, per evitar canvis no desitjats a l'entorn de treball principal.
+La restauració de paquets no descarrega automàticament els originals de les fonts ni verifica una execució integral. Aquesta comprovació segueix pendent; no s'ha d'interpretar que `renv::status()` valida els resultats estadístics.
 
 ## Verificacions finals recomanades
 
@@ -57,6 +52,6 @@ No editar manualment les versions de `renv.lock`. `renv::restore()` s'ha de prov
 
 ## Què lliurar i què no
 
-Versionar scripts, documentació, metadades i `renv.lock` quan estiguin verificats. Seleccionar els CSV i PNG que siguin útils com a evidència de resultats, especialment les figures finals VIS-01 i les taules utilitzades a la memòria; no cal duplicar tots els PNG derivats d'ANA. Les dades originals i els RDS intermedis estan ignorats a `.gitignore`, i les seves fonts i procedència es documenten en els registres corresponents.
+A M3 ja s'han versionat els scripts, la documentació, les metadades i `renv.lock` (`950c140`), i els CSV analítics i 20 figures finals VIS-01 (`e7d4014`). Els PNG derivats d'ANA originals no es dupliquen a Git. Les dades originals i els RDS intermedis estan ignorats a `.gitignore`, i les seves fonts i procedència es documenten en els registres corresponents.
 
 La disponibilitat de codi i metadades sense les dades originals no garanteix reproducció *offline* completa; aquesta dependència s'ha de declarar explícitament.

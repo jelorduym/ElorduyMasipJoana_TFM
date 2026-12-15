@@ -102,31 +102,31 @@ local({
   tema <- function(mida = 11) {
     ggplot2::theme_minimal(base_family = "sans", base_size = mida) +
       ggplot2::theme(
-        plot.title = element_text(face = "bold", colour = pal$navy,
-                                  size = rel(1.05), margin = margin(b = 6)),
-        plot.subtitle = element_text(colour = pal$ink, size = rel(.92)),
-        axis.title = element_text(colour = pal$ink, size = rel(.95)),
-        axis.text = element_text(colour = pal$ink, size = rel(.89)),
-        panel.grid.minor = element_blank(),
-        panel.grid.major = element_line(colour = pal$grid, linewidth = .27),
-        legend.title = element_text(colour = pal$ink, face = "bold", size = rel(.90)),
-        legend.text = element_text(colour = pal$ink, size = rel(.83)),
-        legend.position = "bottom", plot.background = element_rect(fill = "white", colour = NA),
-        panel.background = element_rect(fill = "white", colour = NA),
-        plot.margin = margin(8, 12, 9, 12))
+        plot.title = ggplot2::element_text(face = "bold", colour = pal$navy,
+                                  size = ggplot2::rel(1.05), margin = ggplot2::margin(b = 6)),
+        plot.subtitle = ggplot2::element_text(colour = pal$ink, size = ggplot2::rel(.92)),
+        axis.title = ggplot2::element_text(colour = pal$ink, size = ggplot2::rel(.95)),
+        axis.text = ggplot2::element_text(colour = pal$ink, size = ggplot2::rel(.89)),
+        panel.grid.minor = ggplot2::element_blank(),
+        panel.grid.major = ggplot2::element_line(colour = pal$grid, linewidth = .27),
+        legend.title = ggplot2::element_text(colour = pal$ink, face = "bold", size = ggplot2::rel(.90)),
+        legend.text = ggplot2::element_text(colour = pal$ink, size = ggplot2::rel(.83)),
+        legend.position = "bottom", plot.background = ggplot2::element_rect(fill = "white", colour = NA),
+        panel.background = ggplot2::element_rect(fill = "white", colour = NA),
+        plot.margin = ggplot2::margin(8, 12, 9, 12))
   }
   tema_mapa <- function() {
     ggplot2::theme_void(base_family = "sans", base_size = 12) +
       ggplot2::theme(
-        plot.title = element_text(colour = pal$navy, face = "bold", size = 14,
-                                  margin = margin(b = 9)),
-        strip.text = element_text(colour = pal$navy, face = "bold", size = 13),
+        plot.title = ggplot2::element_text(colour = pal$navy, face = "bold", size = 14,
+                                  margin = ggplot2::margin(b = 9)),
+        strip.text = ggplot2::element_text(colour = pal$navy, face = "bold", size = 13),
         legend.position = "right", legend.direction = "vertical",
-        legend.title = element_text(colour = pal$ink, face = "bold", size = 10.5),
-        legend.text = element_text(colour = pal$ink, size = 9),
+        legend.title = ggplot2::element_text(colour = pal$ink, face = "bold", size = 10.5),
+        legend.text = ggplot2::element_text(colour = pal$ink, size = 9),
         legend.key.height = grid::unit(7, "mm"),
-        plot.margin = margin(9, 9, 8, 9),
-        plot.background = element_rect(fill = "white", colour = NA))
+        plot.margin = ggplot2::margin(9, 9, 8, 9),
+        plot.background = ggplot2::element_rect(fill = "white", colour = NA))
   }
   nombre <- function(x) format(round(x, 2), trim = TRUE, decimal.mark = ",", nsmall = 0)
   etiquetes <- function(x) vapply(x, nombre, character(1))
@@ -138,7 +138,7 @@ local({
       option = "E", begin = 0.06, end = 0.90,
       limits = lim, labels = etiquetes, na.value = pal$grey,
       name = unitat,
-      guide = ggplot2::guide_colourbar(barheight = grid::unit(43, "mm")))
+      guide = ggplot2::guide_colourbar(barheight = grid::unit(43, "mm"), order = if (identical(unitat, "Població 16+ (%)")) 1L else 0L))
   }
   escala_div <- function(x, unitat) {
     # Punt neutre exactament a zero; extrems simètrics, sense retallar
@@ -406,7 +406,7 @@ local({
     ggplot2::scale_shape_manual(values = c("Dins del districte" = 15L,
                                            "Entre districtes" = 16L)) +
     ggplot2::scale_x_continuous(breaks = 2015:2025) +
-    ggplot2::scale_y_continuous(labels = function(x) format(x, big.mark = ".", scientific = FALSE)) +
+    ggplot2::scale_y_continuous(labels = function(x) format(x, big.mark = ".", decimal.mark = ",", scientific = FALSE)) +
     ggplot2::labs(x = "Any", y = "Canvis de domicili registrats",
                   colour = NULL, linetype = NULL, shape = NULL) + tema(12)
   desar(p, "mobilitat_ciutat_2015_2025.png", ample = 9, alt = 5.5)

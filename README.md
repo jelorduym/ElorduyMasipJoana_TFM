@@ -23,18 +23,20 @@ Les dimensions principals són D1 (edat), D2 (educació), D3 (lloc de naixement)
 
 ## Reproducció
 
-1. Obriu el projecte a RStudio des de l'arrel del repositori. En un **entorn de prova aïllat**, restaureu dependències amb `renv::restore()` només després de revisar `renv.lock` i confirmeu-les amb `renv::status()`.
-2. Consulteu l'inventari i els registres de `metadades/` per localitzar els originals. Els originals no es distribueixen al repositori i la reconstrucció completa **no és possible offline** sense aquests fitxers.
-3. L'ordre general és **DAT → INT → IND → ANA → VIS**. Les dependències exactes i l'ordre dels pilots contextuals consten a la [Guia de reproducció M3](documentacio/README_reproduccio_M3.md).
-4. Podeu examinar els CSV i els PNG publicats sense tornar a executar les anàlisis originals.
+1. Obriu una còpia independent del repositori a RStudio des de l'arrel del projecte. Reviseu `renv.lock`, restaureu les dependències amb `renv::restore()` i comproveu-les amb `renv::status()`.
+2. Consulteu l'inventari i els registres de `metadades/` per recuperar i verificar els originals. Els originals no es distribueixen al repositori i no es pot reconstruir l'anàlisi sense aquestes entrades.
+3. Separeu les bases intermèdies i les sortides de referència de la còpia abans d'executar el circuit **DAT → INT → IND → ANA → VIS**. L'ordre concret dels 32 scripts validats i les comprovacions consten a la [guia de reproducció M3](documentacio/README_reproduccio_M3.md).
+4. Compareu els resultats regenerats amb el [registre de validació MD5](metadades/validacio_reproductibilitat_M3.csv). També podeu consultar els CSV i els PNG publicats sense executar les anàlisis.
 
 Per ampliar informació, vegeu la [guia visual](documentacio/GUIA_VISUAL_i_EXECUCIO.md).
 
-## Traçabilitat i límits
+## Validació de reproductibilitat i traçabilitat
 
-Els commits històrics `950c140` (codi i metadades) i `e7d4014` (resultats i figures) corresponen a una etapa prèvia de M3; no s'han d'interpretar com els identificadors de les incorporacions d'ANA-09/ANA-10. Per identificar la versió actual d'aquestes incorporacions, consulteu l'historial Git del repositori.
+El **15/12/2026** es va reconstruir el circuit analític principal en una còpia local independent, amb R 4.6.1, Windows 11 de 64 bits i renv 1.3.1. Es van restaurar 44 paquets, verificar els 196 fitxers originals conservats i executar 32 scripts seqüencialment sense reutilitzar intermedis ni sortides de referència. **101 de 101 fitxers CSV i PNG comparats van coincidir exactament per MD5**, sense fitxers absents ni discrepàncies després de corregir VIS-01. La guia detalla l'abast i el procediment.
 
-Els registres de procedència permeten verificar els originals, però la presència de scripts, CSV i figures no certifica per si sola la reproducció integral d'un clon nou ni la comparabilitat de tots els universos estadístics.
+Aquesta comprovació acredita la reconstrucció a partir dels originals conservats en l'entorn utilitzat, no la redescàrrega integral de les fonts ni la reproducció en altres equips o sistemes. Tampoc acredita la comparabilitat de tots els universos estadístics.
+
+El codi, els resultats i la documentació es versionen amb Git. La versió de lliurament s'identifica mitjançant una etiqueta Git al tancament de M3; l'historial conserva el detall dels canvis.
 
 ## Dades i atribució
 
